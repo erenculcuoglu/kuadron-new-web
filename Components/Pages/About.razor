@@ -9,8 +9,8 @@
           Eyebrow="@A.Eyebrow"
           Title="@A.Title"
           Lead="@(Lang == "tr"
-              ? "OSTİM Teknopark Ar-Ge merkezimizde 20 yılı aşkın tecrübemizle işletmelere değer katan yazılım ve yapay zeka çözümleri geliştiriyoruz."
-              : "At our OSTİM Technopark R&D center, we build enterprise software and AI solutions backed by over 20 years of industry experience.")" />
+              ? "20 yılı aşkın mühendislik tecrübemizle kamu ve özel sektör kurumlarına değer katan yazılım projeleri ve bulut ürünler geliştiriyoruz."
+              : "With over 20 years of engineering experience, we build enterprise software projects and cloud products for public and private sector organizations.")" />
 
 <!-- Core Values & Principles -->
 <section class="py-16 sm:py-24">
@@ -69,7 +69,8 @@
                 <div class="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12">
                     <div class="@($"lg:col-span-6{(isOdd ? " lg:order-2" : "")}")">
                         <img src="@blk.Image"
-                             alt="@blk.Title"
+                             alt="@(!string.IsNullOrWhiteSpace(blk.ImageAlt) ? blk.ImageAlt : blk.Title)"
+                             loading="lazy"
                              decoding="async"
                              width="680"
                              height="440"

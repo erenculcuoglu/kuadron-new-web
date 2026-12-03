@@ -1,18 +1,19 @@
 <div class="product-list">
     @foreach (var product in Products)
     {
-        var external = product.Url?.StartsWith("https://", StringComparison.OrdinalIgnoreCase) == true;
+        var external = product.Url?.StartsWith("https://", StringComparison.OrdinalIgnoreCase) == true
+            || product.Url?.StartsWith("http://", StringComparison.OrdinalIgnoreCase) == true;
         <article id="@product.Id" class="@($"product-row{(product.IsNew ? " product-row-featured" : "")}")" data-product="@product.Id">
             <ProductMedia Product="@product" Lang="@Lang" />
             <div class="product-copy">
-                <p class="section-label">@product.StatusBadge</p>
+                <p class="section-label"><span aria-hidden="true"></span>@product.StatusBadge</p>
                 <h3>@product.Name</h3>
                 <p class="product-tagline">@product.Tagline</p>
                 <p class="section-description">@product.Description</p>
                 <ul class="product-features" role="list">
                     @foreach (var feature in product.Features)
                     {
-                        <li><Icon Name="check" Class="h-4 w-4 shrink-0" />@feature</li>
+                        <li><Icon Name="check" Class="h-4 w-4 shrink-0" /><span>@feature</span></li>
                     }
                 </ul>
                 @if (!string.IsNullOrEmpty(product.Url) && !string.IsNullOrEmpty(product.CtaLabel))
@@ -22,7 +23,8 @@
                        rel="@(external ? "noopener noreferrer" : null)"
                        class="editorial-link"
                        aria-label="@($"{product.Name}: {product.CtaLabel}")">
-                        @product.CtaLabel<Icon Name="@(external ? "external" : "arrow-right")" Class="h-4 w-4" />
+                        <span>@product.CtaLabel</span>
+                        <Icon Name="@(external ? "external" : "arrow-right")" Class="h-4 w-4" />
                     </a>
                 }
             </div>

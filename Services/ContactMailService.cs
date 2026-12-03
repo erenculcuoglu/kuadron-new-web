@@ -86,7 +86,8 @@ public sealed class ContactMailService
         mail.AlternateViews.Add(plainView);
 
         string deliveryMode;
-        string? error = null;
+        string? internalError = null;
+        string? publicError = null;
 
         if (!string.IsNullOrWhiteSpace(options.Host) && !string.IsNullOrWhiteSpace(options.Password))
         {
@@ -111,7 +112,8 @@ public sealed class ContactMailService
             }
             catch (Exception ex)
             {
-                error = ex.Message;
+                internalError = ex.Message;
+                publicError = "E-posta sunucusuna şu anda ulaşılamıyor. Lütfen daha sonra tekrar deneyin.";
                 deliveryMode = "smtp-error";
                 _logger.LogError(ex, "SMTP e-posta gönderimi başarısız oldu ({Recipient}). Yerel yedek kaydı alınıyor.", recipient);
                 await SaveToPickupDirectoryAsync(mail);
@@ -126,13 +128,14 @@ public sealed class ContactMailService
         else
         {
             deliveryMode = "unconfigured";
-            error = "SMTP sunucu ayarları yapılandırılmamış.";
+            internalError = "SMTP sunucu ayarları yapılandırılmamış.";
+            publicError = "İletişim servisi geçici olarak kullanılamıyor.";
         }
 
-        await AppendAuditLogAsync(submission, recipient, deliveryMode, error, cancellationToken);
+        await AppendAuditLogAsync(submission, recipient, deliveryMode, internalError, cancellationToken);
 
         var success = deliveryMode == "smtp" || (deliveryMode == "pickup" && options.SaveToPickupWhenUnconfigured);
-        return new ContactSendResult(success, deliveryMode, error);
+        return new ContactSendResult(success, deliveryMode, publicError);
     }
 
     private Task SaveToPickupDirectoryAsync(MailMessage mail)
@@ -198,7 +201,7 @@ public sealed class ContactMailService
     private static string SanitizeHeader(string? input)
     {
         if (string.IsNullOrWhiteSpace(input)) return "";
-        return input.Replace("\r", " ").Replace("\n", " ").Trim();
+        return input.Replace("\r", " ").Replace("\n", " ").Replace("\0", "").Trim();
     }
 
     private static string BuildPlainTextBody(ContactSubmission s, string category, string recipient)

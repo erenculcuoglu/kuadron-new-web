@@ -13,6 +13,7 @@ public sealed class CompanyInfoModel
     public string LegalNameEN { get; set; } = "";
     public string Email { get; set; } = "";
     public string ChannelEmail { get; set; } = "";
+    public string CommsEmail { get; set; } = "";
     public string PhoneDisplay { get; set; } = "";
     public string PhoneHref { get; set; } = "";
     public List<string> AddressLines { get; set; } = [];
@@ -95,10 +96,19 @@ public sealed class HomeContent
 {
     public string MetaTitle { get; set; } = "";
     public string MetaDescription { get; set; } = "";
+    public string HeroEyebrow { get; set; } = "";
     public string HeroTitleLine1 { get; set; } = "";
     public string HeroTitleHighlight { get; set; } = "";
     public string HeroSubtitle { get; set; } = "";
+    public string HeroPrimaryCtaLabel { get; set; } = "";
+    public string HeroPrimaryCtaHref { get; set; } = "";
+    public string HeroSecondaryCtaLabel { get; set; } = "";
+    public string HeroSecondaryCtaHref { get; set; } = "";
+    public string HeroProofEyebrow { get; set; } = "";
+    public string HeroProofFooter { get; set; } = "";
+    public string TrustStripLabel { get; set; } = "";
     public List<StatItem> Stats { get; set; } = [];
+    public string CapabilitiesAnchor { get; set; } = "";
     public string ServicesEyebrow { get; set; } = "";
     public string ServicesTitle { get; set; } = "";
     public string ServicesDescription { get; set; } = "";
@@ -113,6 +123,7 @@ public sealed class HomeContent
     public string ProjectsSubtitle { get; set; } = "";
     public string ViewAllProjectsLabel { get; set; } = "";
     public string ViewAllProjectsHref { get; set; } = "";
+    public string ProductsAnchor { get; set; } = "";
     public string ProductsEyebrow { get; set; } = "";
     public string ProductsTitle { get; set; } = "";
     public string ProductsSubtitle { get; set; } = "";
@@ -151,10 +162,16 @@ public sealed class ProjectItem
     public List<string> Features { get; set; } = [];
     public string Image { get; set; } = "";
     public string? HomeImage { get; set; }
+    public string? ImageAlt { get; set; }
     public string? Url { get; set; }
     public string? CtaLabel { get; set; }
     public bool FeaturedOnHome { get; set; }
     public string CategoryBadge { get; set; } = "";
+    public string? Sector { get; set; }
+    public string? SectorLabel { get; set; }
+    public string? ScaleMetric { get; set; }
+    public string? Status { get; set; }
+    public string? Year { get; set; }
 }
 
 public sealed class ProductItem
@@ -196,6 +213,8 @@ public sealed class FeaturedNewsCard
     public string Title { get; set; } = "";
     public string Excerpt { get; set; } = "";
     public string Image { get; set; } = "";
+    public string? ImageAlt { get; set; }
+    public string? PublishedDate { get; set; }
     public string Url { get; set; } = "";
     public string Source { get; set; } = "";
     public string CtaLabel { get; set; } = "";
@@ -219,6 +238,7 @@ public sealed class CultureBlockItem
     public string Title { get; set; } = "";
     public string Description { get; set; } = "";
     public string Image { get; set; } = "";
+    public string? ImageAlt { get; set; }
 }
 
 public sealed class FranchisingContent
@@ -362,6 +382,7 @@ public sealed class PressArchiveItem
     public string Day { get; set; } = "";
     public string Month { get; set; } = "";
     public string Year { get; set; } = "";
+    public string? IsoDate { get; set; }
     public string Source { get; set; } = "";
     public string Title { get; set; } = "";
     public string Url { get; set; } = "";

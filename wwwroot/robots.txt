@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /404
 
 Sitemap: https://www.kuadron.com/sitemap.xml

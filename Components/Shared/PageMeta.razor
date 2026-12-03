@@ -1,29 +1,57 @@
+@using System.Text.Encodings.Web
 @inject SiteDataService SiteData
 @inject IHttpContextAccessor HttpContextAccessor
 @{
-    var siteOrigin = "https://www.kuadron.com";
-    var rawPath = CanonicalPath ?? HttpContextAccessor.HttpContext?.Request.Path.Value ?? "/";
-    var effectiveLang = !string.IsNullOrEmpty(Lang) ? Lang : SiteData.DetectLocale(rawPath);
-    var canonicalRel = SiteDataService.CanonicalPath(rawPath);
+    var siteOrigin = SiteDataService.SiteOrigin;
+    var httpContext = HttpContextAccessor.HttpContext;
+    var requestPath = httpContext?.Request.Path.Value ?? "/";
+    var effectivePath = CanonicalPath ?? SiteDataService.GetEffectivePath(httpContext);
+    var isNotFound = NoIndex
+        || string.Equals(SiteDataService.NormalizePath(requestPath), "/404", StringComparison.OrdinalIgnoreCase)
+        || httpContext?.Response.StatusCode == 404;
+
+    var effectiveLang = !string.IsNullOrEmpty(Lang) ? Lang : SiteData.DetectLocale(effectivePath);
+    var isTr = effectiveLang == "tr";
+    var localeContent = SiteData.GetLocale(effectiveLang);
+    var company = SiteData.Company;
+
+    var canonicalRel = SiteDataService.CanonicalPath(effectivePath);
     var canonicalUrl = $"{siteOrigin}{canonicalRel}";
-    var emitHreflang = SiteData.HasBilingualAlternate(rawPath);
-    var trUrl = $"{siteOrigin}{SiteData.GetAlternateUrl(rawPath, "tr")}";
-    var enUrl = $"{siteOrigin}{SiteData.GetAlternateUrl(rawPath, "en")}";
+    var emitHreflang = !isNotFound && SiteData.HasBilingualAlternate(effectivePath);
+    var trUrl = $"{siteOrigin}{SiteData.GetAlternateUrl(effectivePath, "tr")}";
+    var enUrl = $"{siteOrigin}{SiteData.GetAlternateUrl(effectivePath, "en")}";
+
     var fullOgImage = OgImage.StartsWith("http", StringComparison.OrdinalIgnoreCase)
         ? OgImage
         : $"{siteOrigin}{(OgImage.StartsWith('/') ? OgImage : "/" + OgImage)}";
+    var effectiveOgImageAlt = !string.IsNullOrWhiteSpace(OgImageAlt) ? OgImageAlt : Title;
 
-    var company = SiteData.Company;
-    var defaultOrgLd = new Dictionary<string, object?>
+    var orgId = $"{siteOrigin}/#organization";
+    var websiteId = $"{siteOrigin}/#website";
+    var webpageId = $"{canonicalUrl}#webpage";
+    var breadcrumbId = $"{canonicalUrl}#breadcrumb";
+    var homeUrl = isTr ? $"{siteOrigin}/" : $"{siteOrigin}/en";
+    var isHome = canonicalRel == "/" || string.Equals(canonicalRel, "/en", StringComparison.OrdinalIgnoreCase);
+
+    var orgNode = new Dictionary<string, object?>
     {
-        ["@context"] = "https://schema.org",
         ["@type"] = "Organization",
-        ["name"] = effectiveLang == "tr" ? company.LegalNameTR : company.LegalNameEN,
+        ["@id"] = orgId,
+        ["name"] = isTr ? company.LegalNameTR : company.LegalNameEN,
+        ["alternateName"] = "Kuadron",
         ["url"] = siteOrigin,
-        ["logo"] = $"{siteOrigin}/assets/icons/android-icon-192x192.png",
+        ["description"] = localeContent.Footer.Summary,
+        ["logo"] = new Dictionary<string, object?>
+        {
+            ["@type"] = "ImageObject",
+            ["@id"] = $"{siteOrigin}/#logo",
+            ["url"] = $"{siteOrigin}/assets/icons/android-icon-192x192.png",
+            ["width"] = 192,
+            ["height"] = 192
+        },
         ["email"] = company.Email,
         ["telephone"] = "+90-312-503-20-51",
-        ["address"] = new Dictionary<string, string>
+        ["address"] = new Dictionary<string, object?>
         {
             ["@type"] = "PostalAddress",
             ["streetAddress"] = "OSTİM OSB Mah. 100. Yıl Blv. No: 55 E İç Kapı No: 32",
@@ -31,43 +59,330 @@
             ["addressRegion"] = "Ankara",
             ["addressCountry"] = "TR"
         },
+        ["areaServed"] = "TR",
+        ["contactPoint"] = new[]
+        {
+            new Dictionary<string, object?>
+            {
+                ["@type"] = "ContactPoint",
+                ["telephone"] = "+90-312-503-20-51",
+                ["email"] = company.Email,
+                ["contactType"] = "sales",
+                ["availableLanguage"] = new[] { "Turkish", "English" }
+            }
+        },
+        ["knowsAbout"] = isTr
+            ? new[]
+            {
+                "Kurumsal Yazılım Mühendisliği",
+                "Kamu ve Özel Sektör Yazılım Projeleri",
+                "ERP ve CRM Entegrasyonu",
+                "Bayi Otomasyon Sistemleri",
+                "SQL Tabanlı İş Zekası ve Raporlama (Reportql)",
+                "Bulut İş Yönetimi ve CRM (TORK)",
+                "Dijital Dönüşüm Danışmanlığı"
+            }
+            : new[]
+            {
+                "Enterprise Software Engineering",
+                "Public & Private Sector Software Projects",
+                "ERP & CRM Integration",
+                "Dealer Network Automation",
+                "SQL Business Intelligence & Reporting (Reportql)",
+                "Cloud Work Management & CRM (TORK)",
+                "Digital Transformation Consultancy"
+            },
         ["sameAs"] = company.Social.Select(s => s.Href).ToArray()
     };
 
-    var structuredList = new List<object> { defaultOrgLd };
-    if (ExtraJsonLd is not null)
+    var graph = new List<object> { orgNode };
+
+    if (!isNotFound)
     {
-        structuredList.Add(ExtraJsonLd);
+        graph.Add(new Dictionary<string, object?>
+        {
+            ["@type"] = "WebSite",
+            ["@id"] = websiteId,
+            ["url"] = homeUrl,
+            ["name"] = localeContent.SiteName,
+            ["inLanguage"] = isTr ? "tr-TR" : "en-US",
+            ["publisher"] = new Dictionary<string, string> { ["@id"] = orgId }
+        });
+
+        var isAbout = canonicalRel.Equals("/hakkimizda", StringComparison.OrdinalIgnoreCase)
+            || canonicalRel.Equals("/en/about-us", StringComparison.OrdinalIgnoreCase);
+        var isSoftwareDev = canonicalRel.Equals("/yazilim-gelistirme", StringComparison.OrdinalIgnoreCase)
+            || canonicalRel.Equals("/en/software-development", StringComparison.OrdinalIgnoreCase);
+        var isProductDev = canonicalRel.Equals("/urun-gelistirme", StringComparison.OrdinalIgnoreCase)
+            || canonicalRel.Equals("/en/product-development", StringComparison.OrdinalIgnoreCase);
+        var isDigitalTransformation = canonicalRel.Equals("/dijital-donusum-ve-yz-danismanligi", StringComparison.OrdinalIgnoreCase)
+            || canonicalRel.Equals("/en/digital-transformation-and-ai-consultancy", StringComparison.OrdinalIgnoreCase);
+        var isFranchising = canonicalRel.Equals("/bayilik", StringComparison.OrdinalIgnoreCase)
+            || canonicalRel.Equals("/en/franchising", StringComparison.OrdinalIgnoreCase);
+        var isNews = canonicalRel.Equals("/haberler", StringComparison.OrdinalIgnoreCase)
+            || canonicalRel.Equals("/en/news", StringComparison.OrdinalIgnoreCase);
+        var isCookiePolicy = canonicalRel.Equals("/cerez-politikasi", StringComparison.OrdinalIgnoreCase)
+            || canonicalRel.Equals("/en/cookie-policy", StringComparison.OrdinalIgnoreCase);
+
+        var pageType = isAbout
+            ? "AboutPage"
+            : isNews
+                ? "CollectionPage"
+                : "WebPage";
+
+        var webPageNode = new Dictionary<string, object?>
+        {
+            ["@type"] = pageType,
+            ["@id"] = webpageId,
+            ["url"] = canonicalUrl,
+            ["name"] = Title,
+            ["description"] = Description,
+            ["inLanguage"] = isTr ? "tr-TR" : "en-US",
+            ["isPartOf"] = new Dictionary<string, string> { ["@id"] = websiteId },
+            ["about"] = new Dictionary<string, string> { ["@id"] = orgId }
+        };
+
+        if (!isHome)
+        {
+            webPageNode["breadcrumb"] = new Dictionary<string, string> { ["@id"] = breadcrumbId };
+        }
+        graph.Add(webPageNode);
+
+        if (!isHome)
+        {
+            var crumbLabel = isAbout ? localeContent.About.Title
+                : isSoftwareDev ? localeContent.SoftwareDev.Title
+                : isProductDev ? localeContent.ProductDev.Title
+                : isDigitalTransformation ? localeContent.DigitalTransformation.Title
+                : isFranchising ? localeContent.Franchising.Title
+                : isNews ? localeContent.NewsPage.Title
+                : isCookiePolicy ? (isTr ? "Çerez Politikası" : "Cookie Policy")
+                : Title.Split('|')[0].Trim();
+
+            graph.Add(new Dictionary<string, object?>
+            {
+                ["@type"] = "BreadcrumbList",
+                ["@id"] = breadcrumbId,
+                ["itemListElement"] = new[]
+                {
+                    new Dictionary<string, object?>
+                    {
+                        ["@type"] = "ListItem",
+                        ["position"] = 1,
+                        ["name"] = isTr ? "Ana Sayfa" : "Home",
+                        ["item"] = homeUrl
+                    },
+                    new Dictionary<string, object?>
+                    {
+                        ["@type"] = "ListItem",
+                        ["position"] = 2,
+                        ["name"] = crumbLabel,
+                        ["item"] = canonicalUrl
+                    }
+                }
+            });
+        }
+
+        if (isHome || isSoftwareDev)
+        {
+            var projectSet = isHome
+                ? localeContent.Projects.Where(p => p.FeaturedOnHome).ToList()
+                : localeContent.Projects;
+            var projectsBaseHref = localeContent.Home.ViewAllProjectsHref;
+
+            graph.Add(new Dictionary<string, object?>
+            {
+                ["@type"] = "ItemList",
+                ["@id"] = $"{canonicalUrl}#projects",
+                ["name"] = isTr ? "Kuadron Kurumsal Yazılım Projeleri" : "Kuadron Enterprise Software Projects",
+                ["itemListElement"] = projectSet.Select((p, idx) => new Dictionary<string, object?>
+                {
+                    ["@type"] = "ListItem",
+                    ["position"] = idx + 1,
+                    ["item"] = new Dictionary<string, object?>
+                    {
+                        ["@type"] = "CreativeWork",
+                        ["name"] = $"{p.Client} — {p.Title}",
+                        ["description"] = p.Description,
+                        ["genre"] = p.CategoryBadge,
+                        ["url"] = $"{siteOrigin}{projectsBaseHref}#{p.Id}",
+                        ["creator"] = new Dictionary<string, string> { ["@id"] = orgId }
+                    }
+                }).ToArray()
+            });
+        }
+
+        if (isHome || isProductDev)
+        {
+            var productSet = localeContent.Products;
+            graph.Add(new Dictionary<string, object?>
+            {
+                ["@type"] = "ItemList",
+                ["@id"] = $"{canonicalUrl}#products",
+                ["name"] = isTr ? "Kuadron Tescilli Yazılım Ürünleri" : "Kuadron Proprietary Software Products",
+                ["itemListElement"] = productSet.Select((p, idx) =>
+                {
+                    var productUrl = !string.IsNullOrWhiteSpace(p.Url) && p.Url.StartsWith("http", StringComparison.OrdinalIgnoreCase)
+                        ? p.Url
+                        : $"{siteOrigin}{localeContent.Home.ViewAllProductsHref}#{p.Id}";
+                    return new Dictionary<string, object?>
+                    {
+                        ["@type"] = "ListItem",
+                        ["position"] = idx + 1,
+                        ["item"] = new Dictionary<string, object?>
+                        {
+                            ["@type"] = "SoftwareApplication",
+                            ["name"] = p.Name,
+                            ["description"] = p.Description,
+                            ["applicationCategory"] = "BusinessApplication",
+                            ["operatingSystem"] = "Web, Cloud, On-Premise",
+                            ["url"] = productUrl,
+                            ["creator"] = new Dictionary<string, string> { ["@id"] = orgId },
+                            ["publisher"] = new Dictionary<string, string> { ["@id"] = orgId }
+                        }
+                    };
+                }).ToArray()
+            });
+        }
+
+        if (isSoftwareDev || isProductDev || isDigitalTransformation)
+        {
+            var serviceName = isSoftwareDev ? localeContent.SoftwareDev.Title
+                : isProductDev ? localeContent.ProductDev.Title
+                : localeContent.DigitalTransformation.Title;
+            var serviceDesc = isSoftwareDev ? localeContent.SoftwareDev.Lead
+                : isProductDev ? localeContent.ProductDev.Lead
+                : localeContent.DigitalTransformation.Lead;
+
+            graph.Add(new Dictionary<string, object?>
+            {
+                ["@type"] = "Service",
+                ["@id"] = $"{canonicalUrl}#service",
+                ["name"] = serviceName,
+                ["serviceType"] = serviceName,
+                ["description"] = serviceDesc,
+                ["url"] = canonicalUrl,
+                ["areaServed"] = "TR",
+                ["provider"] = new Dictionary<string, string> { ["@id"] = orgId }
+            });
+        }
+
+        if (isNews)
+        {
+            var archive = SiteData.GetPressArchive(effectiveLang);
+            graph.Add(new Dictionary<string, object?>
+            {
+                ["@type"] = "ItemList",
+                ["@id"] = $"{canonicalUrl}#press-archive",
+                ["name"] = isTr ? "Basında Kuadron Arşivi" : "Kuadron Press Coverage Archive",
+                ["itemListElement"] = archive.Select((item, idx) =>
+                {
+                    var article = new Dictionary<string, object?>
+                    {
+                        ["@type"] = "NewsArticle",
+                        ["headline"] = item.Title,
+                        ["url"] = item.Url,
+                        ["publisher"] = new Dictionary<string, object?>
+                        {
+                            ["@type"] = "NewsMediaOrganization",
+                            ["name"] = item.Source
+                        },
+                        ["about"] = new Dictionary<string, string> { ["@id"] = orgId }
+                    };
+                    if (!string.IsNullOrWhiteSpace(item.IsoDate))
+                    {
+                        article["datePublished"] = item.IsoDate;
+                    }
+                    return new Dictionary<string, object?>
+                    {
+                        ["@type"] = "ListItem",
+                        ["position"] = idx + 1,
+                        ["item"] = article
+                    };
+                }).ToArray()
+            });
+        }
+
+        if (ExtraJsonLd is not null)
+        {
+            graph.Add(ExtraJsonLd);
+        }
+
+        if (!string.IsNullOrWhiteSpace(JsonLd))
+        {
+            using var doc = JsonDocument.Parse(JsonLd);
+            if (doc.RootElement.ValueKind == JsonValueKind.Object)
+            {
+                var mergedNode = new Dictionary<string, object?>();
+                foreach (var prop in doc.RootElement.EnumerateObject())
+                {
+                    if (string.Equals(prop.Name, "@context", StringComparison.OrdinalIgnoreCase))
+                    {
+                        continue;
+                    }
+                    mergedNode[prop.Name] = prop.Value.Clone();
+                }
+                graph.Add(mergedNode);
+            }
+            else
+            {
+                graph.Add(doc.RootElement.Clone());
+            }
+        }
     }
-    if (!string.IsNullOrEmpty(JsonLd))
+
+    var ldPayload = new Dictionary<string, object?>
     {
-        using var doc = JsonDocument.Parse(JsonLd);
-        structuredList.Add(doc.RootElement.Clone());
-    }
-    var jsonLdString = JsonSerializer.Serialize(structuredList).Replace("<", "\\u003c");
+        ["@context"] = "https://schema.org",
+        ["@graph"] = graph
+    };
+
+    var jsonOptions = new JsonSerializerOptions
+    {
+        Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping
+    };
+    var jsonLdString = JsonSerializer.Serialize(ldPayload, jsonOptions)
+        .Replace("<", "\\u003c")
+        .Replace(">", "\\u003e");
 }
 
 <PageTitle>@Title</PageTitle>
 <HeadContent>
     <meta name="description" content="@Description">
-    <link rel="canonical" href="@canonicalUrl">
-    @if (emitHreflang)
+    @if (isNotFound)
     {
-        <link rel="alternate" hreflang="tr" href="@trUrl">
-        <link rel="alternate" hreflang="en" href="@enUrl">
-        <link rel="alternate" hreflang="x-default" href="@trUrl">
+        <meta name="robots" content="noindex, nofollow">
     }
+    else
+    {
+        <link rel="canonical" href="@canonicalUrl">
+        @if (emitHreflang)
+        {
+            <link rel="alternate" hreflang="tr" href="@trUrl">
+            <link rel="alternate" hreflang="en" href="@enUrl">
+            <link rel="alternate" hreflang="x-default" href="@trUrl">
+        }
+    }
+    <meta property="og:site_name" content="@localeContent.SiteName">
     <meta property="og:type" content="@OgType">
     <meta property="og:title" content="@Title">
     <meta property="og:description" content="@Description">
-    <meta property="og:url" content="@canonicalUrl">
+    @if (!isNotFound)
+    {
+        <meta property="og:url" content="@canonicalUrl">
+    }
     <meta property="og:image" content="@fullOgImage">
-    <meta property="og:locale" content="@(effectiveLang == "tr" ? "tr_TR" : "en_US")">
+    <meta property="og:image:width" content="@OgImageWidth">
+    <meta property="og:image:height" content="@OgImageHeight">
+    <meta property="og:image:alt" content="@effectiveOgImageAlt">
+    <meta property="og:locale" content="@(isTr ? "tr_TR" : "en_US")">
+    <meta property="og:locale:alternate" content="@(isTr ? "en_US" : "tr_TR")">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@@kuadronsoft">
     <meta name="twitter:title" content="@Title">
     <meta name="twitter:description" content="@Description">
     <meta name="twitter:image" content="@fullOgImage">
+    <meta name="twitter:image:alt" content="@effectiveOgImageAlt">
     @((MarkupString)$"<script type=\"application/ld+json\">{jsonLdString}</script>")
 </HeadContent>
 
@@ -76,8 +391,12 @@
     [Parameter, EditorRequired] public string Title { get; set; } = "";
     [Parameter, EditorRequired] public string Description { get; set; } = "";
     [Parameter] public string? CanonicalPath { get; set; }
-    [Parameter] public string OgImage { get; set; } = "/uploads/home-screenshot.png";
+    [Parameter] public string OgImage { get; set; } = "/uploads/og-kuadron.jpg";
+    [Parameter] public int OgImageWidth { get; set; } = 1200;
+    [Parameter] public int OgImageHeight { get; set; } = 630;
+    [Parameter] public string? OgImageAlt { get; set; }
     [Parameter] public string OgType { get; set; } = "website";
+    [Parameter] public bool NoIndex { get; set; }
     [Parameter] public object? ExtraJsonLd { get; set; }
     [Parameter] public string? JsonLd { get; set; }
 }

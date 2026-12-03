@@ -5,21 +5,21 @@
 
 <PageMeta Title="@S.MetaTitle" Description="@S.MetaDescription" />
 
-<PageHero Lang="@Lang" Eyebrow="@S.Eyebrow" Title="@S.Title" Lead="@S.Lead" Steps="@S.Steps" />
+<PageHero Lang="@Lang" Eyebrow="@S.Eyebrow" Title="@S.Title" Lead="@S.Lead" StepsHeading="@S.WorkflowTitle" Steps="@S.Steps" />
 
-<section class="py-16 sm:py-24">
+<section class="py-16 sm:py-24" aria-labelledby="software-projects-heading">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="mb-12">
-            <span class="inline-flex items-center gap-2 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3.5 py-1 font-mono text-xs font-semibold uppercase tracking-wider text-[var(--brand-amber-text)]">
-                <span class="h-1.5 w-1.5 rounded-full bg-[var(--brand-amber)]"></span>
-                @(Lang == "tr" ? "Portföy" : "Portfolio")
-            </span>
-            <h2 class="mt-3 text-2xl font-extrabold tracking-tight text-[var(--text-primary)] sm:text-4xl">
+            <p class="section-label">
+                <span aria-hidden="true"></span>
+                @(Lang == "tr" ? "Kurumsal Proje Portföyü" : "Enterprise Project Portfolio")
+            </p>
+            <h2 id="software-projects-heading" class="mt-3 text-2xl font-extrabold tracking-tight text-[var(--text-primary)] sm:text-4xl">
                 @S.ProjectsTitle
             </h2>
         </div>
 
-        <ProjectShowcase Items="@Content.Projects" />
+        <ProjectShowcase Items="@Content.Projects" Lang="@Lang" />
     </div>
 </section>
 

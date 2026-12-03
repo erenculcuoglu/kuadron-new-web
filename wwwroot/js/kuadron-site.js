@@ -1,4 +1,4 @@
-// Kuadron kurumsal web sitesi: üst menü, tema, modallar, OzBI Agent senaryo seçici, karusel, arama/filtre ve form yönetimi.
+// Kuadron kurumsal web sitesi: üst menü, tema, proje sektör filtresi, erişilebilir ürün sekmeleri (Reportql & TORK), modallar, karusel, basın arşivi ve form yönetimi.
 (function () {
     'use strict';
 
@@ -35,6 +35,12 @@
                 });
             }
         });
+
+        item.querySelectorAll('a[href]').forEach(function (link) {
+            link.addEventListener('click', function () {
+                item.open = false;
+            });
+        });
     });
 
     document.addEventListener('keydown', function (event) {
@@ -58,14 +64,23 @@
         });
     });
 
-    // 2b. Hash / Bölüm Bağlantılarında (#referanslar, #iletisim, #urunler vb.) Hassas Kaydırma
+    // 2b. Hash / Bölüm Bağlantılarında Hassas Kaydırma + Ürün Sekmesi Aktivasyonu
+    function activateStageProductIfMatching(id) {
+        if (!id) return;
+        var stageTab = document.querySelector('[data-product-stage] [data-stage-product="' + CSS.escape(id) + '"]');
+        if (stageTab && typeof stageTab.click === 'function') {
+            stageTab.click();
+        }
+    }
+
     function scrollToHashTarget(hash, smooth) {
         if (!hash || hash === '#') return false;
         var id = decodeURIComponent(hash.replace(/^#/, ''));
+        activateStageProductIfMatching(id);
         var target = document.getElementById(id);
         if (!target) return false;
         var header = document.querySelector('header');
-        var headerOffset = header ? header.getBoundingClientRect().height : 64;
+        var headerOffset = (header ? header.getBoundingClientRect().height : 64) + 12;
         var top = Math.max(0, target.getBoundingClientRect().top + window.scrollY - headerOffset);
         var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         window.scrollTo({
@@ -131,17 +146,25 @@
         }
     });
 
-    // 4. OzBI Agent Modu, Strife & YZ Danışmanlığı Senaryo Sekmeleri (İç İçe Sekme Güvenli)
-    document.querySelectorAll('[data-ozbi-console], [data-strife-console], [data-ai-studio]').forEach(function (root) {
-        var tablist = root.querySelector('[role="tablist"]');
-        if (!tablist) return;
-        var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]'));
+    // 4. Birleşik WAI-ARIA Sekme Yöneticisi (İç İçe Sekme Güvenli + Klavye Desteği)
+    document.querySelectorAll('[role="tablist"]').forEach(function (tablist) {
+        var tabs = Array.prototype.filter.call(
+            tablist.querySelectorAll('[role="tab"]'),
+            function (tab) { return tab.closest('[role="tablist"]') === tablist; }
+        );
+        if (tabs.length === 0) return;
+
         var panels = tabs.map(function (tab) {
-            var id = tab.getAttribute('aria-controls');
-            return id ? document.getElementById(id) : null;
+            var panelId = tab.getAttribute('aria-controls');
+            return panelId ? document.getElementById(panelId) : null;
         });
 
+        var rqlRoot = tablist.closest('[data-rql-console]');
+        var rqlSqlEl = rqlRoot ? rqlRoot.querySelector('[data-rql-sql-code]') : null;
+        var rqlBadgeEl = rqlRoot ? rqlRoot.querySelector('[data-rql-active-label]') : null;
+
         function selectTab(index) {
+            var activeTab = tabs[index];
             tabs.forEach(function (tab, i) {
                 var active = i === index;
                 tab.classList.toggle('is-active', active);
@@ -151,194 +174,67 @@
             panels.forEach(function (panel, i) {
                 if (panel) panel.hidden = i !== index;
             });
+
+            if (activeTab && rqlRoot) {
+                var sqlText = activeTab.getAttribute('data-format-sql');
+                var badgeText = activeTab.getAttribute('data-format-badge');
+                if (rqlSqlEl && sqlText) rqlSqlEl.textContent = sqlText;
+                if (rqlBadgeEl && badgeText) rqlBadgeEl.textContent = badgeText;
+            }
         }
 
         tabs.forEach(function (tab, idx) {
             tab.addEventListener('click', function () { selectTab(idx); });
             tab.addEventListener('keydown', function (e) {
-                if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
-                    e.preventDefault();
-                    var dir = e.key === 'ArrowRight' ? 1 : -1;
-                    var next = (idx + dir + tabs.length) % tabs.length;
-                    selectTab(next);
-                    if (tabs[next]) tabs[next].focus();
-                }
+                var nextIndex = null;
+                if (e.key === 'ArrowRight') nextIndex = (idx + 1) % tabs.length;
+                else if (e.key === 'ArrowLeft') nextIndex = (idx - 1 + tabs.length) % tabs.length;
+                else if (e.key === 'Home') nextIndex = 0;
+                else if (e.key === 'End') nextIndex = tabs.length - 1;
+                if (nextIndex === null) return;
+                e.preventDefault();
+                selectTab(nextIndex);
+                if (tabs[nextIndex]) tabs[nextIndex].focus();
             });
         });
     });
 
-    // 4b. Strife İnteraktif Alt Kontrolleri (Sezon Aşaması, Fikstür İşlemler, Kulüp Seçici, LED Skorboard & Yaka Kartı)
-    document.querySelectorAll('[data-strife-console]').forEach(function (root) {
-        // Normal Sezon / Play-Off Puan Tablosu Geçişi
-        var stageBtns = root.querySelectorAll('[data-strife-stage-btn]');
-        var stageViews = root.querySelectorAll('[data-strife-stage-view]');
-        stageBtns.forEach(function (btn) {
+    // 4b. Ana Sayfa Referans Projeler Sektör Filtresi (Tümü / Kamu & Federasyon / Kurumsal & Sanayi)
+    document.querySelectorAll('[data-project-filter-root]').forEach(function (root) {
+        var buttons = root.querySelectorAll('[data-project-filter]');
+        var cards = root.querySelectorAll('[data-project-card]');
+        var grid = root.querySelector('[data-project-grid]');
+        var statusEl = root.querySelector('[data-project-filter-status]');
+        var isEn = document.documentElement.lang === 'en';
+        if (buttons.length === 0 || cards.length === 0) return;
+
+        buttons.forEach(function (btn) {
             btn.addEventListener('click', function () {
-                var target = btn.getAttribute('data-strife-stage-btn');
-                stageBtns.forEach(function (b) {
+                var filter = btn.getAttribute('data-project-filter') || 'all';
+                var visible = 0;
+
+                buttons.forEach(function (b) {
                     var active = b === btn;
                     b.classList.toggle('is-active', active);
                     b.setAttribute('aria-pressed', active ? 'true' : 'false');
                 });
-                stageViews.forEach(function (view) {
-                    view.hidden = view.getAttribute('data-strife-stage-view') !== target;
+
+                cards.forEach(function (card) {
+                    var sector = (card.getAttribute('data-project-sector') || '').toLowerCase();
+                    var show = filter === 'all' || sector === filter;
+                    card.hidden = !show;
+                    if (show) visible++;
                 });
-            });
-        });
 
-        // Fikstür Satırı & "İşlemler" Maç Denetçisi
-        var matchRows = root.querySelectorAll('[data-strife-match-row]');
-        var titleEl = root.querySelector('[data-strife-inspector-title]');
-        var quartersEl = root.querySelector('[data-strife-inspector-quarters]');
-        var venueEl = root.querySelector('[data-strife-inspector-venue]');
-        var refEl = root.querySelector('[data-strife-inspector-referee]');
-
-        function selectMatchRow(row) {
-            matchRows.forEach(function (r) { r.classList.toggle('is-selected', r === row); });
-            if (titleEl) titleEl.textContent = row.getAttribute('data-match-title') || '';
-            if (quartersEl) quartersEl.textContent = row.getAttribute('data-match-quarters') || '';
-            if (venueEl) venueEl.textContent = row.getAttribute('data-match-venue') || '';
-            if (refEl) refEl.textContent = row.getAttribute('data-match-referee') || '';
-        }
-
-        matchRows.forEach(function (row) {
-            row.addEventListener('click', function () { selectMatchRow(row); });
-        });
-
-        // Kulüp Kartı & Sonuç Widget Seçici
-        var clubBtns = root.querySelectorAll('[data-strife-club-btn]');
-        var clubViews = root.querySelectorAll('[data-strife-club-view]');
-        clubBtns.forEach(function (btn) {
-            btn.addEventListener('click', function () {
-                var clubId = btn.getAttribute('data-strife-club-btn');
-                clubBtns.forEach(function (b) {
-                    var active = b === btn;
-                    b.classList.toggle('is-active', active);
-                    b.setAttribute('aria-pressed', active ? 'true' : 'false');
-                });
-                clubViews.forEach(function (v) {
-                    v.hidden = v.getAttribute('data-strife-club-view') !== clubId;
-                });
-            });
-        });
-
-        // OVR LED Skorboard Canlı Gol & Bayrak Seremonisi Kontrolleri
-        var homeScoreEl = root.querySelector('[data-strife-home-score]');
-        var awayScoreEl = root.querySelector('[data-strife-away-score]');
-        var matchBoardEl = root.querySelector('[data-strife-led-match]');
-        var ceremonyEl = root.querySelector('[data-strife-led-ceremony]');
-        var ceremonyBtn = root.querySelector('[data-strife-ceremony-toggle]');
-
-        root.querySelectorAll('[data-strife-score-btn]').forEach(function (btn) {
-            btn.addEventListener('click', function () {
-                var side = btn.getAttribute('data-strife-score-btn');
-                var targetEl = side === 'home' ? homeScoreEl : awayScoreEl;
-                if (!targetEl) return;
-                var val = parseInt(targetEl.textContent || '0', 10);
-                targetEl.textContent = String((val + 1) % 30);
-                if (ceremonyEl && !ceremonyEl.hidden && matchBoardEl) {
-                    ceremonyEl.hidden = true;
-                    matchBoardEl.hidden = false;
-                    if (ceremonyBtn) {
-                        ceremonyBtn.classList.remove('is-active');
-                        ceremonyBtn.setAttribute('aria-pressed', 'false');
-                    }
+                if (grid) {
+                    grid.classList.toggle('is-filtered', filter !== 'all');
                 }
-            });
-        });
 
-        if (ceremonyBtn && ceremonyEl && matchBoardEl) {
-            ceremonyBtn.addEventListener('click', function () {
-                var showCeremony = ceremonyEl.hidden;
-                ceremonyEl.hidden = !showCeremony;
-                matchBoardEl.hidden = showCeremony;
-                ceremonyBtn.classList.toggle('is-active', showCeremony);
-                ceremonyBtn.setAttribute('aria-pressed', showCeremony ? 'true' : 'false');
-            });
-        }
-
-        // Akreditasyon Yaka Kartı & TV i-Frame Rol Seçici
-        var roleBtns = root.querySelectorAll('[data-strife-role-btn]');
-        var roleViews = root.querySelectorAll('[data-strife-role-view]');
-        roleBtns.forEach(function (btn) {
-            btn.addEventListener('click', function () {
-                var role = btn.getAttribute('data-strife-role-btn');
-                roleBtns.forEach(function (b) {
-                    var active = b === btn;
-                    b.classList.toggle('is-active', active);
-                    b.setAttribute('aria-pressed', active ? 'true' : 'false');
-                });
-                roleViews.forEach(function (v) {
-                    v.hidden = v.getAttribute('data-strife-role-view') !== role;
-                });
-            });
-        });
-    });
-
-    // 4c. Reportql Low-Code SQL, Pivot & Dashboard Tasarlayıcı İnteraktif Konsolu
-    document.querySelectorAll('[data-rql-console]').forEach(function (root) {
-        var sqlCodeEl = root.querySelector('[data-rql-sql-code]');
-        var activeLabelEl = root.querySelector('[data-rql-active-label]');
-        var formatBtns = root.querySelectorAll('[data-rql-format-btn]');
-        var formatViews = root.querySelectorAll('[data-rql-format-view]');
-
-        formatBtns.forEach(function (btn) {
-            btn.addEventListener('click', function () {
-                var fmt = btn.getAttribute('data-rql-format-btn');
-                formatBtns.forEach(function (b) {
-                    var active = b === btn;
-                    b.classList.toggle('is-active', active);
-                    b.setAttribute('aria-selected', active ? 'true' : 'false');
-                });
-                formatViews.forEach(function (v) {
-                    v.hidden = v.getAttribute('data-rql-format-view') !== fmt;
-                });
-                if (sqlCodeEl && btn.getAttribute('data-format-sql')) {
-                    sqlCodeEl.textContent = btn.getAttribute('data-format-sql');
+                if (statusEl) {
+                    statusEl.textContent = isEn
+                        ? visible + ' projects displayed.'
+                        : visible + ' proje listeleniyor.';
                 }
-                if (activeLabelEl && btn.getAttribute('data-format-badge')) {
-                    activeLabelEl.textContent = btn.getAttribute('data-format-badge');
-                }
-            });
-        });
-    });
-
-    // 4d. TORK CRM, Pipeline & Ön Muhasebe İnteraktif Konsolu
-    document.querySelectorAll('[data-tork-console]').forEach(function (root) {
-        var tabBtns = root.querySelectorAll('[data-tork-tab-btn]');
-        var panels = root.querySelectorAll('[data-tork-panel]');
-
-        tabBtns.forEach(function (btn) {
-            btn.addEventListener('click', function () {
-                var target = btn.getAttribute('data-tork-tab-btn');
-                tabBtns.forEach(function (b) {
-                    var active = b === btn;
-                    b.classList.toggle('is-active', active);
-                    b.setAttribute('aria-selected', active ? 'true' : 'false');
-                });
-                panels.forEach(function (p) {
-                    p.hidden = p.getAttribute('data-tork-panel') !== target;
-                });
-            });
-        });
-    });
-
-    // 4e. Klinitra Sağlık Yapay Zeka Modülleri İnteraktif Konsolu
-    document.querySelectorAll('[data-klinitra-console]').forEach(function (root) {
-        var tabBtns = root.querySelectorAll('[data-klinitra-tab-btn]');
-        var panels = root.querySelectorAll('[data-klinitra-panel]');
-
-        tabBtns.forEach(function (btn) {
-            btn.addEventListener('click', function () {
-                var target = btn.getAttribute('data-klinitra-tab-btn');
-                tabBtns.forEach(function (b) {
-                    var active = b === btn;
-                    b.classList.toggle('is-active', active);
-                    b.setAttribute('aria-selected', active ? 'true' : 'false');
-                });
-                panels.forEach(function (p) {
-                    p.hidden = p.getAttribute('data-klinitra-panel') !== target;
-                });
             });
         });
     });
@@ -528,7 +424,7 @@
         });
     });
 
-    // 10. Çerez ve Analitik İzin Yönetimi
+    // 8. Çerez ve Analitik İzin Yönetimi
     var banner = document.getElementById('kuadron-cookie-banner');
     var consentKey = 'kuadron-analytics-consent';
     var gaId = (banner && banner.dataset.analyticsId) || '';

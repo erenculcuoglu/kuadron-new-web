@@ -18,7 +18,10 @@
     <div class="rql-tabs" role="tablist" aria-label="@(Lang == "tr" ? "Reportql Rapor Formatları" : "Reportql Output Formats")">
         <button type="button"
                 role="tab"
+                id="@($"rql-tab-{Lang}-dashboard")"
+                aria-controls="@($"rql-panel-{Lang}-dashboard")"
                 aria-selected="true"
+                tabindex="0"
                 class="rql-tab is-active"
                 data-rql-format-btn="dashboard"
                 data-format-sql="@DashboardSql"
@@ -28,7 +31,10 @@
         </button>
         <button type="button"
                 role="tab"
+                id="@($"rql-tab-{Lang}-pivot")"
+                aria-controls="@($"rql-panel-{Lang}-pivot")"
                 aria-selected="false"
+                tabindex="-1"
                 class="rql-tab"
                 data-rql-format-btn="pivot"
                 data-format-sql="@PivotSql"
@@ -38,7 +44,10 @@
         </button>
         <button type="button"
                 role="tab"
+                id="@($"rql-tab-{Lang}-table")"
+                aria-controls="@($"rql-panel-{Lang}-table")"
                 aria-selected="false"
+                tabindex="-1"
                 class="rql-tab"
                 data-rql-format-btn="table"
                 data-format-sql="@TableSql"
@@ -72,7 +81,11 @@
             </div>
 
             <!-- VIEW 1: DASHBOARD & CHART (Default) -->
-            <div class="rql-view" data-rql-format-view="dashboard">
+            <div class="rql-view"
+                 role="tabpanel"
+                 id="@($"rql-panel-{Lang}-dashboard")"
+                 aria-labelledby="@($"rql-tab-{Lang}-dashboard")"
+                 data-rql-format-view="dashboard">
                 <div class="rql-kpi-grid">
                     @foreach (var kpi in KpiSummary)
                     {
@@ -110,7 +123,12 @@
             </div>
 
             <!-- VIEW 2: PIVOT MATRIX -->
-            <div class="rql-view" data-rql-format-view="pivot" hidden>
+            <div class="rql-view"
+                 role="tabpanel"
+                 id="@($"rql-panel-{Lang}-pivot")"
+                 aria-labelledby="@($"rql-tab-{Lang}-pivot")"
+                 data-rql-format-view="pivot"
+                 hidden>
                 <div class="rql-table-scroll" tabindex="0" role="region" aria-label="Pivot Matrix">
                     <table class="rql-data-table rql-pivot-table">
                         <thead>
@@ -151,7 +169,12 @@
             </div>
 
             <!-- VIEW 3: TABLE REPORT -->
-            <div class="rql-view" data-rql-format-view="table" hidden>
+            <div class="rql-view"
+                 role="tabpanel"
+                 id="@($"rql-panel-{Lang}-table")"
+                 aria-labelledby="@($"rql-tab-{Lang}-table")"
+                 data-rql-format-view="table"
+                 hidden>
                 <div class="rql-table-scroll" tabindex="0" role="region" aria-label="SQL Table Report">
                     <table class="rql-data-table">
                         <thead>

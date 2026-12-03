@@ -36,7 +36,10 @@
     <div class="tork-tabs" role="tablist" aria-label="@(Lang == "tr" ? "TORK Ana Modülleri" : "TORK Core Modules")">
         <button type="button"
                 role="tab"
+                id="@($"tork-tab-{Lang}-sales")"
+                aria-controls="@($"tork-panel-{Lang}-sales")"
                 aria-selected="true"
+                tabindex="0"
                 class="tork-tab is-active"
                 data-tork-tab-btn="sales">
             <span class="tork-tab-code">01</span>
@@ -44,7 +47,10 @@
         </button>
         <button type="button"
                 role="tab"
+                id="@($"tork-tab-{Lang}-work")"
+                aria-controls="@($"tork-panel-{Lang}-work")"
                 aria-selected="false"
+                tabindex="-1"
                 class="tork-tab"
                 data-tork-tab-btn="work">
             <span class="tork-tab-code">02</span>
@@ -52,7 +58,10 @@
         </button>
         <button type="button"
                 role="tab"
+                id="@($"tork-tab-{Lang}-finance")"
+                aria-controls="@($"tork-panel-{Lang}-finance")"
                 aria-selected="false"
+                tabindex="-1"
                 class="tork-tab"
                 data-tork-tab-btn="finance">
             <span class="tork-tab-code">03</span>
@@ -61,7 +70,11 @@
     </div>
 
     <!-- PANEL 1: SATIŞ (Teklifler, Müşteri Siparişleri, Tedarik Siparişleri, Müşteri ve Tedarikçiler, Ürün ve Hizmetler) -->
-    <div class="tork-panel" data-tork-panel="sales">
+    <div class="tork-panel"
+         role="tabpanel"
+         id="@($"tork-panel-{Lang}-sales")"
+         aria-labelledby="@($"tork-tab-{Lang}-sales")"
+         data-tork-panel="sales">
         <div class="tork-submodule-bar">
             @foreach (var sub in SalesSubmodules)
             {
@@ -102,7 +115,12 @@
     </div>
 
     <!-- PANEL 2: İŞ TAKİBİ (Akış, Aktivite ve Görevler, Takvim, Onay Süreçlerim, Formlar) -->
-    <div class="tork-panel" data-tork-panel="work" hidden>
+    <div class="tork-panel"
+         role="tabpanel"
+         id="@($"tork-panel-{Lang}-work")"
+         aria-labelledby="@($"tork-tab-{Lang}-work")"
+         data-tork-panel="work"
+         hidden>
         <div class="tork-submodule-bar">
             @foreach (var sub in WorkSubmodules)
             {
@@ -134,7 +152,12 @@
     </div>
 
     <!-- PANEL 3: FİNANS (Faturalar, Borç, Masraf ve Ödemeler, Çek ve Senetler, Kasa ve Banka Hesapları) -->
-    <div class="tork-panel" data-tork-panel="finance" hidden>
+    <div class="tork-panel"
+         role="tabpanel"
+         id="@($"tork-panel-{Lang}-finance")"
+         aria-labelledby="@($"tork-tab-{Lang}-finance")"
+         data-tork-panel="finance"
+         hidden>
         <div class="tork-submodule-bar">
             @foreach (var sub in FinanceSubmodules)
             {
@@ -220,11 +243,11 @@
     private PipelineColumn[] PipelineColumns => Lang == "tr"
         ? [
             new("Tanışma & Görüşülüyor", "#0284c7", [
-                new("KUA260721", "OzBI Yıllık Lisans Teklifi", "Antik Aerosol", "543.514 ₺", "ER"),
+                new("KUA260721", "TORK Kurumsal Lisans Teklifi", "Antik Aerosol", "543.514 ₺", "ER"),
                 new("KUA260804", "Kurumsal Lisans Teklifi", "Mevlana Petrol", "342.360 ₺", "ER")
             ]),
             new("Pazarlık", "#f59e0b", [
-                new("KUA260720", "OzBI Yıllık Lisans", "Rena Tasarım", "288.742 ₺", "ER"),
+                new("KUA260720", "TORK Yıllık Lisans", "Rena Tasarım", "288.742 ₺", "ER"),
                 new("RQ250423", "Reportql Lisans Teklifi", "Özrize Gıda", "247.925 ₺", "ER")
             ]),
             new("Kazanıldı → Sipariş", "#10b981", [
@@ -234,11 +257,11 @@
         ]
         : [
             new("Discovery & Discussion", "#0284c7", [
-                new("KUA260721", "OzBI Annual License Quote", "Antik Aerosol", "₺543,514", "ER"),
+                new("KUA260721", "TORK Enterprise License Quote", "Antik Aerosol", "₺543,514", "ER"),
                 new("KUA260804", "Enterprise License Quote", "Mevlana Petrol", "₺342,360", "ER")
             ]),
             new("Negotiation", "#f59e0b", [
-                new("KUA260720", "OzBI Annual License", "Rena Design", "₺288,742", "ER"),
+                new("KUA260720", "TORK Annual License", "Rena Design", "₺288,742", "ER"),
                 new("RQ250423", "Reportql License Quote", "Özrize Food", "₺247,925", "ER")
             ]),
             new("Won → Customer Order", "#10b981", [

@@ -1,10 +1,9 @@
 @inherits LayoutComponentBase
 @inject IHttpContextAccessor HttpContextAccessor
+@inject SiteDataService SiteData
 @{
-    var path = HttpContextAccessor.HttpContext?.Request.Path.Value ?? "/";
-    var lang = path.Equals("/en", StringComparison.OrdinalIgnoreCase) || path.StartsWith("/en/", StringComparison.OrdinalIgnoreCase)
-        ? "en"
-        : "tr";
+    var path = SiteDataService.GetEffectivePath(HttpContextAccessor.HttpContext);
+    var lang = SiteData.DetectLocale(path);
 }
 
 <a class="skip-link" href="#main-content">@(lang == "tr" ? "Ana içeriğe geç" : "Skip to content")</a>

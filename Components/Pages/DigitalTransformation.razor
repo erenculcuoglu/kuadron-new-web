@@ -21,10 +21,10 @@
                          decoding="async"
                          class="dt-studio-photo" />
                     <div class="p-5 sm:p-6">
-                        <p class="font-mono text-xs font-semibold uppercase tracking-wider text-[#FBB040]">
+                        <p class="font-mono text-xs font-semibold uppercase tracking-wider text-[var(--brand-amber-text)]">
                             @(IsTr ? "İŞ YAZILIMLARI & SAĞLIK TEKNOLOJİLERİ" : "BUSINESS SOFTWARE & HEALTHCARE AI")
                         </p>
-                        <h2 class="mt-2 text-lg font-bold text-white sm:text-xl">
+                        <h2 class="mt-2 text-lg font-bold text-[var(--text-primary)] sm:text-xl">
                             @(IsTr
                                 ? "Kurumsal Yönetimden Klinik Süreçlere Uçtan Uca Yapay Zeka Çözümleri"
                                 : "End-to-End AI Solutions from Enterprise Operations to Healthcare")
@@ -155,7 +155,7 @@
                             <span class="inline-flex items-center rounded-full bg-[var(--brand-amber-bg)] px-3 py-1 font-mono text-xs font-semibold text-[var(--brand-amber-text)]">
                                 @pillar.Badge
                             </span>
-                            <span class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#0b1424] text-[#FBB040]">
+                            <span class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--brand-amber-bg)] text-[var(--brand-amber-text)]">
                                 <Icon Name="@pillar.Icon" Class="h-5 w-5" />
                             </span>
                         </div>

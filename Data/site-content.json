@@ -1,6 +1,6 @@
 {
   "company": {
-    "legalNameTR": "Kuadron Bilişim Teknolojileri Ltd. Şti.",
+    "legalNameTR": "Kuadron Bilişim Teknolojileri A.Ş.",
     "legalNameEN": "Kuadron Information Technologies Inc.",
     "addressLines": [
       "OSTİM OSB MAH. 100.YIL BLV. NO: 55 E",
@@ -39,40 +39,40 @@
       }
     ],
     "campusLabelTR": "OSTİM Teknopark • Ankara",
-    "campusLabelEN": "OSTIM Technopark • Ankara, Türkiye"
+    "campusLabelEN": "OSTİM Technopark • Ankara, Türkiye"
   },
   "routes": [
     {
       "tr": "/",
-      "en": "/en/"
+      "en": "/en"
     },
     {
-      "tr": "/hakkimizda/",
-      "en": "/en/about-us/"
+      "tr": "/hakkimizda",
+      "en": "/en/about-us"
     },
     {
-      "tr": "/bayilik/",
-      "en": "/en/franchising/"
+      "tr": "/bayilik",
+      "en": "/en/franchising"
     },
     {
-      "tr": "/haberler/",
-      "en": "/en/news/"
+      "tr": "/haberler",
+      "en": "/en/news"
     },
     {
-      "tr": "/yazilim-gelistirme/",
-      "en": "/en/software-development/"
+      "tr": "/yazilim-gelistirme",
+      "en": "/en/software-development"
     },
     {
-      "tr": "/urun-gelistirme/",
-      "en": "/en/product-development/"
+      "tr": "/urun-gelistirme",
+      "en": "/en/product-development"
     },
     {
-      "tr": "/dijital-donusum-ve-yz-danismanligi/",
-      "en": "/en/digital-transformation-and-ai-consultancy/"
+      "tr": "/dijital-donusum-ve-yz-danismanligi",
+      "en": "/en/digital-transformation-and-ai-consultancy"
     },
     {
-      "tr": "/cerez-politikasi/",
-      "en": "/en/cookie-policy/"
+      "tr": "/cerez-politikasi",
+      "en": "/en/cookie-policy"
     }
   ],
   "content": {
@@ -83,17 +83,17 @@
           {
             "label": "Hakkımızda",
             "href": "/hakkimizda",
-            "desc": "Değerlerimiz, kültürümüz ve OSTİM Teknopark vizyonumuz"
+            "desc": "Değerlerimiz, mühendislik kültürümüz ve kurumsal vizyonumuz"
           },
           {
             "label": "Bayilik",
             "href": "/bayilik",
-            "desc": "OzBI ve Klinitra yapay zeka iş ortaklığı ekosistemine katılın"
+            "desc": "Reportql ve TORK kurumsal yazılım iş ortaklığı ekosistemine katılın"
           },
           {
             "label": "Haberler",
             "href": "/haberler",
-            "desc": "Basında Kuadron, ürün lansmanları ve sektörel yansımalar"
+            "desc": "Basında Kuadron, röportajlar ve sektörel yansımalar"
           }
         ],
         "servicesLabel": "Hizmetlerimiz",
@@ -101,27 +101,27 @@
           {
             "label": "Yazılım Geliştirme",
             "href": "/yazilim-gelistirme",
-            "desc": "Çevik prensiplerle kuruma özel web, mobil ve masaüstü sistemler"
+            "desc": "Kamu ve özel sektöre özel yüksek güvenlikli web, mobil ve kurumsal sistemler"
           },
           {
             "label": "Ürün Geliştirme",
             "href": "/urun-gelistirme",
-            "desc": "Fikirden ticarileştirmeye SaaS, bulut ve yapay zeka yazılım ürünleri"
+            "desc": "Fikirden ticarileştirmeye bulut tabanlı iş yönetimi ve SQL raporlama ürünleri"
           },
           {
             "label": "Dijital Dönüşüm ve YZ Danışmanlığı",
             "href": "/dijital-donusum-ve-yz-danismanligi",
-            "desc": "Adım adım e-Dönüşüm yol haritası, kurumsal YZ mimarisi ve süreç otomasyonu"
+            "desc": "Uçtan uca dijital dönüşüm yol haritası, kurumsal YZ mimarisi ve süreç otomasyonu"
           }
         ],
         "directLinks": [
           {
-            "label": "Referanslar",
+            "label": "Projelerimiz",
             "href": "/#referanslar"
           },
           {
-            "label": "İletişim",
-            "href": "/#iletisim"
+            "label": "Ürünlerimiz",
+            "href": "/#urunler"
           }
         ],
         "ctaButton": "İletişime Geçin",
@@ -132,34 +132,41 @@
         "closeMenu": "Menüyü kapat"
       },
       "home": {
-        "metaTitle": "Kuadron Bilişim Teknolojileri | İş Hayatına Değer Katan Yazılım Çözümleri",
-        "metaDescription": "İş yazılımlarında 20 yılı aşkın sektör tecrübemizle ürün ve proje geliştiriyoruz.",
-        "heroTitleLine1": "İş Hayatına Değer Katan",
-        "heroTitleHighlight": "Yazılım Çözümleri",
-        "heroSubtitle": "İş yazılımlarında 20 yılı aşkın sektör tecrübemizle ürün ve proje geliştiriyoruz.",
-        "videoPauseLabel": "Tanıtım videosunu duraklat",
-        "videoPlayLabel": "Tanıtım videosunu oynat",
+        "metaTitle": "Kuadron | Kurumsal Yazılım Mühendisliği ve Bulut Ürünler",
+        "metaDescription": "Kuadron Bilişim Teknolojileri A.Ş.; kamu ve özel sektör için yüksek ölçekli yazılım projeleri ile Reportql ve TORK yazılım ürünlerini geliştirir.",
+        "heroEyebrow": "",
+        "heroTitleLine1": "Kamu ve Kurumsal Ölçekte",
+        "heroTitleHighlight": "Güvenilir Yazılım Çözümleri",
+        "heroSubtitle": "20 yılı aşkın iş yazılımları birikimimizle kamu kurumları, ulusal federasyonlar ve büyük ölçekli işletmeler için sürdürülebilir yazılım projeleri ve bulut ürünler geliştiriyoruz.",
+        "heroPrimaryCtaLabel": "Projelerimizi İnceleyin",
+        "heroPrimaryCtaHref": "#referanslar",
+        "heroSecondaryCtaLabel": "Projenizi Konuşalım",
+        "heroSecondaryCtaHref": "#iletisim",
+        "heroProofEyebrow": "",
+        "heroProofFooter": "",
+        "trustStripLabel": "Kamu ve Kurumsal Referans Kurumlarımız",
         "stats": [
           {
             "value": "20+ Yıl",
-            "label": "İş Yazılımları Deneyimi"
+            "label": "Kurumsal Yazılım Deneyimi"
+          },
+          {
+            "value": "81 İl",
+            "label": "Ulusal Ölçekte Canlı Sistemler"
           },
           {
             "value": "10+ Proje",
-            "label": "Tamamlanan Kurumsal Proje"
+            "label": "Kamu ve Özel Sektör Teslimatı"
           },
           {
-            "value": "5 Ürün",
-            "label": "Tescilli Yazılım ve AI Çözümü"
-          },
-          {
-            "value": "OSTİM",
-            "label": "Teknopark Ar-Ge Merkezi"
+            "value": "2 Ürün",
+            "label": "Tescilli Yazılım Ürünü"
           }
         ],
-        "servicesEyebrow": "Yetkinliklerimiz",
-        "servicesTitle": "Hizmetlerimiz",
-        "servicesDescription": "Ankara OSTİM Teknopark'ta, 4691 sayılı \"Teknoloji Geliştirme Bölgeleri Kanunu\" kapsamında faaliyet gösteren Kuadron Bilişim, işe özel web, mobil ve masaüstü yazılımlar geliştirilerek şirketlerin dijital dönüşüm süreçlerine öncülük eder.",
+        "capabilitiesAnchor": "yetkinlikler",
+        "servicesEyebrow": "Mühendislik Yetkinliklerimiz",
+        "servicesTitle": "Kurumsal Yazılım, Ürün ve Dijital Dönüşüm Disiplinlerimiz",
+        "servicesDescription": "Ankara merkezli mühendislik ekibimiz; kamu ve özel sektör kurumları için uçtan uca yazılım mimarisi, bulut ürün geliştirme ve yapay zeka destekli dijital dönüşüm sunar.",
         "serviceList": [
           {
             "title": "ERP Yazılım",
@@ -217,223 +224,209 @@
             "category": "Kurumsal Dönüşüm"
           }
         ],
-        "pillarsEyebrow": "Yaklaşımımız",
-        "pillarsTitle": "Rekabete odaklanmak yerine müşteri ihtiyaçlarını merkeze alıyoruz.",
-        "pillarsDescription": "Müşterilerimizin bizimle temas ettiği tüm noktalarda yüksek kalite anlayışını benimsiyor, toplam marka değerimizi maksimize etmek için var gücümüzle çalışıyoruz.",
+        "pillarsEyebrow": "Mühendislik Standartlarımız",
+        "pillarsTitle": "Kurumsal yazılımda sürdürülebilir kalite ve uzun vadeli iş ortaklığı.",
+        "pillarsDescription": "Analizden canlıya geçiş ve sonrası desteğe kadar her temas noktasında ölçülebilir kalite, şeffaf iletişim ve yüksek operasyonel süreklilik standartlarıyla çalışıyoruz.",
         "pillars": [
           {
-            "title": "Müşteri Odaklı Yaklaşım",
-            "description": "Müşterilerimizle direkt temas halinde olmaya özen gösteriyoruz.",
+            "title": "Doğrudan Paydaş Uyumu",
+            "description": "Analiz, geliştirme ve canlıya geçiş boyunca kurum içi teknik ve operasyonel ekiplerle birebir çalışıyoruz.",
             "icon": "users"
           },
           {
-            "title": "Kullanıcı Dostu Yazılımlar",
-            "description": "Kullanımı kolay ve arayüzü yalın uygulamalar geliştiriyoruz.",
+            "title": "Yalın ve Benimsenebilir Arayüzler",
+            "description": "Yüksek kullanıcı hacmine sahip kurumlarda hızlı adaptasyon sağlayan sade ve güvenilir ekranlar tasarlıyoruz.",
             "icon": "smartphone"
           },
           {
-            "title": "İşletmeye Özel Çözümler",
-            "description": "Analiz ekibimizin sıkı çalışması ile işinize özel çözüm önerileri sunuyoruz.",
+            "title": "Kuruma Özel Sistem Mimarisi",
+            "description": "İş analizi ve mimari ekibimizle mevcut ERP, veri ve mevzuat yapınıza tam uyumlu yazılımlar geliştiriyoruz.",
             "icon": "code"
           },
           {
-            "title": "Bütünsel Yaklaşım",
-            "description": "Dijitalleşmenin her kademeye yayılmasını sağlıyor, departmanlar arası verimliliği artırıyoruz.",
+            "title": "Bütünsel Süreklilik",
+            "description": "Departmanlar arası kopuk süreçleri tek platformda birleştirerek uçtan uca izlenebilirlik ve verimlilik sağlıyoruz.",
             "icon": "layers"
           }
         ],
         "projectsAnchor": "referanslar",
         "projectsEyebrow": "Referans Projelerimiz",
-        "projectsTitle": "Kamu ve Özel Sektörde Ölçeklenebilir Sistemler",
-        "projectsSubtitle": "Federasyonlardan yüzlerce şubeli kurumlara kadar yüksek güvenlikli, sürdürülebilir dijital altyapılar inşa ediyoruz.",
-        "viewAllProjectsLabel": "Tüm Projeleri İncele",
+        "projectsTitle": "Kamu ve Özel Sektörde Ölçeklenebilir Kurumsal Sistemler",
+        "projectsSubtitle": "Ulusal federasyonlardan 81 ile yayılan kamu ve kurumsal ağlara kadar yüksek güvenlikli, kesintisiz çalışan dijital altyapılar tasarlayıp teslim ediyoruz.",
+        "viewAllProjectsLabel": "Tüm Projeleri ve Sürecimizi İncele",
         "viewAllProjectsHref": "/yazilim-gelistirme",
-        "productsEyebrow": "Çözümlerimiz",
-        "productsTitle": "Kendi Ar-Ge Gücümüzle Geliştirdiğimiz Bulut Ürünler",
-        "productsSubtitle": "Yatırım maliyetine katlanmadan, platformdan bağımsız çalışmayı sağlayan tescilli yazılım çözümlerimiz.",
+        "productsAnchor": "urunler",
+        "productsEyebrow": "Ürünlerimiz",
+        "productsTitle": "Kendi Ar-Ge Gücümüzle Geliştirdiğimiz Yazılım Ürünleri",
+        "productsSubtitle": "Kurumsal proje deneyimimizden doğan, veri raporlama ve iş yönetimi süreçlerini sadeleştiren iki tescilli yazılım ürünümüz: Reportql ve TORK.",
         "viewAllProductsLabel": "Ürün Geliştirme Sürecimiz",
         "viewAllProductsHref": "/urun-gelistirme",
-        "testimonialsEyebrow": "Müşteri Deneyimleri",
-        "testimonialsTitle": "Bizi bir de müşterilerimizden dinleyin!"
+        "testimonialsEyebrow": "Müşteri Görüşleri",
+        "testimonialsTitle": "Kamu ve Kurumsal İş Ortaklarımızdan"
       },
       "projects": [
-        {
-          "id": "sutopu-sys",
-          "client": "Türkiye Sutopu Federasyonu",
-          "title": "Sutopu Yönetim Sistemi (SYS)",
-          "description": "Hayata geçecek sistem üzerinden federasyonun düzenlediği müsabakaların daha rahat izlenebilmesi ve yönetilmesinin yanında oyun istatistiklerinin kolayca raporlanması hedeflenmektedir.",
-          "features": [
-            "Hakem, Sporcu, Antrenör, Personel Yönetimi",
-            "Müsabaka Yönetimi",
-            "Ceza Modülü",
-            "Karar Destek Modülü",
-            "Web ve Mobil Uyumlu",
-            "Raporlama"
-          ],
-          "image": "/uploads/su-topu-fed.jpg",
-          "homeImage": "/uploads/su-topu-fed.jpg",
-          "url": "https://sutopu.gov.tr/",
-          "ctaLabel": "Detaylı Bilgi",
-          "featuredOnHome": true,
-          "categoryBadge": "Spor Federasyonu Otomasyonu"
-        },
-        {
-          "id": "tarim-kredi-intranet",
-          "client": "Türkiye Tarım Kredi Kooperatifleri",
-          "title": "İntranet Projesi",
-          "description": "Türkiye'de 800 binden fazla iş ortağı ile yüzlerce noktadan hizmet veren Tarım Kredi marketlerin iç iletişimini güçlendirmeyi hedefleyen intranet projesi ile işte verimlilik kat ve kat artacak.",
-          "features": [
-            "Kullanıcı Yönetimi ve Yetkilendirme",
-            "Duyuru/Haber Modülü",
-            "İnsan Kaynakları Süreçleri Modülü",
-            "Talep Yönetimi Modülü"
-          ],
-          "image": "/uploads/tarim-kredi-kooperatifi.jpg",
-          "homeImage": "/uploads/tarim-kredi-kooperatifi.jpg",
-          "url": "https://www.tarimkredi.org.tr/",
-          "ctaLabel": "Detaylı Bilgi",
-          "featuredOnHome": true,
-          "categoryBadge": "Kurumsal İntranet & B2E"
-        },
-        {
-          "id": "parkim-crm",
-          "client": "Parkim Parfüm Plastik ve Kimya",
-          "title": "CRM Sistemi",
-          "description": "Parkim'in iş dinamikleri özelinde yapılan analiz neticesinde firmanın müşterilere verdiği teklif ve sipariş süreçleri Mikro ile entegre çalışacak şekilde geliştiriliyor.",
-          "features": [
-            "Mikro Entegrasyonu",
-            "CRM",
-            "İş Takibi",
-            "İç İletişim"
-          ],
-          "image": "/uploads/prj-parkim-crm-min.jpg",
-          "url": "http://www.parkimgroup.com/",
-          "ctaLabel": "Detaylı Bilgi",
-          "featuredOnHome": false,
-          "categoryBadge": "ERP Entegreli CRM"
-        },
-        {
-          "id": "cinigaz-kys",
-          "client": "Kütahya Çini Gaz Dağıtım",
-          "title": "Kalite Yönetim Sistemi",
-          "description": "Kütahya Çini Gaz’ın abonelerine verdiği hizmeti daha tutarlı ve sürdürülebilir kılması amacıyla çalışmalarımız devam ediyor.",
-          "features": [
-            "Kalite Yönetimi ve Planlama",
-            "Kalite Güvence ve Kontrol"
-          ],
-          "image": "/uploads/kutahya-cini-gaz--min.jpg",
-          "homeImage": "/uploads/kutahya-cini-gaz.jpg",
-          "url": "https://www.cinigaz.com/",
-          "ctaLabel": "Detaylı Bilgi",
-          "featuredOnHome": true,
-          "categoryBadge": "Kalite Yönetim Sistemi"
-        },
-        {
-          "id": "abb-veri-toplama",
-          "client": "Ankara Büyükşehir Belediyesi",
-          "title": "Veri Toplama Uygulaması",
-          "description": "ABB iştiraklerinde toplanan verinin merkeze aktarılarak belediyenin data odaklı bir yapıya geçmesi için veri toplama uygulaması hayata geçirildi.",
-          "features": [
-            "Veri Toplama",
-            "Raporlama",
-            "Data Odaklı Çalışma",
-            "Merkezi Yönetim"
-          ],
-          "image": "/uploads/prj-abb-veri-toplama---min.jpg",
-          "url": "https://www.ankara.bel.tr",
-          "ctaLabel": "Detaylı Bilgi",
-          "featuredOnHome": false,
-          "categoryBadge": "Kamu Veri Mimarisi"
-        },
         {
           "id": "tigem-bayi-otomasyon",
           "client": "TİGEM",
           "title": "Bayi Otomasyon Sistemi",
-          "description": "Hayata geçirilen yazılım ile TİGEM, 81 ile yayılmış 280’in üzerinde bayi ve 14 tarım işletmesine yönelik tohum satışını online ortamda rahatlıkla yönetiyor.",
+          "description": "TİGEM’in 81 ile yayılmış 280’in üzerindeki bayi ve 14 tarım işletmesine yönelik tohum satış, sipariş ve dağıtım operasyonlarını bulut ortamında yüksek güvenlikle yöneten ulusal bayi otomasyon platformudur.",
           "features": [
-            "Bulut Tabanlı Teknoloji",
-            "Yüksek Güvenlik",
-            "Yalın Arayüz",
-            "Mobil Uyumlu"
+            "Bulut Tabanlı Mimari",
+            "Yüksek Güvenlik ve Yetkilendirme",
+            "Yalın Operasyon Arayüzü",
+            "Mobil Uyumlu Bayi Portalı"
           ],
           "image": "/uploads/prj-bayi-otomaton-tigem-min.jpg",
           "homeImage": "/uploads/tigem-bayi-otomasyon.jpg",
+          "imageAlt": "TİGEM 81 il ve 280+ bayi ağı için geliştirilen ulusal bayi otomasyon sistemi",
           "url": "https://www.tigem.gov.tr/",
-          "ctaLabel": "Detaylı Bilgi",
+          "ctaLabel": "Kurum Web Sitesi",
           "featuredOnHome": true,
-          "categoryBadge": "Ulusal Bayi Ağı Otomasyonu"
+          "categoryBadge": "Ulusal Bayi Ağı Otomasyonu",
+          "sector": "public",
+          "sectorLabel": "Kamu & Federasyon",
+          "scaleMetric": "81 İl • 280+ Bayi • 14 İşletme",
+          "status": "Canlıda"
+        },
+        {
+          "id": "tarim-kredi-intranet",
+          "client": "Türkiye Tarım Kredi Kooperatifleri",
+          "title": "Kurumsal İntranet Platformu",
+          "description": "Türkiye genelinde 800 binden fazla iş ortağına ve yüzlerce hizmet noktasına sahip Tarım Kredi ekosistemi için geliştirilen kurumsal intranet platformu; kurum içi iletişim, İK süreçleri ve merkezi talep yönetimini tek çatı altında toplar.",
+          "features": [
+            "Kullanıcı Yönetimi ve Rol Yetkilendirme",
+            "Kurumsal Duyuru ve Haber Modülü",
+            "İnsan Kaynakları Süreçleri Modülü",
+            "Merkezi Talep Yönetimi Modülü"
+          ],
+          "image": "/uploads/tarim-kredi-kooperatifi.jpg",
+          "homeImage": "/uploads/tarim-kredi-kooperatifi.jpg",
+          "imageAlt": "Türkiye Tarım Kredi Kooperatifleri 800 binden fazla iş ortağına yönelik kurumsal B2E intranet platformu",
+          "url": "https://www.tarimkredi.org.tr/",
+          "ctaLabel": "Kurum Web Sitesi",
+          "featuredOnHome": true,
+          "categoryBadge": "Kurumsal İntranet & B2E",
+          "sector": "enterprise",
+          "sectorLabel": "Kurumsal & Sanayi",
+          "scaleMetric": "800.000+ İş Ortağı Ağı",
+          "status": "Canlıda"
+        },
+        {
+          "id": "abb-veri-toplama",
+          "client": "Ankara Büyükşehir Belediyesi",
+          "title": "Merkezi Veri Toplama Uygulaması",
+          "description": "Ankara Büyükşehir Belediyesi iştiraklerinden gelen operasyonel verilerin merkezi bir platformda toplanması, doğrulanması ve veriye dayalı karar destek raporlaması üretilmesi amacıyla hayata geçirilmiştir.",
+          "features": [
+            "İştirakler Arası Veri Toplama",
+            "Yönetici Karar Destek Raporlaması",
+            "Veri Odaklı İzleme Altyapısı",
+            "Merkezi Yetki ve Yönetim"
+          ],
+          "image": "/uploads/prj-abb-veri-toplama---min.jpg",
+          "homeImage": "/uploads/prj-abb-veri-toplama---min.jpg",
+          "imageAlt": "Ankara Büyükşehir Belediyesi iştirakleri için merkezi veri toplama ve raporlama mimarisi",
+          "url": "https://www.ankara.bel.tr/",
+          "ctaLabel": "Kurum Web Sitesi",
+          "featuredOnHome": true,
+          "categoryBadge": "Kamu Veri Mimarisi",
+          "sector": "public",
+          "sectorLabel": "Kamu & Federasyon",
+          "scaleMetric": "Büyükşehir İştirak Ağı",
+          "status": "Canlıda"
+        },
+        {
+          "id": "sutopu-sys",
+          "client": "Türkiye Sutopu Federasyonu",
+          "title": "Sutopu Yönetim Sistemi (SYS)",
+          "description": "Türkiye Sutopu Federasyonu’nun ulusal müsabaka, lisans ve disiplin süreçlerini tek merkezden yönetmek üzere geliştirilen platform; hakem, sporcu ve müsabaka istatistiklerinin uçtan uca izlenmesini ve raporlanmasını sağlar.",
+          "features": [
+            "Hakem, Sporcu, Antrenör ve Personel Yönetimi",
+            "Ulusal Müsabaka Yönetimi",
+            "Disiplin ve Ceza Modülü",
+            "Karar Destek ve İstatistik Raporlama",
+            "Web ve Mobil Uyumlu Mimari"
+          ],
+          "image": "/uploads/su-topu-fed.jpg",
+          "homeImage": "/uploads/su-topu-fed.jpg",
+          "imageAlt": "Türkiye Sutopu Federasyonu ulusal müsabaka ve sporcu yönetimi platformu SYS",
+          "url": "https://sutopu.gov.tr/",
+          "ctaLabel": "Kurum Web Sitesi",
+          "featuredOnHome": true,
+          "categoryBadge": "Spor Federasyonu Otomasyonu",
+          "sector": "public",
+          "sectorLabel": "Kamu & Federasyon",
+          "scaleMetric": "Ulusal Federasyon Platformu",
+          "status": "Canlıda"
+        },
+        {
+          "id": "cinigaz-kys",
+          "client": "Kütahya Çini Gaz Dağıtım",
+          "title": "Kalite Yönetim Sistemi (KYS)",
+          "description": "Kütahya Çini Gaz’ın abonelere sunduğu enerji dağıtım hizmetini standartlara tam uyumlu ve sürdürülebilir biçimde yönetmesi için geliştirilen Kalite Yönetim Sistemi, denetim ve kalite güvence süreçlerini dijitalleştirir.",
+          "features": [
+            "Kalite Yönetimi ve Süreç Planlama",
+            "Kalite Güvence ve Denetim Kontrolü",
+            "Standart Uyumluluk Takibi",
+            "Kurumsal Raporlama"
+          ],
+          "image": "/uploads/kutahya-cini-gaz--min.jpg",
+          "homeImage": "/uploads/kutahya-cini-gaz.jpg",
+          "imageAlt": "Kütahya Çini Gaz Dağıtım için geliştirilen kurumsal Kalite Yönetim Sistemi",
+          "url": "https://www.cinigaz.com/",
+          "ctaLabel": "Kurum Web Sitesi",
+          "featuredOnHome": true,
+          "categoryBadge": "Kalite Yönetim Sistemi",
+          "sector": "enterprise",
+          "sectorLabel": "Kurumsal & Sanayi",
+          "scaleMetric": "İl Geneli Enerji Dağıtımı",
+          "status": "Canlıda"
+        },
+        {
+          "id": "parkim-crm",
+          "client": "Parkim Parfüm Plastik ve Kimya",
+          "title": "ERP Entegreli CRM Sistemi",
+          "description": "Parkim’in üretim ve satış dinamiklerine özel analiz edilerek geliştirilen CRM platformu; müşteri teklif, sipariş ve iş takip süreçlerini Mikro ERP ile çift yönlü ve kesintisiz entegre eder.",
+          "features": [
+            "Çift Yönlü Mikro ERP Entegrasyonu",
+            "Teklif ve Sipariş Yönetimi (CRM)",
+            "Operasyonel İş Takibi",
+            "Kurum İçi İletişim"
+          ],
+          "image": "/uploads/prj-parkim-crm-min.jpg",
+          "homeImage": "/uploads/prj-parkim-crm-min.jpg",
+          "imageAlt": "Parkim Grup için Mikro ERP entegreli kurumsal CRM ve sipariş yönetim sistemi",
+          "url": "https://www.parkimgroup.com/",
+          "ctaLabel": "Kurum Web Sitesi",
+          "featuredOnHome": true,
+          "categoryBadge": "ERP Entegreli CRM",
+          "sector": "enterprise",
+          "sectorLabel": "Kurumsal & Sanayi",
+          "scaleMetric": "Mikro ERP Entegreli",
+          "status": "Canlıda"
         },
         {
           "id": "tigem-at-ihale",
           "client": "TİGEM",
           "title": "Elektronik Ortamda At İhale Sistemi",
-          "description": "Uygulama, TİGEM tarafından üretilen safkan atların elektronik ortamda satışlarının yapılması için kodlandı ve kabulü gerçekleştirildi.",
+          "description": "TİGEM tarafından yetiştirilen safkan atların şeffaf, denetlenebilir ve yüksek erişilebilirlikli elektronik ihale süreçleriyle satışa sunulması için geliştirilip kabulü tamamlanan ulusal e-ihale sistemidir.",
           "features": [
-            "İhale Yönetimi",
-            "Satış Yönetimi",
-            "Talep Toplama Ekranı"
+            "Elektronik İhale Yönetimi",
+            "Şeffaf Satış ve Teklif Süreci",
+            "Katılımcı ve Talep Toplama Ekranı"
           ],
           "image": "/uploads/prj-at-ihale-sistemi-tigem-min.jpg",
+          "imageAlt": "TİGEM safkan at satışları için geliştirilen elektronik ihale platformu",
           "url": "https://www.tigem.gov.tr/",
-          "ctaLabel": "Detaylı Bilgi",
+          "ctaLabel": "Kurum Web Sitesi",
           "featuredOnHome": false,
-          "categoryBadge": "E-İhale & Satış Platformu"
+          "categoryBadge": "E-İhale & Satış Platformu",
+          "sector": "public",
+          "sectorLabel": "Kamu & Federasyon",
+          "scaleMetric": "Ulusal Elektronik İhale",
+          "status": "Teslim Edildi"
         }
       ],
       "products": [
-        {
-          "id": "ozbi",
-          "name": "OzBI",
-          "tagline": "ERP Verinizle Konuşan Yapay Zeka ve Agent Modu",
-          "description": "Kuadron’un lokomotif yapay zeka ürünü OzBI ile Logo, Mikro ve SQL verilerinize doğal dilde sorular sorun. Agent Modu sayesinde çapraz SQL sorguları çalıştırarak ciro tahminleme, stok risk analizi, FAVÖK trendi ve kök neden raporlarını saniyeler içinde üretin.",
-          "features": [
-            "Agent Modu: Çoklu SQL ile Kök Neden ve Tahminleme Raporu",
-            "Logo, Mikro ve SQL Veritabanlarıyla Doğrudan Entegrasyon",
-            "Ciro, Stok Riski, FAVÖK ve Şube Katkı Marjı Senaryoları",
-            "Veri Gizliliğine Uygun Yerel (On-Prem) veya Hibrit Kurulum"
-          ],
-          "visual": "ozbi-flow",
-          "url": "https://www.ozbiapp.com.tr/",
-          "ctaLabel": "OzBI’ı Keşfedin",
-          "statusBadge": "Lokomotif Ürün / Yapay Zeka",
-          "isNew": true,
-          "featuredOnHome": true
-        },
-        {
-          "id": "klinitra",
-          "name": "Klinitra",
-          "tagline": "Sağlık İçin Yapay Zeka Ürünleri",
-          "description": "Hekimler, sağlık kurumları ve sigorta şirketleri için geliştirilen yapay zeka destekli sağlık teknolojisi ailesi. e-Nabız uyumlu klinik özet, muayenehane yönetimi (MBYS), sigorta risk analizi, erken tanı öngörüsü ve hastane iş zekasını tek ekosistemde birleştirir.",
-          "features": [
-            "Klinitra AI: Hekimler İçin Klinik Özet ve Sesli Asistan",
-            "Klinitra MBYS: Muayenehane Yönetimi ve Otomatik SYS Gönderimi",
-            "Klinitra Sigorta AI: 0–100 Açıklanabilir Risk Skoru ve Provizyon",
-            "Tanı Öngörü API ve Hastane Yönetimi İçin Klinitra BI"
-          ],
-          "visual": "klinitra-suite",
-          "url": "https://www.klinitra.com/",
-          "ctaLabel": "Klinitra’yı Keşfedin",
-          "statusBadge": "Yeni Ürün / Sağlıkta Yapay Zeka",
-          "isNew": true,
-          "featuredOnHome": true
-        },
-        {
-          "id": "strife",
-          "name": "Strife",
-          "tagline": "Spor Yönetimini Yeniden Tanımlayan Etkinlik, Turnuva ve Saha İçi (OVR) Platformu",
-          "description": "Tek veya çok branşlı takım ve bireysel spor organizasyonlarında etkinlik akreditasyonunu, dinamik turnuva kurgularını ve saha içi oyun yönetimini tek platformda birleştirir. Kura çekimi, fikstür, OVR saha içi sonuç sistemleri, LED skorboard ve canlı yayın widget’larını uçtan uca yönetin.",
-          "features": [
-            "Etkinlik & Akreditasyon: Kulüp/Sporcu Kaydı, Dış Portal ve Özel Yaka Kartı Basımı",
-            "Dinamik Turnuva Motoru: Lig Usulü (Round Robin), Tek Eleme, Sıralama ve Otomatik Kura",
-            "Oyun Yönetimi & OVR: Saha İçi Sonuç Sistemleri, LED Skorboard ve Bayrak Seremonisi",
-            "Canlı Yayın & İstatistik: NTV, Eurosport, TRT i-Frame Widget, API ve Kapanış Raporları"
-          ],
-          "visual": "strife-suite",
-          "url": "/#iletisim",
-          "ctaLabel": "Demo Talep Edin",
-          "statusBadge": "Spor Yönetim Platformu",
-          "featuredOnHome": true
-        },
         {
           "id": "reportql",
           "featuredOnHome": true,
@@ -448,7 +441,7 @@
           ],
           "visual": "reportql-suite",
           "url": "https://www.reportql.com/",
-          "ctaLabel": "Detaylı Bilgi",
+          "ctaLabel": "Reportql’i İnceleyin",
           "statusBadge": "Low-Code SQL & Dashboard"
         },
         {
@@ -465,7 +458,7 @@
           ],
           "visual": "tork-suite",
           "url": "https://torkapp.com",
-          "ctaLabel": "Detaylı Bilgi",
+          "ctaLabel": "TORK’u İnceleyin",
           "statusBadge": "CRM, İş Takibi & Ön Muhasebe"
         }
       ],
@@ -496,237 +489,247 @@
           "role": "LSK Yapısal Ahşap - Yönetici"
         },
         {
-          "quote": "İşletmedeki en büyük problemimiz satış ekibi arasındaki koordinasyon eksikliği idi. Kuadron’un işletmemiz özelinde yaptığı detaylı analiz ile geliştirdiği CRM uygulaması sayesinde şuan işimizle ilgili her türlü bilgiye anında ulaşıyor, ürün/hizmet bazında detaylı raporlama sayesinde veriye dayalı karar alıyoruz.",
+          "quote": "İşletmedeki en büyük problemimiz satış ekibi arasındaki koordinasyon eksikliği idi. Kuadron’un işletmemiz özelinde yaptığı detaylı analiz ile geliştirdiği CRM uygulaması sayesinde şu an işimizle ilgili her türlü bilgiye anında ulaşıyor, ürün/hizmet bazında detaylı raporlama sayesinde veriye dayalı karar alıyoruz.",
           "author": "Fatih Beşel",
           "role": "IOTISS Akıllı İş Çözümleri A.Ş. - Satış Müdürü"
         },
         {
-          "quote": "ERP programı sayesinde işletmemizin muhasebe, crm, proje yönetimi, satınalma, stok ve üretim gibi faaliyetlerini bir arada takip etme ve yönetme imkanımız oldu. Kaynaklarımızı efektif bir şekilde planlayarak verimliliğimizi arttırdık. Oryantasyon ve eğitim süreçlerinde her daim yanımızda olan Kuadron ekibine çok teşekkür ederim.",
+          "quote": "ERP programı sayesinde işletmemizin muhasebe, CRM, proje yönetimi, satınalma, stok ve üretim gibi faaliyetlerini bir arada takip etme ve yönetme imkanımız oldu. Kaynaklarımızı efektif bir şekilde planlayarak verimliliğimizi arttırdık. Oryantasyon ve eğitim süreçlerinde her daim yanımızda olan Kuadron ekibine çok teşekkür ederim.",
           "author": "Burak Sivrikaya",
           "role": "Çözüm İş Grup - Yönetici"
         },
         {
           "quote": "Müşterilerimizle proje bazlı işler yürüten bir firmayız. Kuadron Bilişim ile geliştirdiğimiz Proje Yönetim Sistemi sayesinde yürütmekte olduğumuz her bir proje için maliyet kontrolü yapabiliyor, takip gerektiren konuları da profesyonel bir şekilde çalışan bazında planlayabilme imkanına sahip olduk.",
           "author": "Ruhi Gönüllü",
-          "role": "Mavion Bilişim Teknolojileri - Genel Müd.Yrd."
+          "role": "Mavion Bilişim Teknolojileri - Genel Müd. Yrd."
         }
       ],
       "featuredNewsSection": {
         "eyebrow": "Basında Kuadron",
-        "title": "Öne Çıkan Haberler",
-        "viewAllLabel": "Tüm Haberleri Gör",
+        "title": "Öne Çıkan Basın Yansımaları",
+        "viewAllLabel": "Tüm Basın Arşivini Gör",
         "viewAllHref": "/haberler",
         "cards": [
           {
-            "title": "“Dijital dönüşüm yerli iş yönetimi uygulamalarına talebi artırdı\"",
-            "excerpt": "Küresel iş yönetimi yazılım pazarının 2025’e kadar her yıl ortalama %9 büyümesi öngörülürken yerli çözümlere talep hızla artıyor.",
+            "title": "“Dijital dönüşüm yerli iş yönetimi uygulamalarına talebi artırdı”",
+            "excerpt": "NTV Ekonomi röportajında yerli iş yönetimi ve kurumsal dijitalleşme yazılımlarına yönelik yükselen kurumsal talep değerlendirildi.",
             "image": "/uploads/news/dha-tork.jpg",
+            "imageAlt": "NTV Ekonomi haber görseli — Dijital dönüşüm ve yerli iş yönetimi yazılımları değerlendirmesi",
+            "publishedDate": "30 Aralık 2021",
             "url": "https://www.ntv.com.tr/ekonomi/eren-culcuoglu-dijital-donusum-yerli-is-yonetimi-uygulamalarina-talebi-artirdi,h6WQpxlju0qbm_9egEVlag",
             "source": "NTV Ekonomi",
-            "ctaLabel": "Devamını oku"
+            "ctaLabel": "Haberi oku"
           },
           {
-            "title": "İş yazılımı pazarı 2025’e kadar 160 milyar dolar büyüklüğe ulaşacak",
-            "excerpt": "İş yazılımı girişimi torkapp.com Satış ve Pazarlama Direktörü Eren Çulcuoğlu, kurumsal yazılım pazarındaki büyüme trendini değerlendirdi.",
+            "title": "İş yazılımı pazarı 160 milyar dolar büyüklüğe doğru ilerliyor",
+            "excerpt": "Haberler.com ekonomi haberinde Kuadron’un bulut tabanlı kurumsal iş yazılımları vizyonu ve küresel pazar büyüme trendi ele alındı.",
             "image": "/uploads/news/news-haberler.jpg",
+            "imageAlt": "Haberler.com haber görseli — Küresel iş yazılımı pazarı ve Kuadron değerlendirmesi",
+            "publishedDate": "30 Aralık 2021",
             "url": "https://www.haberler.com/is-yazilimi-pazari-2025-e-kadar-160-milyar-dolar-14633783-haberi/",
             "source": "Haberler.com",
-            "ctaLabel": "Devamını oku"
+            "ctaLabel": "Haberi oku"
           },
           {
             "title": "Dijital dönüşüm yerli iş yönetimi uygulamalarına talebi artırdı",
-            "excerpt": "İşletmelerin bulut tabanlı CRM, finans ve operasyon yönetimi yazılımlarına geçişi küresel rekabette hız ve maliyet avantajı sağlıyor.",
+            "excerpt": "DHA Ekonomi bülteninde işletmelerin bulut tabanlı CRM, finans ve operasyon yazılımlarına geçişinin rekabet avantajı vurgulandı.",
             "image": "/uploads/news/haber-94-min.jpg",
+            "imageAlt": "DHA Ekonomi haber görseli — Yerli iş yönetimi ve bulut dönüşüm analizi",
+            "publishedDate": "30 Aralık 2021",
             "url": "https://www.dha.com.tr/ekonomi/dijital-donusum-yerli-is-yonetimi-uygulamalarina-talebi-artirdi-2031251",
             "source": "DHA Ekonomi",
-            "ctaLabel": "Devamını oku"
+            "ctaLabel": "Haberi oku"
           },
           {
             "title": "Yerli iş yönetimi uygulamaları küresel pazarlara açılmaya hazırlanıyor",
-            "excerpt": "Türkiye’de geliştirilen bulut tabanlı iş yönetimi ve ERP/CRM çözümleri, ölçeklenebilir mimarileriyle ihracat pazarlarında öne çıkıyor.",
+            "excerpt": "SonDakika Ekonomi haberinde Türkiye’de geliştirilen ölçeklenebilir ERP/CRM ve kurumsal iş yazılımlarının ihracat potansiyeli aktarıldı.",
             "image": "/uploads/news/news-sondakika.jpg",
+            "imageAlt": "SonDakika haber görseli — Yerli kurumsal yazılımların küresel açılımı",
+            "publishedDate": "30 Aralık 2021",
             "url": "https://www.sondakika.com/ekonomi/haber-is-yazilimi-pazari-2025-e-kadar-160-milyar-dolar-14633783/",
             "source": "SonDakika",
-            "ctaLabel": "Devamını oku"
+            "ctaLabel": "Haberi oku"
           }
         ]
       },
       "about": {
-        "metaTitle": "Hakkımızda | Kuadron Bilişim Teknolojileri",
-        "metaDescription": "Müşterilerimizin bizimle temas ettiği tüm noktalarda yüksek kalite anlayışını benimsiyor, toplam marka değerimizi maksimize etmek için var gücümüzle çalışıyoruz.",
+        "metaTitle": "Hakkımızda | Kuadron Bilişim Teknolojileri A.Ş.",
+        "metaDescription": "20 yılı aşkın yazılım mühendisliği birikimiyle kamu ve özel sektöre kurumsal projeler ile Reportql ve TORK ürünlerini geliştiren Kuadron’u tanıyın.",
         "eyebrow": "Kurumsal",
         "title": "Hakkımızda",
         "valuesTitle": "Değerlerimiz",
-        "valuesDescription": "20 yılı aşkın sektör tecrübemiz, bize rekabete odaklanmak yerine müşteri ihtiyaçlarını merkeze almayı öğretti. Müşterilerimizin bizimle temas ettiği tüm noktalarda yüksek kalite anlayışını benimsiyor, toplam marka değerimizi maksimize etmek için var gücümüzle çalışıyoruz.",
+        "valuesDescription": "20 yılı aşkın sektör tecrübemiz, bize rekabete odaklanmak yerine kurumların gerçek operasyonel ihtiyaçlarını merkeze almayı öğretti. Müşterilerimizin bizimle temas ettiği tüm noktalarda yüksek mühendislik kalitesini benimsiyor, sürdürülebilir değer üretmek için çalışıyoruz.",
         "principles": [
-          "İşe yarar, minimalist teknolojiler üretmek",
-          "Problem yerine çözüme odaklanmak",
-          "Rekabetten ziyade müşteri merkezli çalışmak",
-          "İnsanı kaynak olarak değil kıymet olarak görmek"
+          "İşe yarar, yalın ve sürdürülebilir teknolojiler üretmek",
+          "Problem yerine ölçülebilir çözüme odaklanmak",
+          "Rekabetten ziyade paydaş ve müşteri merkezli çalışmak",
+          "İnsanı kaynak olarak değil kurumsal kıymet olarak görmek"
         ],
         "valueCards": [
           {
             "title": "Önce Dinle",
-            "description": "İletişimin tek değil iki kanallı ilerlemesi gerektiğini düşünüyor, diyaloğun başına her zaman dinlemeyi koyuyoruz.",
+            "description": "İletişimin tek değil iki kanallı ilerlemesi gerektiğini düşünüyor, diyaloğun başına her zaman kurumun dinamiklerini anlamayı koyuyoruz.",
             "icon": "users"
           },
           {
             "title": "Müşteri Odaklılık",
-            "description": "Müşteri taleplerini doğru anlamak, ihtiyaca yönelik çözüm önerileri sunmak ve mutlu müşteriler yaratmak en temel amacımız.",
+            "description": "Kurumsal talepleri doğru analiz etmek, ihtiyaca yönelik ölçeklenebilir sistemler sunmak ve uzun soluklu iş ortaklıkları kurmak en temel amacımız.",
             "icon": "award"
           },
           {
             "title": "Sürdürülebilir Büyüme",
-            "description": "Emek ve sermaye verimliliğinin doğru zamanda, doğru proje ve ürüne yapılan yatırımla gerçekleşeceğine inanıyor, istikrarlı büyümenin bilinçli stratejilerle şekilleneceğini düşünüyoruz.",
+            "description": "Emek ve sermaye verimliliğinin doğru zamanda, doğru proje ve ürüne yapılan yatırımla gerçekleşeceğine inanıyor, istikrarlı büyümeyi bilinçli stratejilerle şekillendiriyoruz.",
             "icon": "chart"
           }
         ],
         "cultureBlocks": [
           {
             "title": "Tüm başarıların arkasında ekip ruhu ile çalışmak yatıyor.",
-            "description": "Dahil olduğumuz her işte birlik, bütünlük, anlayış ve yaratıcılık ilkeleriyle hareket ediyoruz. Bu değerler ile alınan her kararda ekip olarak hareket etmeye özen gösteriyoruz.",
-            "image": "/uploads/site/kuadron-ekip-ruhu.jpg"
+            "description": "Dahil olduğumuz her projede birlik, bütünlük, şeffaflık ve mühendislik disipliniyle hareket ediyoruz. Alınan her teknik ve kurumsal kararda ortak akıl ile ilerlemeye özen gösteriyoruz.",
+            "image": "/uploads/site/kuadron-ekip-ruhu.jpg",
+            "imageAlt": "Kuadron yazılım mühendisliği ekibi proje planlama ve iş birliği oturumu"
           },
           {
             "title": "Takımda görev alan her çalışanın kendi potansiyelini ortaya çıkarmasına destek oluyoruz.",
-            "description": "İnsan kaynağımızın departman bağımsız olarak gelişimine destek veriyor, liyakata dayalı, çalışanın beceri ve yetkinlik kazanarak yükselmesi gerektiğine inanıyoruz.",
-            "image": "/uploads/site/kuadron-takim-gorev.jpg"
+            "description": "İnsan kaynağımızın departman bağımsız olarak gelişimine destek veriyor; liyakata dayalı, teknik beceri ve yetkinlik kazanarak yükselen bir mühendislik kültürü inşa ediyoruz.",
+            "image": "/uploads/site/kuadron-takim-gorev.jpg",
+            "imageAlt": "Kuadron Ankara ofisinde takım çalışması ve yazılım geliştirme ortamı"
           }
         ]
       },
       "franchising": {
-        "metaTitle": "OzBI ve Klinitra Bayilik | Kuadron Bilişim Teknolojileri",
-        "metaDescription": "Kuadron’un lokomotif yapay zeka ürünleri OzBI ve Klinitra için çözüm ve satış ortağı olun. Bayilik başvurunuzu hemen bugün yapın!",
-        "eyebrow": "OzBI & Klinitra İş Ortaklığı Ekosistemi",
+        "metaTitle": "Reportql ve TORK İş Ortaklığı ve Bayilik | Kuadron",
+        "metaDescription": "Kuadron’un tescilli iş yazılımları Reportql ve TORK için yetkili satış ve çözüm ortağı olun. Kurumsal gelir paylaşımı, eğitim ve teknik destekle büyüyün.",
+        "eyebrow": "Reportql & TORK İş Ortaklığı Ekosistemi",
         "title": "Bayilik",
-        "introTitle": "OzBI ve Klinitra ile geleceğin yapay zeka ekosisteminde yerinizi alın!",
-        "introDescription": "ERP verisiyle konuşan yapay zeka platformumuz OzBI ve sağlık için yapay zeka ürün ailemiz Klinitra ile müşterilerinize yüksek katma değer sunacak iş ortaklarımızla tanışmak için sabırsızlanıyoruz.",
+        "introTitle": "Reportql ve TORK ile kurumsal yazılım ekosisteminde yerinizi alın!",
+        "introDescription": "SQL tabanlı low-code raporlama platformumuz Reportql ve bulut tabanlı iş yönetimi platformumuz TORK ile müşterilerinize ölçülebilir verimlilik sunacak yetkili iş ortaklarımızla büyümeye devam ediyoruz.",
         "faqs": [
           {
             "question": "Hangi ürünler için bayilik başvurusu yapabilirim?",
-            "answer": "Kuadron Bilişim’in lokomotif yapay zeka ürünleri olan OzBI (ERP Verinizle Konuşan Yapay Zeka ve Agent Modu) ve Klinitra (Sağlık İçin Yapay Zeka Ürün Ailesi: Klinitra AI, Klinitra MBYS, Klinitra Sigorta AI ve Tanı Öngörü & BI) için satış ve çözüm ortaklığı başvurusu yapabilirsiniz. Detaylı bilgi için 0312 503 20 51 veya info@kuadron.com üzerinden bizimle iletişime geçebilirsiniz."
+            "answer": "Kuadron Bilişim Teknolojileri A.Ş.’nin tescilli yazılım ürünleri olan Reportql (SQL Tabanlı Low-Code Raporlama, Pivot ve Pano Platformu) ve TORK (İş Takibi, Satış/CRM, Teklif/Sipariş ve Ön Muhasebe Platformu) için satış ve çözüm ortaklığı başvurusu yapabilirsiniz. Detaylı bilgi için 0312 503 20 51 veya info@kuadron.com üzerinden bizimle iletişime geçebilirsiniz."
           },
           {
-            "question": "OzBI ve Klinitra’nın satış ve gelir modeli nedir?",
-            "answer": "OzBI ve Klinitra; yıllık abonelik (SaaS), yerel kurulum (On-Premise / Hibrit) lisanslama ve kurumsal entegrasyon modelleriyle iş ortaklarımıza yüksek kârlılık ve düzenli tekrarlayan gelir (ARR) avantajı sağlar. Gelir paylaşımı ve bayi kademeleri için 0312 503 20 51 veya info@kuadron.com üzerinden iletişime geçiniz."
+            "question": "Reportql ve TORK’un satış ve gelir modeli nedir?",
+            "answer": "Reportql ve TORK; yıllık abonelik (SaaS), kurumsal lisanslama (bulut veya yerel kurulum) ve danışmanlık/entegrasyon modelleriyle iş ortaklarımıza yüksek kârlılık ve düzenli tekrarlayan gelir (ARR) avantajı sağlar. Gelir paylaşımı ve bayi kademeleri için 0312 503 20 51 veya kanal@kuadron.com üzerinden iletişime geçiniz."
           },
           {
-            "question": "Ürünlerin pazarlanmasına ve PoC süreçlerine destek veriyor musunuz?",
-            "answer": "OzBI ve Klinitra saha sunumları, canlı demo/PoC ortamları, kurumsal iletişim materyalleri, dijital pazarlama ve sektörel etkinlik yönetimi süreçlerinde Kuadron Kurumsal İletişim ve Ürün ekipleri iş ortaklarımıza doğrudan destek sağlar. Detaylı bilgi için kurumsaliletisim@kuadron.com adresine e-posta gönderebilirsiniz."
+            "question": "Ürünlerin pazarlanmasına ve demo süreçlerine destek veriyor musunuz?",
+            "answer": "Reportql ve TORK saha sunumları, canlı demo/PoC ortamları, kurumsal iletişim materyalleri, dijital pazarlama ve sektörel etkinlik yönetimi süreçlerinde Kuadron Kurumsal İletişim ve Ürün ekipleri iş ortaklarımıza doğrudan destek sağlar. Detaylı bilgi için kurumsaliletisim@kuadron.com adresine e-posta gönderebilirsiniz."
           },
           {
-            "question": "Teknik eğitim, ERP/HBYS entegrasyonu ve destek çalışmaları yapıyor musunuz?",
-            "answer": "Evet. OzBI için Logo, Mikro ve SQL veri katmanı kurulum eğitimleri; Klinitra için muayenehane (MBYS), e-Nabız/SYS ve hastane iş zekası entegrasyon webinarları düzenliyoruz. Teknik sertifikasyon ve destek için destek@kuadron.com adresine ulaşabilirsiniz."
+            "question": "Teknik eğitim, SQL/ERP entegrasyonu ve destek çalışmaları yapıyor musunuz?",
+            "answer": "Evet. Reportql için veritabanı bağlantısı, SQL raporlama ve pano tasarım eğitimleri; TORK için CRM, teklif/sipariş ve ön muhasebe kurulum webinarları düzenliyoruz. Teknik sertifikasyon ve destek için destek@kuadron.com adresine ulaşabilirsiniz."
           }
         ],
-        "benefitsTitle": "OzBI ve Klinitra İş Ortaklarımıza Sunduğumuz Avantajlar",
+        "benefitsTitle": "Reportql ve TORK İş Ortaklarımıza Sunduğumuz Avantajlar",
         "benefits": [
           {
-            "title": "Lokomotif Yapay Zeka Ürünleri",
-            "description": "OzBI Agent Modu ve Klinitra sağlık yapay zekası ile kurumsal müşterilerinize ve sağlık kuruluşlarına doğrudan ölçülebilir yatırım getirisi (ROI) sunun.",
+            "title": "Kanıtlanmış Kurumsal Ürünler",
+            "description": "Reportql’in esnek SQL raporlama gücü ve TORK’un uçtan uca CRM/iş yönetimi modülleriyle müşterilerinize hızlı geri dönüş (ROI) sunun.",
             "icon": "rocket"
           },
           {
             "title": "Akademi & Teknik Sertifikasyon",
-            "description": "Kuadron Akademi koordinasyonunda düzenlenen OzBI ve Klinitra ürün, satış ve teknik entegrasyon eğitimleriyle ekibinizi güçlendirin.",
+            "description": "Kuadron Akademi koordinasyonunda düzenlenen Reportql ve TORK ürün, satış ve teknik entegrasyon eğitimleriyle ekibinizi güçlendirin.",
             "icon": "award"
           },
           {
-            "title": "Sektörel ve Dikey Çözüm Ortaklığı",
-            "description": "Mevcut ERP danışmanlığınızı OzBI ile, sağlık bilişimi ve sigorta uzmanlığınızı Klinitra ürün ailesiyle birleştirerek ek hizmet geliri yaratın.",
+            "title": "Sektörel Çözüm Sinerjisi",
+            "description": "Mevcut ERP ve iş yazılımı danışmanlığınızı Reportql ve TORK ile birleştirerek katma değerli kurulum ve raporlama hizmet geliri yaratın.",
             "icon": "code"
           },
           {
             "title": "Tekrarlayan Gelir & Müşteri Sadakati",
-            "description": "Yıllık lisans yenilemeleri, kurumsal bakım paketleri ve yüksek müşteri tutundurma oranlarıyla sürdürülebilir nakit akışı elde edin.",
+            "description": "Yıllık abonelik yenilemeleri, kurumsal bakım paketleri ve yüksek müşteri tutundurma oranlarıyla sürdürülebilir nakit akışı elde edin.",
             "icon": "chart"
           },
           {
             "title": "Ortak Pazarlama & Lead Desteği",
-            "description": "OzBI ve Klinitra için yürütülen ulusal pazarlama kampanyalarından gelen kurumsal talepleri yetkin iş ortaklarımızla paylaşıyoruz.",
+            "description": "Reportql ve TORK için yürütülen pazarlama ve tanıtım çalışmalarından gelen kurumsal talepleri yetkin iş ortaklarımızla paylaşıyoruz.",
             "icon": "compass"
           },
           {
-            "title": "Uçtan Uca PoC ve Kurulum Desteği",
-            "description": "Kurumsal müşterilerde güvenli yerel (On-Prem) veya hibrit yapay zeka kurulumlarında Kuadron mühendislik ekibiyle omuz omuza ilerleyin.",
+            "title": "Uçtan Uca Demo ve Kurulum Desteği",
+            "description": "Kurumsal müşterilerde bulut veya yerel (On-Prem) devreye alma süreçlerinde Kuadron mühendislik ekibiyle omuz omuza ilerleyin.",
             "icon": "layers"
           }
         ],
-        "ctaBannerTitle": "OzBI ve Klinitra İş Ortağımız Olun!",
-        "ctaBannerSubtitle": "Aşağıda yer alan butonu kullanarak OzBI ve Klinitra bayilik başvurunuzu hemen iletebilirsiniz.",
+        "ctaBannerTitle": "Reportql ve TORK İş Ortağımız Olun!",
+        "ctaBannerSubtitle": "Aşağıda yer alan butonu kullanarak Reportql ve TORK bayilik başvurunuzu hemen iletebilirsiniz.",
         "ctaButtonLabel": "Bayilik Başvuru Formu",
         "bannerImage": "/uploads/site/kuadron-takim-gorev.jpg"
       },
       "softwareDev": {
-        "metaTitle": "Yazılım Geliştirme | Kuadron Bilişim Teknolojileri",
-        "metaDescription": "Kuadron, çevik (agile) yazılım geliştirme prensipleri çerçevesinde kodlamaya özen gösterir.",
+        "metaTitle": "Kurumsal Yazılım Geliştirme & Projeler | Kuadron",
+        "metaDescription": "TİGEM, Tarım Kredi, ABB ve ulusal federasyonlar için yüksek güvenlikli kurumsal yazılım projeleri geliştiren Kuadron’un çevik mühendislik sürecini inceleyin.",
         "eyebrow": "Hizmetlerimiz",
         "title": "Yazılım Geliştirme",
-        "lead": "Kuadron, çevik (agile) yazılım geliştirme prensipleri çerçevesinde kodlamaya özen gösterir. Geliştirme hizmeti, şirketlerin iş dinamiklerine özel sistem tasarımının yapılması, yazılımın devamlılığı ve gerektiğinde güncellemesi şeklinde özetlenebilir.",
-        "workflowTitle": "Sorunsuz İş Akışı",
-        "workflowSubtitle": "İş süreçlerinizi titizlikle analiz ediyor, gerekli olan sistem tasarımını gelecekteki ihtiyaçlarınızı ön görerek dizayn ediyoruz.",
+        "lead": "Kuadron, çevik (agile) yazılım mühendisliği prensipleriyle kamu ve özel sektör kurumlarının iş dinamiklerine özel sistem mimarisi tasarlar; yüksek güvenlikli kurumsal yazılımları uçtan uca geliştirir ve uzun vadeli sürekliliğini sağlar.",
+        "workflowTitle": "Sorunsuz Mühendislik Akışı",
+        "workflowSubtitle": "İş süreçlerinizi titizlikle analiz ediyor, kurumunuzun gelecekteki ölçek ihtiyaçlarını öngören sürdürülebilir sistem mimarileri tasarlıyoruz.",
         "steps": [
           {
             "number": "01",
-            "title": "Analiz ve Tasarım",
-            "description": "İş dinamiklerinizi analiz ederek şirketiniz için en uygun sistem tasarımını ortaya çıkarıyoruz."
+            "title": "Analiz ve Mimari Tasarım",
+            "description": "Kurumsal iş dinamiklerinizi ve entegrasyon ihtiyaçlarınızı analiz ederek en uygun sistem mimarisini ortaya çıkarıyoruz."
           },
           {
             "number": "02",
-            "title": "Yazılım Geliştirme",
-            "description": "Yazılım mühendislerimiz son teknolojiyi kullanarak iteratif geliştirme prensibi ile projeyi kodlar."
+            "title": "Çevik Yazılım Geliştirme",
+            "description": "Yazılım mühendislerimiz güncel ve güvenilir teknolojilerle iteratif teslimat prensibi çerçevesinde projeyi kodlar."
           },
           {
             "number": "03",
-            "title": "Test Süreci",
-            "description": "Test ekibimiz yazılımdaki hataları tespit etmek üzere proje üzerinde çeşitli denemeler yapar."
+            "title": "Kalite Güvence ve Test",
+            "description": "QA ve test ekibimiz işlevsel, güvenlik ve performans testleriyle canlıya geçiş öncesi sıfır hata hedefiyle doğrulama yapar."
           },
           {
             "number": "04",
-            "title": "Teslim",
-            "description": "Geliştirme ve test süreci tamamlanan proje için son onay alınarak teslim aşamasına geçilir."
+            "title": "Canlıya Geçiş ve Süreklilik",
+            "description": "Kabul testleri tamamlanan sistemi kesintisiz devreye alıyor, bakım ve sürüm güncellemeleriyle sürekliliği güvence altına alıyoruz."
           }
         ],
-        "projectsTitle": "Projeler"
+        "projectsTitle": "Tamamlanan ve Canlıdaki Kurumsal Projelerimiz"
       },
       "productDev": {
-        "metaTitle": "Ürün Geliştirme | Kuadron Bilişim Teknolojileri",
-        "metaDescription": "Şirketlerin yatırım maliyetine katlanmadan platformdan bağımsız şekilde iş yapmalarına imkan sağlayan teknolojiler geliştiriyoruz.",
-        "eyebrow": "Hizmetlerimiz",
+        "metaTitle": "Ürün Geliştirme | Reportql ve TORK Yazılım Ürünleri",
+        "metaDescription": "Kuadron’un kendi mühendislik gücüyle geliştirdiği Reportql ve TORK iş yazılımlarını ve fikirden ticarileştirmeye ürün geliştirme sürecimizi inceleyin.",
+        "eyebrow": "Ürünlerimiz",
         "title": "Ürün Geliştirme",
-        "lead": "Şirketlerin yatırım maliyetine katlanmadan (lisans/sunucu maliyeti, eğitim, destek, güncelleme) platformdan bağımsız bir şekilde minimum ödemelerle iş yapmalarına imkan sağlayan teknolojiler geliştiriyoruz.",
-        "workflowTitle": "Fikirden Ürünleşmeye",
-        "workflowSubtitle": "Yazılım ürünün fikir aşamasından pazara sunulmasına kadar geçen tüm süreçleri titizlikle dizayn ediyoruz.",
+        "lead": "Kurumların yüksek altyapı maliyetine katlanmadan bulut veya yerel ortamda hızla değer üretebileceği ölçeklenebilir raporlama ve iş yönetimi yazılımları geliştiriyoruz.",
+        "workflowTitle": "Fikirden Ticarileştirmeye",
+        "workflowSubtitle": "Bir yazılım ürününün fikir aşamasından kurumsal pazara sunulmasına kadar geçen tüm yaşam döngüsünü disiplinle yönetiyoruz.",
         "steps": [
           {
             "number": "01",
-            "title": "Fikir ve Planlama",
-            "description": "Ürün potansiyeli yüksek iş fikirleri değerlendirilir, işletmeler için en uygun çözümler bulunur."
+            "title": "Fikir ve Ürün Stratejisi",
+            "description": "Sektörel darboğazları çözen yüksek potansiyelli ürün fikirlerini fizibilite ve iş değeri odağında planlıyoruz."
           },
           {
             "number": "02",
-            "title": "Analiz, Prototip ve Test",
-            "description": "İş planı tamamlanan ürün için prototip (MVP) oluşturarak test süreçleri işletilir."
+            "title": "Analiz, MVP ve Doğrulama",
+            "description": "Ürün mimarisini kurgulayarak erken prototip (MVP) oluşturuyor ve gerçek kullanım senaryolarıyla test ediyoruz."
           },
           {
             "number": "03",
-            "title": "Pazar Testi",
-            "description": "Pazarlama ekibi fiyat politikası, pazar araştırma ve markalaşma süreçlerini yürütür."
+            "title": "Pilot ve Pazar Testi",
+            "description": "İlk kurumsal kullanıcılarla saha doğrulaması yaparak fiyatlandırma, konumlandırma ve yol haritasını netleştiriyoruz."
           },
           {
             "number": "04",
-            "title": "Ticarileştirme",
-            "description": "Satış ortaklarımız nihai ürünün ticari faaliyetlerine katkı sağlayarak ürünü pazara sunar."
+            "title": "Ticarileştirme ve Ekosistem",
+            "description": "Doğrudan satış ve yetkili iş ortağı ağımızla ürünü ulusal ve uluslararası pazarda ölçekliyoruz."
           }
         ],
-        "productsTitle": "Ürünler"
+        "productsTitle": "Tescilli Yazılım Ürünlerimiz"
       },
       "digitalTransformation": {
-        "metaTitle": "Dijital Dönüşüm ve YZ Danışmanlığı | Kuadron Bilişim Teknolojileri",
-        "metaDescription": "İş yazılımları ve sağlık teknolojileri alanında uçtan uca dijital dönüşüm yol haritası ve yapay zeka (YZ) karar destek çözümleri sunuyoruz.",
+        "metaTitle": "Dijital Dönüşüm ve Yapay Zeka Danışmanlığı | Kuadron",
+        "metaDescription": "Kurumsal iş yazılımları ve operasyonel süreçler için KVKK uyumlu dijital dönüşüm yol haritası, veri mimarisi ve yapay zeka karar destek danışmanlığı.",
         "eyebrow": "Hizmetlerimiz",
         "title": "Dijital Dönüşüm ve YZ Danışmanlığı",
-        "lead": "Kurumsal iş yazılımlarından sağlık teknolojilerine kadar tüm operasyonel süreçlerinizi uçtan uca dijitalleştiriyor; verilerinizi anlamlandıran, tahminleme yapan ve karar süreçlerini hızlandıran yapay zeka uygulamalarıyla buluşturuyoruz.",
+        "lead": "Kurumsal iş yazılımlarından operasyonel iş akışlarına kadar tüm süreçlerinizi uçtan uca dijitalleştiriyor; verilerinizi anlamlandıran, tahminleme yapan ve karar süreçlerini hızlandıran yapay zeka uygulamalarıyla buluşturuyoruz.",
         "workflowTitle": "Adım Adım Dijital Dönüşüm ve YZ Yol Haritası",
         "workflowSubtitle": "Mevcut işleyişinizin analizinden güvenli yapay zeka uygulamalarının devreye alınmasına kadar tüm dönüşüm sürecinizi birlikte planlıyoruz.",
         "steps": [
@@ -738,12 +741,12 @@
           {
             "number": "02",
             "title": "Bütünsel Dijital Mimari",
-            "description": "Birimler arasındaki kopuklukları gideriyor; iş yazılımları ve sağlık yönetim sistemlerinin birbiriyle uyumlu, tek merkezden çalışmasını sağlıyoruz."
+            "description": "Birimler arasındaki kopuklukları gideriyor; iş yazılımları ve kurumsal veri kaynaklarının birbiriyle uyumlu, tek merkezden çalışmasını sağlıyoruz."
           },
           {
             "number": "03",
             "title": "Yapay Zeka Uygulamaları",
-            "description": "Kurumsal yönetim, finans, operasyon ve sağlık süreçlerinize doğal dilde sorgulama, akıllı özetleme ve karar destek asistanları entegre ediyoruz."
+            "description": "Kurumsal yönetim, finans ve operasyon süreçlerinize doğal dilde sorgulama, akıllı özetleme ve karar destek asistanları entegre ediyoruz."
           },
           {
             "number": "04",
@@ -753,12 +756,12 @@
         ]
       },
       "newsPage": {
-        "metaTitle": "Haberler | Kuadron Bilişim Teknolojileri",
-        "metaDescription": "Kuadron Bilişim Teknolojileri basın yansımaları, medya haberleri ve duyurular.",
+        "metaTitle": "Basında Kuadron ve Haber Arşivi | Kuadron A.Ş.",
+        "metaDescription": "Kuadron Bilişim Teknolojileri A.Ş.’nin NTV, DHA, Dünya ve ulusal teknoloji basınında yer alan röportajları, analizleri ve kurumsal haber arşivi.",
         "eyebrow": "Basın Arşivi",
         "title": "Haberler",
-        "subtitle": "Ulusal medya, ekonomi ve teknoloji basınında Kuadron ve TORK haberleri.",
-        "searchPlaceholder": "Haber başlığı veya yayın ara (örn. TORK, NTV, DHA, Ekonomi)...",
+        "subtitle": "Ulusal ekonomi ve teknoloji basınında Kuadron Bilişim Teknolojileri A.Ş. yansımaları ve basın arşivi.",
+        "searchPlaceholder": "Haber başlığı veya yayın ara (örn. Kuadron, TORK, NTV, DHA)...",
         "searchLabel": "Haberlerde ara",
         "allYearsLabel": "Tümü",
         "readLabel": "DETAY",
@@ -767,9 +770,9 @@
       "contact": {
         "anchor": "iletisim",
         "eyebrow": "İletişim",
-        "title": "Bizimle İletişime Geçin",
-        "description": "e-Dönüşüm, yapay zeka (YZ) danışmanlığı veya iş yazılımları ile ilgili şirketinizin verimliliğini artıracak tüm soruları gönül rahatlığı ile bize sorabilirsiniz.",
-        "formTitle": "Hızlı İletişim Formu",
+        "title": "Projenizi Birlikte Değerlendirelim",
+        "description": "Kurumsal yazılım projeleri, tescilli yazılım ürünlerimiz (Reportql ve TORK) veya dijital dönüşüm danışmanlığı hakkında teknik ekibimizle doğrudan iletişime geçebilirsiniz.",
+        "formTitle": "Kurumsal İletişim Formu",
         "nameLabel": "İsim ve Soyisim",
         "namePlaceholder": "Adınız Soyadınız",
         "nameError": "Lütfen adınızı ve soyadınızı girin.",
@@ -780,7 +783,7 @@
         "emailPlaceholder": "ornek@sirketiniz.com",
         "emailError": "Lütfen geçerli bir e-posta adresi girin.",
         "messageLabel": "Mesajınız",
-        "messagePlaceholder": "Projeniz veya sorularınız hakkında kısaca bilgi verin...",
+        "messagePlaceholder": "Projeniz, kurumsal ihtiyaçlarınız veya ürün demosu talebiniz hakkında kısaca bilgi verin...",
         "messageError": "Lütfen mesajınızı yazın.",
         "submitLabel": "Gönder",
         "submittingLabel": "Gönderiliyor...",
@@ -790,7 +793,7 @@
         "mapLabel": "Haritada Görüntüle"
       },
       "footer": {
-        "summary": "Ankara OSTİM Teknopark’ta faaliyet gösteren Kuadron Bilişim, işletmelere özel yazılım projeleri ve bulut tabanlı iş yönetimi ürünleri geliştirir.",
+        "summary": "Ankara OSTİM Teknopark’ta faaliyet gösteren Kuadron Bilişim Teknolojileri A.Ş.; kamu ve özel sektör için yüksek ölçekli yazılım projeleri ve tescilli bulut ürünler geliştirir.",
         "corporateTitle": "Kurumsal",
         "corporateLinks": [
           {
@@ -825,27 +828,35 @@
             "href": "/dijital-donusum-ve-yz-danismanligi"
           }
         ],
-        "completedProjectsTitle": "Tamamlanan Projeler",
+        "completedProjectsTitle": "Öne Çıkan Projeler",
         "completedProjects": [
           {
-            "label": "Kütahya Çinigaz - KYS",
-            "href": "https://www.cinigaz.com/"
+            "label": "TİGEM — Bayi Otomasyon Sistemi",
+            "href": "/yazilim-gelistirme#tigem-bayi-otomasyon"
           },
           {
-            "label": "Parkim Grup - CRM Sistemi",
-            "href": "http://www.parkimgroup.com/tr/index"
+            "label": "Tarım Kredi — Kurumsal İntranet",
+            "href": "/yazilim-gelistirme#tarim-kredi-intranet"
           },
           {
-            "label": "TİGEM - Online At İhale Sistemi",
-            "href": "https://www.tigem.gov.tr/"
+            "label": "Ankara Büyükşehir Bel. — Veri Platformu",
+            "href": "/yazilim-gelistirme#abb-veri-toplama"
           },
           {
-            "label": "ARGESAN - CRM Sistemi",
-            "href": "https://www.argesan.com.tr/"
+            "label": "Türkiye Sutopu Fed. — SYS",
+            "href": "/yazilim-gelistirme#sutopu-sys"
+          },
+          {
+            "label": "Kütahya Çini Gaz — KYS",
+            "href": "/yazilim-gelistirme#cinigaz-kys"
+          },
+          {
+            "label": "Parkim Grup — ERP Entegreli CRM",
+            "href": "/yazilim-gelistirme#parkim-crm"
           }
         ],
         "contactTitle": "İletişim",
-        "copyright": "© 2017–2026 Kuadron Bilişim Teknolojileri Ltd. Şti. Tüm hakları saklıdır."
+        "copyright": "© 2017–2026 Kuadron Bilişim Teknolojileri A.Ş. Tüm hakları saklıdır."
       },
       "cookieBanner": {
         "text": "Site kullanımını ölçmemize izin verir misiniz? İzleme kodu yalnızca kabul ederseniz yüklenir.",
@@ -855,7 +866,7 @@
       },
       "langLabel": "EN",
       "altLang": "en",
-      "siteName": "Kuadron Bilişim Teknolojileri"
+      "siteName": "Kuadron Bilişim Teknolojileri A.Ş."
     },
     "en": {
       "nav": {
@@ -864,357 +875,350 @@
           {
             "label": "About Us",
             "href": "/en/about-us",
-            "desc": "Our values, team culture, and OSTİM Technopark vision"
+            "desc": "Our values, engineering culture, and corporate vision"
           },
           {
             "label": "Franchising",
             "href": "/en/franchising",
-            "desc": "Partner with Kuadron on OzBI and Klinitra AI solutions"
+            "desc": "Partner with Kuadron on Reportql and TORK business software platforms"
           },
           {
             "label": "News",
             "href": "/en/news",
-            "desc": "Press coverage, milestones, and industry insights"
+            "desc": "Press coverage, executive interviews, and media archive"
           }
         ],
-        "servicesLabel": "Our Services",
+        "servicesLabel": "Services",
         "servicesItems": [
           {
             "label": "Software Development",
             "href": "/en/software-development",
-            "desc": "Agile web, mobile, and enterprise systems tailored to your business"
+            "desc": "Mission-critical web, mobile, and enterprise systems for public and private sectors"
           },
           {
             "label": "Product Development",
             "href": "/en/product-development",
-            "desc": "Cloud-native and AI business products from MVP to commercialization"
+            "desc": "Cloud-native business management and SQL reporting products from concept to scale"
           },
           {
             "label": "Digital Transformation & AI Consultancy",
             "href": "/en/digital-transformation-and-ai-consultancy",
-            "desc": "Step-by-step digitalization roadmap, enterprise AI architecture, and automation"
+            "desc": "End-to-end digitalization roadmaps, enterprise AI architecture, and automation"
           }
         ],
         "directLinks": [
           {
-            "label": "References",
-            "href": "/en/#references"
+            "label": "Projects",
+            "href": "/en#references"
           },
           {
-            "label": "Contact Us",
-            "href": "/en/#contact-us"
+            "label": "Products",
+            "href": "/en#products"
           }
         ],
         "ctaButton": "Contact Us",
-        "ctaHref": "/en/#contact-us",
+        "ctaHref": "/en#contact-us",
         "themeSwitchToDark": "Switch to dark theme",
         "themeSwitchToLight": "Switch to light theme",
         "openMenu": "Open navigation menu",
         "closeMenu": "Close navigation menu"
       },
       "home": {
-        "metaTitle": "Kuadron Information Technologies Inc. | Adding Value into Businesses",
-        "metaDescription": "We develop products and projects with our 20+ years of experience in business management solutions.",
-        "heroTitleLine1": "Adding Value into",
-        "heroTitleHighlight": "Businesses",
-        "heroSubtitle": "We develop products and projects over 20 years of experience in business management solutions.",
-        "videoPauseLabel": "Pause showcase video",
-        "videoPlayLabel": "Play showcase video",
+        "metaTitle": "Kuadron | Enterprise Software Engineering & Products",
+        "metaDescription": "Kuadron Information Technologies Inc. delivers mission-critical public and enterprise software projects alongside proprietary products Reportql and TORK.",
+        "heroEyebrow": "",
+        "heroTitleLine1": "Enterprise Software Engineering",
+        "heroTitleHighlight": "Built for Scale",
+        "heroSubtitle": "With over 20 years of engineering experience, we deliver mission-critical software projects and cloud platforms for public institutions, national federations, and enterprises.",
+        "heroPrimaryCtaLabel": "Explore Our Projects",
+        "heroPrimaryCtaHref": "#references",
+        "heroSecondaryCtaLabel": "Discuss Your Project",
+        "heroSecondaryCtaHref": "#contact-us",
+        "heroProofEyebrow": "",
+        "heroProofFooter": "",
+        "trustStripLabel": "Trusted by Public & Enterprise Institutions",
         "stats": [
           {
             "value": "20+ Years",
             "label": "Enterprise Software Expertise"
           },
           {
+            "value": "81 Provinces",
+            "label": "Nationwide Production Systems"
+          },
+          {
             "value": "10+ Projects",
-            "label": "Completed Enterprise Projects"
+            "label": "Public & Enterprise Deliveries"
           },
           {
-            "value": "5 Products",
-            "label": "Proprietary Software & AI Solutions"
-          },
-          {
-            "value": "OSTİM",
-            "label": "Technopark R&D Center"
+            "value": "2 Products",
+            "label": "Proprietary Software Products"
           }
         ],
-        "servicesEyebrow": "Capabilities",
-        "servicesTitle": "Our Services",
-        "servicesDescription": "Kuadron develops web, mobile and desktop applications specifically for businesses and leads the digital transformation processes regardless of the companies level of technology usage.",
+        "capabilitiesAnchor": "capabilities",
+        "servicesEyebrow": "Engineering Capabilities",
+        "servicesTitle": "Enterprise Software, Product & Digital Transformation Disciplines",
+        "servicesDescription": "Our Ankara-based engineering teams architect custom enterprise systems, commercialize proprietary cloud software, and deliver structured digital and AI transformation.",
         "serviceList": [
           {
-            "title": "ERP",
+            "title": "ERP Systems",
             "icon": "layers",
             "category": "Enterprise Resource"
           },
           {
-            "title": "CRM",
+            "title": "CRM Systems",
             "icon": "users",
             "category": "Customer Relations"
           },
           {
-            "title": "IT Consultancy",
+            "title": "IT & Architecture Consultancy",
             "icon": "compass",
             "category": "Strategy & Architecture"
           },
           {
-            "title": "Mobile Application Development",
+            "title": "Mobile Application Engineering",
             "icon": "smartphone",
             "category": "iOS & Android"
           },
           {
-            "title": "Quality Management System",
+            "title": "Quality Management Systems",
             "icon": "award",
             "category": "Standards & Audit"
           },
           {
-            "title": "Franchise Automation System",
+            "title": "Dealer Network Automation",
             "icon": "network",
-            "category": "Dealer Network"
+            "category": "B2B Channel Operations"
           },
           {
-            "title": "Human Resources System",
+            "title": "Human Resources Systems",
             "icon": "briefcase",
             "category": "HR Operations"
           },
           {
-            "title": "Tailor Made Software Development",
+            "title": "Custom Enterprise Software",
             "icon": "code",
-            "category": "Custom Engineering"
+            "category": "Tailor-Made Architecture"
           },
           {
-            "title": "Cloud Based Software (Franchising)",
+            "title": "Cloud-Native Platforms & Licensing",
             "icon": "cloud",
-            "category": "SaaS & PaaS"
+            "category": "SaaS & Hybrid"
           },
           {
-            "title": "Software Development for Start-up Projects",
+            "title": "Venture & Scale-Up Engineering",
             "icon": "rocket",
-            "category": "MVP & Scale"
+            "category": "MVP to Scale"
           },
           {
-            "title": "Software Development for B2B & B2E",
+            "title": "Enterprise B2B & B2E Platforms",
             "icon": "building",
-            "category": "Enterprise Systems"
+            "category": "Corporate Systems"
           }
         ],
-        "pillarsEyebrow": "Our Philosophy",
-        "pillarsTitle": "Instead of focusing on competition, we pay attention on customer needs",
-        "pillarsDescription": "We adopt a high quality approach at all touch points when we contact our customers and work so hard to maximize our brand value.",
+        "pillarsEyebrow": "Engineering Standards",
+        "pillarsTitle": "Sustainable software quality built around real operational needs.",
+        "pillarsDescription": "From domain discovery to production operations, we maintain rigorous engineering standards, direct stakeholder collaboration, and measurable long-term reliability.",
         "pillars": [
           {
-            "title": "Customer-Focused",
-            "description": "We pay attention to stay connected with our customers.",
+            "title": "Direct Stakeholder Alignment",
+            "description": "We collaborate directly with institutional and technical stakeholders throughout discovery, delivery, and lifecycle support.",
             "icon": "users"
           },
           {
-            "title": "User-Friendly Solutions",
-            "description": "We develop applications with a simple interface and are easy to use.",
+            "title": "Clarity-First Interfaces",
+            "description": "We engineer intuitive, clean enterprise applications designed for rapid adoption across large operational teams.",
             "icon": "smartphone"
           },
           {
-            "title": "Special Solutions for Business",
-            "description": "We offer job-specific solutions with the hard work of our analysis team.",
+            "title": "Domain-Specific Architecture",
+            "description": "Our analysis and engineering teams design systems around your exact operational workflows, ERP landscape, and compliance rules.",
             "icon": "code"
           },
           {
-            "title": "Holistic Approach",
-            "description": "We provide the spread of digitalization to all levels and increase efficiency between departments.",
+            "title": "End-to-End Continuity",
+            "description": "We unify fragmented departments into cohesive digital platforms that elevate organization-wide visibility and efficiency.",
             "icon": "layers"
           }
         ],
         "projectsAnchor": "references",
-        "projectsEyebrow": "Case Studies & References",
-        "projectsTitle": "Mission-Critical Platforms Across Public & Private Sectors",
-        "projectsSubtitle": "From national federations to nationwide enterprise networks, we deliver secure, scalable digital systems.",
-        "viewAllProjectsLabel": "Explore All Projects",
+        "projectsEyebrow": "Flagship Case Studies",
+        "projectsTitle": "Mission-Critical Systems Across Public & Private Sectors",
+        "projectsSubtitle": "From national sports federations to nationwide dealer and cooperative networks, we engineer secure, high-availability platforms built to last.",
+        "viewAllProjectsLabel": "Explore All Projects & Delivery Process",
         "viewAllProjectsHref": "/en/software-development",
-        "productsEyebrow": "Our Solutions",
-        "productsTitle": "Cloud-Native Business Software Built In-House",
-        "productsSubtitle": "Platform-independent technologies enabling companies to operate without heavy upfront infrastructure costs.",
+        "productsAnchor": "products",
+        "productsEyebrow": "Our Products",
+        "productsTitle": "Proprietary Software Products Built In-House",
+        "productsSubtitle": "Born from enterprise delivery experience—Reportql and TORK streamline SQL-driven reporting and daily business operations.",
         "viewAllProductsLabel": "Product Development Process",
         "viewAllProductsHref": "/en/product-development",
-        "testimonialsEyebrow": "Client Stories",
-        "testimonialsTitle": "Listen to what our customers say!"
+        "testimonialsEyebrow": "Client Endorsements",
+        "testimonialsTitle": "What Our Public & Enterprise Partners Say"
       },
       "projects": [
         {
-          "id": "sutopu-sys",
-          "client": "Turkish Water Polo Federation",
-          "title": "Water Polo Management System",
-          "description": "It is aimed to monitor and manage the competitions organized by the federation more easily through the system to be implemented, as well as to easily report game statistics.",
+          "id": "tigem-bayi-otomasyon",
+          "client": "TİGEM",
+          "title": "Dealer Network Automation System",
+          "description": "A cloud-based national dealer automation platform enabling TİGEM to manage online seed sales, orders, and distribution across 280+ dealers and 14 agricultural enterprises spanning all 81 provinces.",
           "features": [
-            "Referee, Athlete, Coach, Personnel Management",
-            "Competition Management",
-            "Punishment Module",
-            "Decision Support Module",
-            "Web and mobile compatible",
-            "Reporting"
+            "Cloud-Native Architecture",
+            "Enterprise-Grade Security",
+            "Streamlined Operations UI",
+            "Mobile-Responsive Dealer Portal"
           ],
-          "image": "/uploads/su-topu-fed.jpg",
-          "homeImage": "/uploads/su-topu-fed.jpg",
-          "url": "https://sutopu.gov.tr/",
-          "ctaLabel": "More Info",
+          "image": "/uploads/prj-bayi-otomaton-tigem-min.jpg",
+          "homeImage": "/uploads/tigem-bayi-otomasyon.jpg",
+          "imageAlt": "TİGEM nationwide dealer network automation platform serving 280+ dealers across 81 provinces",
+          "url": "https://www.tigem.gov.tr/",
+          "ctaLabel": "Client Website",
           "featuredOnHome": true,
-          "categoryBadge": "Sports Federation Platform"
+          "categoryBadge": "Nationwide Dealer Network",
+          "sector": "public",
+          "sectorLabel": "Public & Federations",
+          "scaleMetric": "81 Provinces • 280+ Dealers • 14 Enterprises",
+          "status": "In Production"
         },
         {
           "id": "tarim-kredi-intranet",
           "client": "Turkey Agricultural Credit Cooperatives",
-          "title": "Intranet Project",
-          "description": "Agricultural Credit Cooperatives provide service from hundreds of points in Turkey. With the implementation of the intranet project, complex business issues and internal communication processes become much more powerful and productivity at work will increase exponentially.",
+          "title": "Enterprise Intranet Platform",
+          "description": "Engineered for the Turkey Agricultural Credit Cooperatives ecosystem—serving 800,000+ partners across hundreds of nationwide locations—this B2E intranet centralizes internal communications, HR workflows, and request management.",
           "features": [
-            "User Management and Authorization",
-            "Announcement/News Module",
-            "Human Resources Processes Module",
-            "Demand Management Module"
+            "Role-Based User & Access Management",
+            "Corporate Announcements & News Portal",
+            "Human Resources Workflow Module",
+            "Centralized Request Management"
           ],
           "image": "/uploads/tarim-kredi-kooperatifi.jpg",
           "homeImage": "/uploads/tarim-kredi-kooperatifi.jpg",
+          "imageAlt": "Turkey Agricultural Credit Cooperatives enterprise B2E intranet platform serving 800,000+ partners",
           "url": "https://www.tarimkredi.org.tr/",
-          "ctaLabel": "More Info",
+          "ctaLabel": "Client Website",
           "featuredOnHome": true,
-          "categoryBadge": "Enterprise Intranet & B2E"
-        },
-        {
-          "id": "parkim-crm",
-          "client": "Parkim Perfume Plastic and Chemistry",
-          "title": "CRM System",
-          "description": "As a result of the analysis made specifically for Parkim's business dynamics, the company's offer and order processes to customers are developed in a way that integrates with Mikro.",
-          "features": [
-            "Mikro Integration",
-            "CRM",
-            "Work Flow",
-            "Internal Communication"
-          ],
-          "image": "/uploads/prj-parkim-crm-min.jpg",
-          "url": "http://www.parkimgroup.com/",
-          "ctaLabel": "More Info",
-          "featuredOnHome": false,
-          "categoryBadge": "ERP-Integrated CRM"
-        },
-        {
-          "id": "cinigaz-kys",
-          "client": "Kütahya Çinigas Distribution",
-          "title": "Quality Management System",
-          "description": "We continue our work on Kütahya Çinigaz to make its service to its subscribers more consistent and sustainable.",
-          "features": [
-            "Quality Management and Planning",
-            "Quality Assurance and Control"
-          ],
-          "image": "/uploads/kutahya-cini-gaz--min.jpg",
-          "homeImage": "/uploads/kutahya-cini-gaz.jpg",
-          "url": "https://www.cinigaz.com/",
-          "ctaLabel": "More Info",
-          "featuredOnHome": true,
-          "categoryBadge": "Quality Management System"
+          "categoryBadge": "Enterprise Intranet & B2E",
+          "sector": "enterprise",
+          "sectorLabel": "Enterprise & Industry",
+          "scaleMetric": "800,000+ Partner Network",
+          "status": "In Production"
         },
         {
           "id": "abb-veri-toplama",
           "client": "Ankara Metropolitan Municipality",
-          "title": "Data Collecting Application",
-          "description": "A data collection application was implemented in order to transfer the data collected in ABB subsidiaries to the center and move the municipality to a data-oriented structure.",
+          "title": "Municipal Data Aggregation Platform",
+          "description": "Implemented for Ankara Metropolitan Municipality to aggregate operational data from municipal subsidiaries into a unified central architecture—powering data-driven reporting and executive oversight.",
           "features": [
-            "Data Collecting",
-            "Reporting",
-            "Data-Oriented Work",
-            "Central Management"
+            "Cross-Subsidiary Data Collection",
+            "Executive Decision Reporting",
+            "Data-Driven Operations Architecture",
+            "Centralized Governance & Access"
           ],
           "image": "/uploads/prj-abb-veri-toplama---min.jpg",
-          "url": "https://www.ankara.bel.tr",
-          "ctaLabel": "More Info",
-          "featuredOnHome": false,
-          "categoryBadge": "Public Data Architecture"
+          "homeImage": "/uploads/prj-abb-veri-toplama---min.jpg",
+          "imageAlt": "Ankara Metropolitan Municipality centralized subsidiary data aggregation and reporting platform",
+          "url": "https://www.ankara.bel.tr/",
+          "ctaLabel": "Client Website",
+          "featuredOnHome": true,
+          "categoryBadge": "Public Data Architecture",
+          "sector": "public",
+          "sectorLabel": "Public & Federations",
+          "scaleMetric": "Municipal Subsidiary Network",
+          "status": "In Production"
         },
         {
-          "id": "tigem-bayi-otomasyon",
-          "client": "TİGEM",
-          "title": "Franchise / Dealer Automation System",
-          "description": "TİGEM can easily manage its seed sales to more than 280 dealers and 14 agricultural enterprises spread over 81 provinces in the online environment.",
+          "id": "sutopu-sys",
+          "client": "Turkish Water Polo Federation",
+          "title": "Water Polo Management System (SYS)",
+          "description": "Built for the Turkish Water Polo Federation to centralize national competition, licensing, and disciplinary operations—enabling real-time match tracking, officiating workflows, and executive statistical reporting.",
           "features": [
-            "Cloud Based Technology",
-            "High Security",
-            "Simple Interface",
-            "Mobile Compatible"
+            "Referee, Athlete, Coach & Staff Registry",
+            "National Competition Management",
+            "Disciplinary & Sanctions Module",
+            "Decision Support & Match Analytics",
+            "Web & Mobile Responsive Platform"
           ],
-          "image": "/uploads/prj-bayi-otomaton-tigem-min.jpg",
-          "homeImage": "/uploads/tigem-bayi-otomasyon.jpg",
-          "url": "https://www.tigem.gov.tr/",
-          "ctaLabel": "More Info",
+          "image": "/uploads/su-topu-fed.jpg",
+          "homeImage": "/uploads/su-topu-fed.jpg",
+          "imageAlt": "Turkish Water Polo Federation national competition and athlete management platform",
+          "url": "https://sutopu.gov.tr/",
+          "ctaLabel": "Client Website",
           "featuredOnHome": true,
-          "categoryBadge": "Nationwide Dealer Network"
+          "categoryBadge": "Sports Federation Platform",
+          "sector": "public",
+          "sectorLabel": "Public & Federations",
+          "scaleMetric": "National Federation Platform",
+          "status": "In Production"
+        },
+        {
+          "id": "cinigaz-kys",
+          "client": "Kütahya Çini Gaz Distribution",
+          "title": "Quality Management System (QMS)",
+          "description": "Delivered for Kütahya Çini Gaz Distribution, this Quality Management System standardizes operational audits, compliance planning, and quality assurance workflows across regional natural gas services.",
+          "features": [
+            "Quality Management & Process Planning",
+            "Quality Assurance & Audit Control",
+            "Regulatory Standards Compliance",
+            "Management Reporting"
+          ],
+          "image": "/uploads/kutahya-cini-gaz--min.jpg",
+          "homeImage": "/uploads/kutahya-cini-gaz.jpg",
+          "imageAlt": "Kütahya Çini Gaz Distribution enterprise Quality Management System platform",
+          "url": "https://www.cinigaz.com/",
+          "ctaLabel": "Client Website",
+          "featuredOnHome": true,
+          "categoryBadge": "Quality Management System",
+          "sector": "enterprise",
+          "sectorLabel": "Enterprise & Industry",
+          "scaleMetric": "Regional Utility Operations",
+          "status": "In Production"
+        },
+        {
+          "id": "parkim-crm",
+          "client": "Parkim Perfume Plastic & Chemistry",
+          "title": "ERP-Integrated CRM Platform",
+          "description": "Custom-engineered around Parkim’s manufacturing and commercial operations, this CRM platform integrates quoting, order workflows, and team coordination seamlessly with Mikro ERP.",
+          "features": [
+            "Bidirectional Mikro ERP Integration",
+            "Quote & Order Lifecycle (CRM)",
+            "Operational Workflow Tracking",
+            "Internal Collaboration"
+          ],
+          "image": "/uploads/prj-parkim-crm-min.jpg",
+          "homeImage": "/uploads/prj-parkim-crm-min.jpg",
+          "imageAlt": "Parkim Group custom CRM and order management platform integrated with Mikro ERP",
+          "url": "https://www.parkimgroup.com/",
+          "ctaLabel": "Client Website",
+          "featuredOnHome": true,
+          "categoryBadge": "ERP-Integrated CRM",
+          "sector": "enterprise",
+          "sectorLabel": "Enterprise & Industry",
+          "scaleMetric": "Mikro ERP Integrated",
+          "status": "In Production"
         },
         {
           "id": "tigem-at-ihale",
           "client": "TİGEM",
-          "title": "Electronic Horse Tender System",
-          "description": "The application was coded and accepted for the electronic sales of purebred horses produced by TİGEM.",
+          "title": "Electronic Horse Auction System",
+          "description": "A national electronic auction platform engineered and accepted for TİGEM to conduct transparent, auditable online tenders and sales of purebred horses.",
           "features": [
-            "Tender Management",
-            "Sales Management",
-            "Request Collection Screen"
+            "Electronic Tender & Auction Engine",
+            "Auditable Sales Management",
+            "Bidder & Demand Intake Portal"
           ],
           "image": "/uploads/prj-at-ihale-sistemi-tigem-min.jpg",
+          "imageAlt": "TİGEM national electronic auction and tender platform for purebred horse sales",
           "url": "https://www.tigem.gov.tr/",
-          "ctaLabel": "More Info",
+          "ctaLabel": "Client Website",
           "featuredOnHome": false,
-          "categoryBadge": "E-Tender & Auction Platform"
+          "categoryBadge": "E-Tender & Auction Platform",
+          "sector": "public",
+          "sectorLabel": "Public & Federations",
+          "scaleMetric": "National E-Auction Platform",
+          "status": "Delivered"
         }
       ],
       "products": [
-        {
-          "id": "ozbi",
-          "name": "OzBI",
-          "tagline": "Conversational AI & Agent Mode for Your ERP Data",
-          "description": "With OzBI—Kuadron’s flagship AI platform—query your Logo, Mikro and SQL databases in plain language. Powered by Agent Mode, OzBI executes cross-table SQL queries to generate revenue forecasts, inventory risk audits, EBITDA trends and root-cause executive reports in seconds.",
-          "features": [
-            "Agent Mode: Multi-SQL Root Cause & Forecasting Reports",
-            "Native Integration with Logo, Mikro and SQL Databases",
-            "Revenue, Inventory Risk, EBITDA & Branch Margin Scenarios",
-            "Privacy-First On-Premise or Hybrid Deployment"
-          ],
-          "visual": "ozbi-flow",
-          "url": "https://www.ozbiapp.com.tr/",
-          "ctaLabel": "Explore OzBI",
-          "statusBadge": "Flagship Product / AI",
-          "isNew": true,
-          "featuredOnHome": true
-        },
-        {
-          "id": "klinitra",
-          "name": "Klinitra",
-          "tagline": "AI Products for Healthcare",
-          "description": "An AI-powered health technology suite built for physicians, healthcare institutions and insurers—uniting clinical patient summaries, practice management (MBYS), explainable insurance risk scoring, early diagnostic signals and hospital BI.",
-          "features": [
-            "Klinitra AI: Clinical Summary & Voice Assistant for Physicians",
-            "Klinitra MBYS: Practice Management & Ministry Health Sync",
-            "Klinitra Insurance AI: 0–100 Explainable Risk Score & Underwriting",
-            "Diagnostic Signal API & Klinitra BI for Hospital Executives"
-          ],
-          "visual": "klinitra-suite",
-          "url": "https://www.klinitra.com/",
-          "ctaLabel": "Explore Klinitra",
-          "statusBadge": "New Product / Healthcare AI",
-          "isNew": true,
-          "featuredOnHome": true
-        },
-        {
-          "id": "strife",
-          "name": "Strife",
-          "tagline": "End-to-End Event, Tournament & On-Venue Results (OVR) Sports Platform",
-          "description": "Redefining sports management for single-sport and multi-sport team or individual competitions. Unify participant accreditation, dynamic tournament draws, fixtures, On-Venue Results (OVR), LED scoreboard control and live broadcast widgets in one platform.",
-          "features": [
-            "Event & Accreditation: Club/Athlete Registration, External Portal & Custom Badge Printing",
-            "Dynamic Tournament Engine: Round Robin, Single Elimination, Ranking & Automated Draws",
-            "Game Control & OVR: On-Venue Results Integration, LED Scoreboard & Flag Ceremonies",
-            "Live Broadcast & Analytics: TV/Media i-Frame Widgets, Public API & Closing Reports"
-          ],
-          "visual": "strife-suite",
-          "url": "/en/#contact-us",
-          "ctaLabel": "Request a Demo",
-          "statusBadge": "Sports Management Platform",
-          "featuredOnHome": true
-        },
         {
           "id": "reportql",
           "featuredOnHome": true,
@@ -1229,7 +1233,7 @@
           ],
           "visual": "reportql-suite",
           "url": "https://www.reportql.com/",
-          "ctaLabel": "More Info",
+          "ctaLabel": "Explore Reportql",
           "statusBadge": "Low-Code SQL & Dashboard"
         },
         {
@@ -1246,175 +1250,185 @@
           ],
           "visual": "tork-suite",
           "url": "https://torkapp.com",
-          "ctaLabel": "More Info",
+          "ctaLabel": "Explore TORK",
           "statusBadge": "CRM, Work Tracking & Finance"
         }
       ],
       "testimonials": [
         {
-          "quote": "With the system developed by Kuadron, we can easily manage the tender and sales processes of thoroughbred horses in an electronic environment. We would like to thank the project and software development team for their successful work.",
+          "quote": "With the electronic auction system developed by Kuadron, we efficiently organize and manage the tender and sales processes of thoroughbred horses online. We thank the project and software engineering team for their dedicated execution.",
           "author": "TİGEM",
-          "role": "TİGEM - Equestrian Department"
+          "role": "TİGEM — Equestrian Department"
         },
         {
-          "quote": "We used to use tools like Word or Excel to manage resources in our business. Therefore, processes would become complex and challenging. After experiencing TORK, it has become much more convenient to manage daily operations. Now we can devote the remaining time to growing our business.",
+          "quote": "We previously relied on spreadsheets and documents to manage resources, which made operations complex and fragmented. Since adopting TORK, managing daily sales and workflows has become seamless, freeing our team to focus on growth.",
           "author": "Orçun Çankaya",
-          "role": "Argesan Kalıp San. Tic. - Board Member"
+          "role": "Argesan Kalıp San. Tic. — Board Member"
         },
         {
-          "quote": "Our sales team can prepare professional offers and track customer feedback online with TORK CRM. We can easily follow the stages of the sale and the next step to be taken on the kanban board. So, we significantly increased the conversion rate of our offers.",
+          "quote": "With TORK CRM, our sales team prepares structured proposals and tracks customer stages visually on a kanban board. Having clear visibility into every opportunity significantly lifted our proposal conversion rate.",
           "author": "Necati Yazgan",
-          "role": "Conpromac - Board Member"
+          "role": "Conpromac — Board Member"
         },
         {
-          "quote": "By strengthening the business processes between us and our dealers, we started to provide faster and result-oriented service to our end consumers. We can now manage stock and current account follow-ups much more easy with TORK's Mikro Software integration.",
+          "quote": "By strengthening workflows between our headquarters and dealer network, we deliver faster, more consistent service to end customers. Managing orders, stock, and current accounts with Mikro ERP integration is now far easier.",
           "author": "Tunç Öztürk",
-          "role": "Teatub - Manager"
+          "role": "Teatub — General Manager"
         },
         {
-          "quote": "During the pandemic, we had the chance to manage almost all the resources of our business with TORK, independently of the location. With the improvements that we experienced in offer, order, stock management and e-invoice processes, our business spent the pandemic period making profit instead of losing turnover.",
+          "quote": "Through the ERP and CRM platform designed with Kuadron, we managed nearly all company operations remotely without disruption—even issuing invoices on mobile—and grew revenue despite challenging market conditions.",
           "author": "İsmail Hakkı Yağcızeybek",
-          "role": "LSK Yapısal Ahşap - Manager"
+          "role": "LSK Yapısal Ahşap — Director"
         },
         {
-          "quote": "Our biggest challenge was the lack of coordination between the sales team. CRM application which was developed by Kuadron specifically for our business, we now have instant access to all kinds of information about our works, and now we can make data-oriented decisions by making detailed reports of our product/services.",
+          "quote": "Our biggest challenge was coordination across the sales organization. With the custom CRM engineered by Kuadron, we gain instant visibility into every account and make data-driven decisions backed by granular product reporting.",
           "author": "Fatih Beşel",
-          "role": "IOTISS Akıllı İş Çözümleri A.Ş. - Sales Manager"
+          "role": "IOTISS Akıllı İş Çözümleri A.Ş. — Sales Director"
         },
         {
-          "quote": "With the implementation of the ERP program, we had the opportunity to monitor and manage the activities of our business such as accounting, CRM, project management, purchasing, stock and production. We have increased our productivity by effectively planning our resources. I would like to thank the Kuadron team, who are always with us during the orientation and training period.",
+          "quote": "Our ERP implementation unified accounting, CRM, project management, procurement, inventory, and production under one roof. Effective resource planning noticeably increased productivity, supported by Kuadron’s attentive onboarding team.",
           "author": "Burak Sivrikaya",
-          "role": "Çözüm İş Grup - Manager"
+          "role": "Çözüm İş Grup — Director"
         },
         {
-          "quote": "We are a company that carries out project-based business. So, we need software that runs our work. Thanks to the Project Management System (PMS) which we developed with Kuadron, we were able to control costs for each project we carry out, and we had the opportunity to plan the issues that require follow-up on employee basis.",
+          "quote": "As a project-driven organization, we needed software tailored to our delivery model. With the Project Management System built alongside Kuadron, we gained per-project cost control and structured team-level task tracking.",
           "author": "Ruhi Gönüllü",
-          "role": "Mavion Bilişim Teknolojileri - General Manager Assistant"
+          "role": "Mavion Bilişim Teknolojileri — Deputy General Manager"
         }
       ],
       "featuredNewsSection": {
         "eyebrow": "In The Press",
-        "title": "Featured News",
-        "viewAllLabel": "View All News",
+        "title": "Featured Press Highlights",
+        "viewAllLabel": "View Full Press Archive",
         "viewAllHref": "/en/news",
         "cards": [
           {
-            "title": "Digital transformation has increased the demand for domestic business management solutions.",
-            "excerpt": "By 2025, the global business management software market will average 9% each year.",
+            "title": "“Digital transformation has accelerated demand for domestic business software”",
+            "excerpt": "2021 NTV Economy interview examining accelerating enterprise adoption of domestically engineered business management platforms.",
             "image": "/uploads/news/dha-tork.jpg",
+            "imageAlt": "NTV Economy press coverage — Digital transformation and domestic enterprise software demand",
+            "publishedDate": "Dec 30, 2021",
             "url": "https://www.ntv.com.tr/ekonomi/eren-culcuoglu-dijital-donusum-yerli-is-yonetimi-uygulamalarina-talebi-artirdi,h6WQpxlju0qbm_9egEVlag",
-            "source": "NTV",
-            "ctaLabel": "Read more"
+            "source": "NTV Economy",
+            "ctaLabel": "Read article"
           },
           {
-            "title": "Domestic business management solutions are preparing to open to global markets.",
-            "excerpt": "Eren Çulcuoğlu, Sales and Marketing Director of the business software startup torkapp.com...",
+            "title": "Domestic business management platforms prepare for international markets",
+            "excerpt": "2021 Haberler.com business feature covering Kuadron’s cloud software engineering vision and global enterprise software growth.",
             "image": "/uploads/news/news-haberler.jpg",
+            "imageAlt": "Haberler.com press coverage — Global business software market growth and Kuadron commentary",
+            "publishedDate": "Dec 30, 2021",
             "url": "https://www.haberler.com/is-yazilimi-pazari-2025-e-kadar-160-milyar-dolar-14633783-haberi/",
             "source": "Haberler.com",
-            "ctaLabel": "Read more"
+            "ctaLabel": "Read article"
           },
           {
-            "title": "Business software market to reach $160 billion by 2025.",
-            "excerpt": "Enterprise demand for cloud-based CRM, finance, and operations management platforms continues to accelerate.",
+            "title": "Enterprise demand for cloud CRM and operations software accelerates",
+            "excerpt": "2021 DHA Economy report detailing how cloud-native CRM, finance, and operations platforms strengthen enterprise competitiveness.",
             "image": "/uploads/news/haber-94-min.jpg",
+            "imageAlt": "DHA Economy press coverage — Enterprise shift to cloud business management systems",
+            "publishedDate": "Dec 30, 2021",
             "url": "https://www.dha.com.tr/ekonomi/dijital-donusum-yerli-is-yonetimi-uygulamalarina-talebi-artirdi-2031251",
-            "source": "DHA",
-            "ctaLabel": "Read more"
+            "source": "DHA Economy",
+            "ctaLabel": "Read article"
           },
           {
-            "title": "Cloud-based enterprise management systems accelerate SME digitalization.",
-            "excerpt": "Scalable SaaS solutions developed in Turkey empower companies to manage sales, finance, and operations from anywhere.",
+            "title": "Cloud enterprise software strengthens operational agility for growing businesses",
+            "excerpt": "2021 SonDakika feature on how scalable ERP and CRM software engineered in Türkiye supports export-oriented growth.",
             "image": "/uploads/news/news-sondakika.jpg",
+            "imageAlt": "SonDakika press coverage — Export potential of Turkish enterprise management platforms",
+            "publishedDate": "Dec 30, 2021",
             "url": "https://www.sondakika.com/ekonomi/haber-is-yazilimi-pazari-2025-e-kadar-160-milyar-dolar-14633783/",
             "source": "SonDakika",
-            "ctaLabel": "Read more"
+            "ctaLabel": "Read article"
           }
         ]
       },
       "about": {
         "metaTitle": "About Us | Kuadron Information Technologies Inc.",
-        "metaDescription": "We adopt a high quality approach at all points where our customers interact with us, and we work hard to maximize our total brand value.",
+        "metaDescription": "Meet Kuadron—an enterprise software engineering company with 20+ years delivering public-sector platforms, custom systems, and Reportql & TORK products.",
         "eyebrow": "Corporate",
         "title": "About Us",
         "valuesTitle": "Our Values",
-        "valuesDescription": "More than 20 years of work experience has taught us to put customer needs at the center instead of focusing on competition. We adopt a high quality approach at all points where our customers interact with us, and we work so hard to maximize our total brand value.",
+        "valuesDescription": "Over two decades of enterprise engineering have taught us to anchor every engagement in real operational outcomes rather than short-term hype. We uphold rigorous engineering quality at every client touchpoint to build lasting institutional value.",
         "principles": [
-          "Producing useful and minimalist technologies",
-          "Focusing on the solution rather than a problem",
-          "Working customer-centric rather than competing",
-          "Seeing human as a value, not a resource"
+          "Engineering purposeful, resilient, and clean technologies",
+          "Focusing on measurable operational outcomes over complexity",
+          "Prioritizing long-term client success over short-term competition",
+          "Valuing people as institutional talent, never merely a resource"
         ],
         "valueCards": [
           {
             "title": "Listen First",
-            "description": "We think that communication should progress within two channels, and we always put listening at the beginning of the dialogue.",
+            "description": "Effective engineering begins with two-way dialogue—understanding your organization’s workflows, constraints, and goals before writing code.",
             "icon": "users"
           },
           {
-            "title": "Customer Focused",
-            "description": "Our main goal is to understand customer demands correctly and offer solutions just for needs and to create happy customers.",
+            "title": "Client-Centric Delivery",
+            "description": "We translate complex institutional requirements into reliable, maintainable platforms designed for enduring stakeholder satisfaction.",
             "icon": "award"
           },
           {
             "title": "Sustainable Growth",
-            "description": "We believe that labor and capital efficiency will be achieved at the right time, right project and investment in the right product. Thus, stable growth will be shaped by conscious strategies.",
+            "description": "We believe lasting efficiency comes from investing engineering effort in the right architecture, projects, and products at the right time.",
             "icon": "chart"
           }
         ],
         "cultureBlocks": [
           {
-            "title": "Working with team spirit lies behind all successes.",
-            "description": "We act with the principles of unity, integrity, understanding and creativity in every business we are involved in. We take care to act as a team in every decision taken with these values.",
-            "image": "/uploads/site/kuadron-ekip-ruhu.jpg"
+            "title": "Collaborative engineering spirit sits behind every milestone.",
+            "description": "We operate with unity, integrity, transparency, and creative discipline across every engagement—making architectural and product decisions collectively as one team.",
+            "image": "/uploads/site/kuadron-ekip-ruhu.jpg",
+            "imageAlt": "Kuadron software engineering team collaborating on enterprise architecture and project delivery"
           },
           {
-            "title": "We support each employee in the team to reveal their own potential.",
-            "description": "We support the development of our human resources independently of the department, and we believe that the employee should rise by gaining skills and competence based on merit.",
-            "image": "/uploads/site/kuadron-takim-gorev.jpg"
+            "title": "We empower every engineer to realize their full potential.",
+            "description": "We invest in continuous cross-functional growth and uphold a merit-driven engineering culture where specialists advance through technical depth and ownership.",
+            "image": "/uploads/site/kuadron-takim-gorev.jpg",
+            "imageAlt": "Kuadron engineering specialists collaborating inside the Ankara office"
           }
         ]
       },
       "franchising": {
-        "metaTitle": "OzBI & Klinitra Partnership | Kuadron Information Technologies Inc.",
-        "metaDescription": "Become an authorized sales and solution partner for Kuadron’s flagship AI platforms OzBI and Klinitra. Apply for partnership today!",
-        "eyebrow": "OzBI & Klinitra Partner Ecosystem",
+        "metaTitle": "Reportql & TORK Partnership & Franchising | Kuadron",
+        "metaDescription": "Become an authorized sales and solution partner for Kuadron’s proprietary platforms Reportql and TORK. Build recurring revenue with full technical support.",
+        "eyebrow": "Reportql & TORK Partner Ecosystem",
         "title": "Franchising",
-        "introTitle": "Grow with our OzBI and Klinitra AI product ecosystem!",
-        "introDescription": "We are excited to partner with organizations ready to deliver high-impact enterprise and healthcare value through OzBI (Conversational AI & Agent Mode for ERP) and Klinitra (AI Product Suite for Healthcare).",
+        "introTitle": "Grow with our Reportql and TORK software ecosystem!",
+        "introDescription": "We partner with organizations ready to deliver high-impact business visibility and operational agility through Reportql (SQL-driven low-code BI & dashboards) and TORK (cloud CRM, work tracking, and pre-accounting).",
         "faqs": [
           {
             "question": "For which products can I apply for franchising?",
-            "answer": "You can apply for sales and solution partnership exclusively for Kuadron’s flagship AI products: OzBI (Conversational AI & Agent Mode for ERP Data) and Klinitra (AI Suite for Healthcare: Klinitra AI, Klinitra MBYS, Klinitra Insurance AI, and Diagnostic API & BI). For detailed information, please contact info@kuadron.com."
+            "answer": "You can apply for sales and solution partnership for Kuadron’s proprietary business software products: Reportql (SQL-Driven Low-Code Reporting, Pivot & Dashboard Platform) and TORK (Cloud Work Tracking, Sales CRM, Quotes/Orders & Pre-Accounting Platform). For detailed information, please contact info@kuadron.com."
           },
           {
-            "question": "What is the sales and revenue model of OzBI and Klinitra?",
-            "answer": "OzBI and Klinitra offer annual recurring revenue (ARR) through SaaS subscriptions, on-premise/hybrid enterprise licensing, and implementation services. For partner margin tiers and details, please contact kanal@kuadron.com or info@kuadron.com."
+            "question": "What is the sales and revenue model of Reportql and TORK?",
+            "answer": "Reportql and TORK deliver annual recurring revenue (ARR) through SaaS subscriptions, enterprise cloud or on-premise licensing, and implementation services. For partner margin tiers and details, please contact kanal@kuadron.com or info@kuadron.com."
           },
           {
             "question": "Do you provide support for marketing and PoC demos?",
-            "answer": "Our Corporate Communications and Product teams support authorized partners with live demo environments, PoC support, co-branded marketing collateral, digital campaigns, and industry events. For details, reach out to kurumsaliletisim@kuadron.com."
+            "answer": "Our Corporate Communications and Product teams support authorized partners with live demo environments, PoC engineering, co-branded marketing collateral, digital campaigns, and industry events. For details, reach out to kurumsaliletisim@kuadron.com."
           },
           {
             "question": "Do you offer technical certification and integration training?",
-            "answer": "Yes. We organize regular technical webinars and certification programs covering Logo, Mikro, and SQL data layer integrations for OzBI, as well as practice management (MBYS) and hospital BI deployments for Klinitra. Contact destek@kuadron.com for details."
+            "answer": "Yes. We organize regular technical webinars and certification programs covering SQL database connectivity and dashboard design for Reportql, as well as CRM, order workflow, and pre-accounting deployments for TORK. Contact destek@kuadron.com for details."
           }
         ],
-        "benefitsTitle": "OzBI & Klinitra Partner Advantages",
+        "benefitsTitle": "Reportql & TORK Partner Advantages",
         "benefits": [
           {
-            "title": "Flagship AI Products",
-            "description": "Deliver immediate, measurable ROI to enterprise and healthcare clients with OzBI Agent Mode and the Klinitra healthcare AI suite.",
+            "title": "Proven Business Platforms",
+            "description": "Deliver immediate, measurable ROI to enterprise and SME clients with Reportql’s SQL reporting engine and TORK’s unified operations suite.",
             "icon": "rocket"
           },
           {
             "title": "Academy & Technical Certification",
-            "description": "Empower your sales and engineering teams through dedicated OzBI and Klinitra onboarding and certification programs at Kuadron Academy.",
+            "description": "Empower your sales and engineering teams through dedicated Reportql and TORK onboarding and certification programs at Kuadron Academy.",
             "icon": "award"
           },
           {
             "title": "Vertical Solution Synergy",
-            "description": "Combine your existing ERP consultancy with OzBI or your health-tech/insurance expertise with Klinitra to unlock high-margin services.",
+            "description": "Combine your existing ERP and IT consultancy with Reportql and TORK to unlock high-margin implementation and reporting services.",
             "icon": "code"
           },
           {
@@ -1424,90 +1438,90 @@
           },
           {
             "title": "Co-Marketing & Lead Sharing",
-            "description": "Benefit from qualified enterprise and clinical leads generated through national OzBI and Klinitra marketing campaigns.",
+            "description": "Benefit from qualified business leads generated through national Reportql and TORK marketing campaigns.",
             "icon": "compass"
           },
           {
-            "title": "End-to-End PoC & Deployment Support",
-            "description": "Work side-by-side with Kuadron engineers on privacy-first on-premise and hybrid AI deployments.",
+            "title": "End-to-End Demo & Deployment Support",
+            "description": "Work side-by-side with Kuadron engineers on smooth cloud and on-premise enterprise deployments.",
             "icon": "layers"
           }
         ],
-        "ctaBannerTitle": "Become an OzBI & Klinitra Partner!",
-        "ctaBannerSubtitle": "Submit your OzBI and Klinitra partnership application right away using the button below.",
+        "ctaBannerTitle": "Become a Reportql & TORK Partner!",
+        "ctaBannerSubtitle": "Submit your Reportql and TORK partnership application right away using the button below.",
         "ctaButtonLabel": "Franchise Application Form",
         "bannerImage": "/uploads/site/kuadron-takim-gorev.jpg"
       },
       "softwareDev": {
-        "metaTitle": "Software Development | Kuadron Information Technologies Inc.",
-        "metaDescription": "Kuadron takes care of coding within the framework of agile software development principles.",
-        "eyebrow": "Our Services",
+        "metaTitle": "Enterprise Software Engineering & Projects | Kuadron",
+        "metaDescription": "Explore Kuadron’s agile software engineering process and live deployments for TİGEM, Agricultural Credit Cooperatives, Ankara Municipality, and enterprises.",
+        "eyebrow": "Services",
         "title": "Software Development",
-        "lead": "Kuadron takes care of coding within the framework of agile software development principles. The development service can be summarized as designing the system specific to the business dynamics of the companies, maintaining the software and updating it when necessary.",
-        "workflowTitle": "Seamless Workflow",
-        "workflowSubtitle": "We analyze your business processes meticulously and design the necessary system design by anticipating your future needs.",
+        "lead": "Applying agile software engineering discipline, Kuadron architects, builds, and maintains mission-critical web, mobile, and enterprise systems tailored to the exact operational and security requirements of public institutions and large enterprises.",
+        "workflowTitle": "Structured Engineering Delivery",
+        "workflowSubtitle": "We analyze your institutional workflows thoroughly and architect scalable systems built to evolve alongside your organization.",
         "steps": [
           {
             "number": "01",
-            "title": "Analysis and Design",
-            "description": "By analyzing your business dynamics, we reveal the most suitable system design for your company."
+            "title": "Discovery & Architecture",
+            "description": "We analyze your business processes, compliance rules, and integration landscape to craft a resilient system architecture."
           },
           {
             "number": "02",
-            "title": "Software Development",
-            "description": "Our software engineers use the latest technology to code the project with the principle of iterative development."
+            "title": "Iterative Engineering",
+            "description": "Our software engineers build your platform in transparent, iterative milestones using modern, maintainable technology stacks."
           },
           {
             "number": "03",
-            "title": "Test Process",
-            "description": "Our support and test team makes various experiments on the project to detect errors in the software."
+            "title": "Quality Assurance & Security",
+            "description": "Our dedicated QA team executes functional, security, and performance testing to guarantee production readiness."
           },
           {
             "number": "04",
-            "title": "Delivery",
-            "description": "For the projects whose development and testing processes are completed, final approval is obtained and the delivery stage is started."
+            "title": "Deployment & Lifecycle Support",
+            "description": "Following formal acceptance, we execute seamless rollout and provide ongoing maintenance, SLAs, and version evolution."
           }
         ],
-        "projectsTitle": "Projects"
+        "projectsTitle": "Delivered Enterprise & Public-Sector Projects"
       },
       "productDev": {
-        "metaTitle": "Product Development | Kuadron Information Technologies Inc.",
-        "metaDescription": "We develop technologies that allow companies to do business independently of the platform without incurring investment costs.",
-        "eyebrow": "Our Services",
+        "metaTitle": "Product Development | Reportql & TORK | Kuadron",
+        "metaDescription": "Explore Kuadron’s proprietary business software products—Reportql and TORK—and our structured product engineering lifecycle from concept to market launch.",
+        "eyebrow": "Our Products",
         "title": "Product Development",
-        "lead": "We develop technologies that allow companies to do business with minimal payments regardless of the platform, without incurring investment costs (license/server cost, training, support, updates).",
-        "workflowTitle": "From Idea to Product",
-        "workflowSubtitle": "We meticulously design all processes from the idea stage of the software product to the market launch.",
+        "lead": "We engineer proprietary cloud and on-premise software products that enable organizations to modernize SQL reporting, CRM, and daily operations without heavy upfront infrastructure investment.",
+        "workflowTitle": "From Concept to Commercialization",
+        "workflowSubtitle": "We manage the complete product engineering lifecycle—from initial product validation through enterprise commercialization.",
         "steps": [
           {
             "number": "01",
-            "title": "Idea and Planning",
-            "description": "Business ideas with high product potential are evaluated, and the most suitable ones put on the table."
+            "title": "Product Strategy & Scoping",
+            "description": "We evaluate high-impact industry opportunities and validate technical feasibility alongside enterprise market viability."
           },
           {
             "number": "02",
-            "title": "Analysis, Prototype and Test",
-            "description": "Test processes are run by creating a prototype (MVP) for the product whose business plan is completed."
+            "title": "Architecture, MVP & Validation",
+            "description": "We architect a scalable core, ship a focused MVP, and iterate rapidly against real operational benchmarks."
           },
           {
             "number": "03",
-            "title": "Market Test",
-            "description": "The marketing team carries out the pricing policy, market research and branding processes."
+            "title": "Pilot & Market Readiness",
+            "description": "Pilot deployments with enterprise early adopters validate pricing, onboarding, security compliance, and roadmap priorities."
           },
           {
             "number": "04",
-            "title": "Commercialization",
-            "description": "Our sales partners contribute to the commercial activities of the final product and present the product to the market."
+            "title": "Commercial Scale & Partners",
+            "description": "Our direct enterprise team and authorized partner ecosystem scale adoption across domestic and international markets."
           }
         ],
-        "productsTitle": "Products"
+        "productsTitle": "Our Proprietary Software Products"
       },
       "digitalTransformation": {
-        "metaTitle": "Digital Transformation & AI Consultancy | Kuadron Information Technologies Inc.",
-        "metaDescription": "We design end-to-end digital transformation roadmaps and practical AI applications across enterprise business software and healthcare systems.",
-        "eyebrow": "Our Services",
+        "metaTitle": "Digital Transformation & AI Consultancy | Kuadron",
+        "metaDescription": "End-to-end digital transformation roadmaps, enterprise data architecture, and privacy-compliant AI consultancy for modern business operations.",
+        "eyebrow": "Services",
         "title": "Digital Transformation & AI Consultancy",
-        "lead": "From enterprise business software to healthcare technologies, we digitize your core workflows end to end—combining operational data with intelligent assistants, predictive analytics, and secure decision-support applications.",
+        "lead": "From core enterprise business software to operational workflows, we digitize your processes end to end—combining organizational data with intelligent assistants, predictive analytics, and secure decision-support applications.",
         "workflowTitle": "Step-by-Step Digital & AI Transformation Roadmap",
         "workflowSubtitle": "From initial process assessment to secure AI application deployment, we plan and execute every stage of your transformation.",
         "steps": [
@@ -1519,12 +1533,12 @@
           {
             "number": "02",
             "title": "Unified Digital Architecture",
-            "description": "We connect fragmented departments so your business software and healthcare management platforms operate seamlessly together."
+            "description": "We connect fragmented departments so your business software and enterprise data systems operate seamlessly together."
           },
           {
             "number": "03",
             "title": "Practical AI Applications",
-            "description": "We embed natural-language querying, intelligent summarization, and decision-support assistants into your business and clinical workflows."
+            "description": "We embed natural-language querying, intelligent summarization, and decision-support assistants into your daily business workflows."
           },
           {
             "number": "04",
@@ -1534,12 +1548,12 @@
         ]
       },
       "newsPage": {
-        "metaTitle": "News | Kuadron Information Technologies Inc.",
-        "metaDescription": "Press releases, media coverage, and announcements from Kuadron Information Technologies Inc.",
+        "metaTitle": "Press & News Archive | Kuadron Information Technologies",
+        "metaDescription": "Explore national business and technology press coverage, executive interviews, and media archive featuring Kuadron Information Technologies Inc.",
         "eyebrow": "Press Archive",
         "title": "News",
-        "subtitle": "Media appearances and press coverage featuring Kuadron and TORK.",
-        "searchPlaceholder": "Search headlines or publications (e.g. TORK, NTV, DHA)...",
+        "subtitle": "National business and technology media coverage featuring Kuadron Information Technologies Inc.",
+        "searchPlaceholder": "Search headlines or publications (e.g. Kuadron, TORK, NTV, DHA)...",
         "searchLabel": "Search news",
         "allYearsLabel": "All Years",
         "readLabel": "READ",
@@ -1548,9 +1562,9 @@
       "contact": {
         "anchor": "contact-us",
         "eyebrow": "Contact",
-        "title": "Contact Us",
-        "description": "You can ask us all questions about Digital Transformation, AI Consultancy, and business software that will increase your company's efficiency.",
-        "formTitle": "Quick Contact Form",
+        "title": "Let’s Discuss Your Next Initiative",
+        "description": "Reach our engineering and advisory team directly to discuss custom enterprise software projects, Reportql and TORK, or digital transformation roadmaps.",
+        "formTitle": "Enterprise Inquiry Form",
         "nameLabel": "Full Name",
         "namePlaceholder": "Your Full Name",
         "nameError": "Please enter your full name.",
@@ -1561,7 +1575,7 @@
         "emailPlaceholder": "you@company.com",
         "emailError": "Please enter a valid email address.",
         "messageLabel": "Your Message",
-        "messagePlaceholder": "Tell us briefly about your project or question...",
+        "messagePlaceholder": "Tell us briefly about your project scope, institutional requirements, or demo request...",
         "messageError": "Please enter your message.",
         "submitLabel": "Send Message",
         "submittingLabel": "Sending...",
@@ -1571,7 +1585,7 @@
         "mapLabel": "View on Google Maps"
       },
       "footer": {
-        "summary": "Operating at Ankara OSTİM Technopark, Kuadron develops tailor-made enterprise software systems and cloud-native business management products.",
+        "summary": "Operating at Ankara OSTİM Technopark, Kuadron Information Technologies Inc. engineers mission-critical enterprise software projects and proprietary cloud products.",
         "corporateTitle": "Corporate",
         "corporateLinks": [
           {
@@ -1591,7 +1605,7 @@
             "href": "/en/cookie-policy"
           }
         ],
-        "servicesTitle": "Our Services",
+        "servicesTitle": "Services",
         "servicesLinks": [
           {
             "label": "Software Development",
@@ -1606,23 +1620,31 @@
             "href": "/en/digital-transformation-and-ai-consultancy"
           }
         ],
-        "completedProjectsTitle": "Completed Projects",
+        "completedProjectsTitle": "Flagship Projects",
         "completedProjects": [
           {
-            "label": "Kütahya Çinigas - QMS",
-            "href": "https://www.cinigaz.com/"
+            "label": "TİGEM — Dealer Network Automation",
+            "href": "/en/software-development#tigem-bayi-otomasyon"
           },
           {
-            "label": "Parkim Grup - CRM System",
-            "href": "http://www.parkimgroup.com/tr/index"
+            "label": "Agricultural Credit — Enterprise Intranet",
+            "href": "/en/software-development#tarim-kredi-intranet"
           },
           {
-            "label": "TİGEM - Online Horse Tender System",
-            "href": "https://www.tigem.gov.tr/"
+            "label": "Ankara Municipality — Data Platform",
+            "href": "/en/software-development#abb-veri-toplama"
           },
           {
-            "label": "ARGESAN - CRM System",
-            "href": "https://www.argesan.com.tr/"
+            "label": "Water Polo Federation — SYS",
+            "href": "/en/software-development#sutopu-sys"
+          },
+          {
+            "label": "Kütahya Çini Gaz — QMS",
+            "href": "/en/software-development#cinigaz-kys"
+          },
+          {
+            "label": "Parkim Group — ERP-Integrated CRM",
+            "href": "/en/software-development#parkim-crm"
           }
         ],
         "contactTitle": "Contact Us",
