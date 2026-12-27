@@ -1,0 +1,431 @@
+@if (Items is { Count: > 0 } || PressCards is { Count: > 0 })
+{
+    var featured = Items is { Count: > 0 }
+        ? (Items.FirstOrDefault(a => a.Featured) ?? Items[0])
+        : null;
+    var secondary = featured is not null
+        ? Items.Where(a => a != featured).ToList()
+        : new List<AnnouncementItem>();
+    var spotlightHeadingId = featured is not null ? $"{featured.Id}-title" : HeadingId;
+    var sectionLabelledBy = ShowHeading ? HeadingId : spotlightHeadingId;
+
+    <section id="@SectionId"
+             class="editorial-section announcements-section@(ShowHeading ? "" : " announcements-section--compact")"
+             aria-labelledby="@sectionLabelledBy">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            @if (ShowHeading)
+            {
+                <SectionHeading HeadingId="@HeadingId"
+                                Eyebrow="@Eyebrow"
+                                Title="@Title"
+                                Description="@Description"
+                                Href="@(ShowArchiveLink ? ArchiveHref : null)"
+                                LinkLabel="@(ShowArchiveLink ? ArchiveLabel : null)" />
+            }
+
+            @if (featured is not null)
+            {
+                <!-- Borderless Featured Announcement Spotlight -->
+                var featuredIsoDate = !string.IsNullOrWhiteSpace(featured.IsoDate) ? featured.IsoDate : "2026-10-28";
+                var hasVideo = !string.IsNullOrWhiteSpace(featured.Video);
+                var stageAvifPath = !string.IsNullOrWhiteSpace(featured.Image) ? GetAvifPath(featured.Image) : null;
+                var stageAltText = !string.IsNullOrWhiteSpace(featured.ImageAlt) ? featured.ImageAlt : featured.Title;
+                var posterAvifPath = !string.IsNullOrWhiteSpace(featured.VideoPoster) ? GetAvifPath(featured.VideoPoster) : null;
+                var videoLabel = !string.IsNullOrWhiteSpace(featured.VideoLabel)
+                    ? featured.VideoLabel
+                    : (Lang == "tr" ? "Stand Ziyareti" : "Booth Visit");
+                var videoCaption = !string.IsNullOrWhiteSpace(featured.VideoCaption)
+                    ? featured.VideoCaption
+                    : (Lang == "tr" ? "Sayın Alparslan Bayraktar · Stand Ziyareti" : "Minister Alparslan Bayraktar · Booth Visit");
+                var stageLabel = !string.IsNullOrWhiteSpace(featured.StageLabel)
+                    ? featured.StageLabel
+                    : (Lang == "tr" ? "Final Sahnesi" : "Final Stage");
+                var compactDate = FormatCompactDate(featuredIsoDate);
+                var reelIdPrefix = $"{SectionId}-{featured.Id}";
+
+                <article id="@featured.Id" class="announcement-spotlight">
+                    <div class="announcement-media">
+                        @if (hasVideo)
+                        {
+                            <div class="announcement-reel" data-announcement-reel>
+                                <div class="announcement-frame announcement-media-stage">
+                                    <!-- View 1: Monochrome Documentary Looping Film Reel -->
+                                    <div id="@($"{reelIdPrefix}-panel-video")"
+                                         role="tabpanel"
+                                         aria-labelledby="@($"{reelIdPrefix}-tab-video")"
+                                         data-reel-view="video"
+                                         class="announcement-reel-panel announcement-video-panel">
+                                        <video class="announcement-video"
+                                               data-reel-video
+                                               autoplay
+                                               muted
+                                               loop
+                                               playsinline
+                                               preload="metadata"
+                                               width="960"
+                                               height="540"
+                                               poster="@featured.VideoPoster"
+                                               aria-label="@($"{videoLabel} — {videoCaption}")">
+                                            <source src="@featured.Video" type="video/mp4" />
+                                        </video>
+
+                                        <div class="film-rec-hud" aria-hidden="true">
+                                            <div class="film-crt-scanlines"></div>
+                                            <div class="film-crt-roll"></div>
+                                            <div class="film-crt-grain"></div>
+                                            <div class="film-rec-vignette"></div>
+                                            <span class="film-corner film-corner--tl"></span>
+                                            <span class="film-corner film-corner--tr"></span>
+                                            <span class="film-corner film-corner--bl"></span>
+                                            <span class="film-corner film-corner--br"></span>
+                                        </div>
+
+                                        <div class="film-rec-badge">
+                                            <span class="film-rec-dot" aria-hidden="true"></span>
+                                            <span class="film-rec-status"
+                                                  data-reel-status
+                                                  data-playing-label="REC"
+                                                  data-paused-label="@(Lang == "tr" ? "DURAKLATILDI" : "PAUSED")">REC</span>
+                                            <span class="film-rec-sep" aria-hidden="true">·</span>
+                                            <time datetime="@featuredIsoDate">@compactDate</time>
+                                        </div>
+
+                                        <p class="film-rec-caption">@videoCaption</p>
+
+                                        <button type="button"
+                                                class="film-toggle-btn"
+                                                data-reel-toggle
+                                                aria-pressed="false"
+                                                aria-label="@(Lang == "tr" ? "Videoyu duraklat" : "Pause video")"
+                                                data-pause-label="@(Lang == "tr" ? "Videoyu duraklat" : "Pause video")"
+                                                data-play-label="@(Lang == "tr" ? "Videoyu oynat" : "Play video")">
+                                            <Icon Name="pause" Class="h-4 w-4 film-icon-pause" />
+                                            <Icon Name="play" Class="h-4 w-4 film-icon-play" />
+                                        </button>
+                                    </div>
+
+                                    <!-- View 2: Full-Color Final Stage Presentation Photo -->
+                                    @if (!string.IsNullOrWhiteSpace(featured.Image))
+                                    {
+                                        <div id="@($"{reelIdPrefix}-panel-stage")"
+                                             role="tabpanel"
+                                             aria-labelledby="@($"{reelIdPrefix}-tab-stage")"
+                                             data-reel-view="stage"
+                                             hidden
+                                             class="announcement-reel-panel announcement-stage-panel">
+                                            <picture>
+                                                @if (!string.IsNullOrEmpty(stageAvifPath))
+                                                {
+                                                    <source srcset="@stageAvifPath" type="image/avif" />
+                                                }
+                                                <img src="@featured.Image"
+                                                     alt="@stageAltText"
+                                                     width="685"
+                                                     height="502"
+                                                     loading="lazy"
+                                                     decoding="async"
+                                                     class="announcement-stage-photo" />
+                                            </picture>
+                                            @if (!string.IsNullOrWhiteSpace(featured.Date))
+                                            {
+                                                <time datetime="@featuredIsoDate" class="announcement-date-float">
+                                                    <Icon Name="calendar" Class="h-3.5 w-3.5" />
+                                                    <span>@featured.Date</span>
+                                                </time>
+                                            }
+                                        </div>
+                                    }
+                                </div>
+
+                                <!-- Always-Visible 2-Card Visual Reel Dock -->
+                                <div class="announcement-reel-dock"
+                                     role="tablist"
+                                     aria-label="@(Lang == "tr" ? "Etkinlik medya seçici" : "Event media switcher")">
+                                    <button type="button"
+                                            role="tab"
+                                            id="@($"{reelIdPrefix}-tab-video")"
+                                            aria-selected="true"
+                                            aria-controls="@($"{reelIdPrefix}-panel-video")"
+                                            tabindex="0"
+                                            data-reel-tab="video"
+                                            class="announcement-reel-tab is-active">
+                                        <span class="reel-thumb">
+                                            @if (!string.IsNullOrWhiteSpace(featured.VideoPoster))
+                                            {
+                                                <picture>
+                                                    @if (!string.IsNullOrEmpty(posterAvifPath))
+                                                    {
+                                                        <source srcset="@posterAvifPath" type="image/avif" />
+                                                    }
+                                                    <img src="@featured.VideoPoster"
+                                                         alt=""
+                                                         width="960"
+                                                         height="540"
+                                                         loading="lazy"
+                                                         decoding="async"
+                                                         class="reel-thumb-img" />
+                                                </picture>
+                                            }
+                                            <span class="reel-thumb-badge" aria-hidden="true">
+                                                <span class="reel-thumb-dot"></span>
+                                            </span>
+                                        </span>
+                                        <span class="reel-tab-copy">
+                                            <strong class="reel-tab-title">@videoLabel</strong>
+                                            <span class="reel-tab-sub">@(Lang == "tr" ? "Sayın Alparslan Bayraktar" : "Minister Alparslan Bayraktar")</span>
+                                        </span>
+                                    </button>
+
+                                    @if (!string.IsNullOrWhiteSpace(featured.Image))
+                                    {
+                                        <button type="button"
+                                                role="tab"
+                                                id="@($"{reelIdPrefix}-tab-stage")"
+                                                aria-selected="false"
+                                                aria-controls="@($"{reelIdPrefix}-panel-stage")"
+                                                tabindex="-1"
+                                                data-reel-tab="stage"
+                                                class="announcement-reel-tab">
+                                            <span class="reel-thumb">
+                                                <picture>
+                                                    @if (!string.IsNullOrEmpty(stageAvifPath))
+                                                    {
+                                                        <source srcset="@stageAvifPath" type="image/avif" />
+                                                    }
+                                                    <img src="@featured.Image"
+                                                         alt=""
+                                                         width="685"
+                                                         height="502"
+                                                         loading="lazy"
+                                                         decoding="async"
+                                                         class="reel-thumb-img reel-thumb-img--stage" />
+                                                </picture>
+                                            </span>
+                                            <span class="reel-tab-copy">
+                                                <strong class="reel-tab-title">@stageLabel</strong>
+                                                <span class="reel-tab-sub">@featured.Date</span>
+                                            </span>
+                                        </button>
+                                    }
+                                </div>
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="announcement-frame">
+                                @if (!string.IsNullOrWhiteSpace(featured.Image))
+                                {
+                                    <picture>
+                                        @if (!string.IsNullOrEmpty(stageAvifPath))
+                                        {
+                                            <source srcset="@stageAvifPath" type="image/avif" />
+                                        }
+                                        <img src="@featured.Image"
+                                             alt="@stageAltText"
+                                             width="685"
+                                             height="502"
+                                             loading="lazy"
+                                             decoding="async"
+                                             class="announcement-photo" />
+                                    </picture>
+                                }
+                                @if (!string.IsNullOrWhiteSpace(featured.Date))
+                                {
+                                    <time datetime="@featuredIsoDate" class="announcement-date-float">
+                                        <Icon Name="calendar" Class="h-3.5 w-3.5" />
+                                        <span>@featured.Date</span>
+                                    </time>
+                                }
+                            </div>
+                        }
+                    </div>
+
+                    <div class="announcement-body">
+                        <div class="announcement-meta-row">
+                            @if (!string.IsNullOrWhiteSpace(featured.Badge))
+                            {
+                                <span class="announcement-badge">
+                                    <span class="announcement-badge-dot" aria-hidden="true"></span>
+                                    <span>@featured.Badge</span>
+                                </span>
+                            }
+                            @if (featured.Partners is { Count: > 0 })
+                            {
+                                @foreach (var partner in featured.Partners)
+                                {
+                                    <span class="announcement-partner-chip">@partner</span>
+                                }
+                            }
+                        </div>
+
+                        @if (ShowHeading)
+                        {
+                            <h3 id="@spotlightHeadingId" class="announcement-title">@featured.Title</h3>
+                        }
+                        else
+                        {
+                            <h2 id="@spotlightHeadingId" class="announcement-title">@featured.Title</h2>
+                        }
+                        <p class="announcement-summary">@featured.Summary</p>
+
+                        @if (featured.Highlights is { Count: > 0 })
+                        {
+                            <ul class="specs" role="list">
+                                @foreach (var point in featured.Highlights)
+                                {
+                                    <li><span>@point</span></li>
+                                }
+                            </ul>
+                        }
+
+                        <div class="announcement-actions">
+                            @if (ShowArchiveLink && !string.IsNullOrWhiteSpace(featured.LinkHref))
+                            {
+                                <a href="@featured.LinkHref" class="k-btn-primary">
+                                    <span>@(!string.IsNullOrWhiteSpace(featured.LinkLabel) ? featured.LinkLabel : (Lang == "tr" ? "Duyuru Detayı & Basın" : "Announcement & Press"))</span>
+                                    <Icon Name="arrow-right" Class="k-btn-arrow h-4 w-4" />
+                                </a>
+                            }
+                            <a href="@ContactHref" class="@(ShowArchiveLink ? "k-btn-secondary" : "k-btn-primary")">
+                                <span>@(Lang == "tr" ? "İş Birliği & İletişim" : "Partnership & Contact")</span>
+                                <Icon Name="arrow-right" Class="k-btn-arrow h-4 w-4" />
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            }
+
+            @if (secondary.Count > 0)
+            {
+                <div class="announcements-secondary-grid">
+                    @foreach (var item in secondary)
+                    {
+                        <article id="@item.Id" class="announcement-mini-card">
+                            <div class="announcement-meta-row">
+                                @if (!string.IsNullOrWhiteSpace(item.Badge))
+                                {
+                                    <span class="announcement-badge">@item.Badge</span>
+                                }
+                                @if (!string.IsNullOrWhiteSpace(item.Date))
+                                {
+                                    <time datetime="@(string.IsNullOrWhiteSpace(item.IsoDate) ? null : item.IsoDate)" class="press-date-label">@item.Date</time>
+                                }
+                            </div>
+                            @if (ShowHeading)
+                            {
+                                <h3 class="announcement-mini-title">@item.Title</h3>
+                            }
+                            else
+                            {
+                                <h2 class="announcement-mini-title">@item.Title</h2>
+                            }
+                            <p class="announcement-mini-summary">@item.Summary</p>
+                            @if (!string.IsNullOrWhiteSpace(item.LinkHref))
+                            {
+                                <div class="announcement-mini-footer">
+                                    <a href="@item.LinkHref" class="editorial-link">
+                                        <span>@(!string.IsNullOrWhiteSpace(item.LinkLabel) ? item.LinkLabel : (Lang == "tr" ? "İncele" : "Read more"))</span>
+                                        <Icon Name="arrow-right" Class="editorial-link-arrow h-4 w-4" />
+                                    </a>
+                                </div>
+                            }
+                        </article>
+                    }
+                </div>
+            }
+
+            @if (PressCards is { Count: > 0 })
+            {
+                <div class="announcements-press-block">
+                    <div class="announcements-press-head">
+                        <p class="section-label">
+                            <span aria-hidden="true"></span>
+                            @EffectivePressLabel
+                        </p>
+                        @if (!string.IsNullOrWhiteSpace(PressViewAllHref) && !string.IsNullOrWhiteSpace(PressViewAllLabel))
+                        {
+                            <a href="@PressViewAllHref" class="editorial-link">
+                                <span>@PressViewAllLabel</span>
+                                <Icon Name="arrow-right" Class="editorial-link-arrow h-4 w-4" />
+                            </a>
+                        }
+                    </div>
+
+                    <div class="press-grid">
+                        @foreach (var card in PressCards)
+                        {
+                            var imgAlt = !string.IsNullOrWhiteSpace(card.ImageAlt)
+                                ? card.ImageAlt
+                                : $"{card.Source} — {card.Title}";
+                            <article class="press-card">
+                                <div class="press-card-media">
+                                    <img src="@card.Image"
+                                         alt="@imgAlt"
+                                         width="233"
+                                         height="156"
+                                         loading="lazy"
+                                         decoding="async"
+                                         class="press-card-thumb" />
+                                </div>
+                                <div class="press-card-body">
+                                    <div class="press-card-meta">
+                                        <span class="press-source-pill">@card.Source</span>
+                                    </div>
+                                    <h3 class="press-card-title">
+                                        <a href="@card.Url" target="_blank" rel="noopener noreferrer nofollow">@card.Title</a>
+                                    </h3>
+                                    <p class="press-card-excerpt">@card.Excerpt</p>
+                                    <a href="@card.Url" target="_blank" rel="noopener noreferrer nofollow" class="editorial-link press-card-link">
+                                        <span>@card.CtaLabel</span>
+                                        <Icon Name="external" Class="editorial-link-arrow h-4 w-4" />
+                                    </a>
+                                </div>
+                            </article>
+                        }
+                    </div>
+                </div>
+            }
+        </div>
+    </section>
+}
+
+@code {
+    [Parameter] public string Lang { get; set; } = "tr";
+    [Parameter] public string SectionId { get; set; } = "duyurular";
+    [Parameter] public string HeadingId { get; set; } = "announcements-heading";
+    [Parameter] public string Eyebrow { get; set; } = "";
+    [Parameter] public string Title { get; set; } = "";
+    [Parameter] public string? Description { get; set; }
+    [Parameter] public bool ShowHeading { get; set; } = true;
+    [Parameter] public bool ShowArchiveLink { get; set; } = true;
+    [Parameter] public IReadOnlyList<AnnouncementItem> Items { get; set; } = [];
+    [Parameter] public IReadOnlyList<FeaturedNewsCard>? PressCards { get; set; }
+    [Parameter] public string? PressLabel { get; set; }
+    [Parameter] public string? PressViewAllHref { get; set; }
+    [Parameter] public string? PressViewAllLabel { get; set; }
+
+    private string ArchiveHref => Lang == "tr" ? "/haberler" : "/en/news";
+    private string ArchiveLabel => Lang == "tr" ? "Tüm Haberler & Basın" : "All News & Press";
+    private string ContactHref => Lang == "tr" ? "#iletisim" : "#contact-us";
+    private string EffectivePressLabel => !string.IsNullOrWhiteSpace(PressLabel)
+        ? PressLabel
+        : (Lang == "tr" ? "Basında Kuadron" : "Kuadron in the Press");
+
+    private static string? GetAvifPath(string imagePath)
+    {
+        if (imagePath.EndsWith(".jpg", StringComparison.OrdinalIgnoreCase))
+            return imagePath[..^4] + ".avif";
+        if (imagePath.EndsWith(".jpeg", StringComparison.OrdinalIgnoreCase))
+            return imagePath[..^5] + ".avif";
+        if (imagePath.EndsWith(".png", StringComparison.OrdinalIgnoreCase))
+            return imagePath[..^4] + ".avif";
+        return null;
+    }
+
+    private static string FormatCompactDate(string isoDate)
+    {
+        if (isoDate.Length >= 10 && isoDate[4] == '-' && isoDate[7] == '-')
+            return $"{isoDate[8..10]}.{isoDate[5..7]}.{isoDate[0..4]}";
+        return isoDate;
+    }
+}

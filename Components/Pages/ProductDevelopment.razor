@@ -7,12 +7,40 @@
 
 <PageHero Lang="@Lang" Eyebrow="@P.Eyebrow" Title="@P.Title" Lead="@P.Lead" StepsHeading="@P.WorkflowTitle" Steps="@P.Steps" />
 
-<section id="@(Lang == "tr" ? "urunler" : "products")" class="py-16 sm:py-24" aria-labelledby="product-suite-heading">
+<!-- Pure Product Engineering & Commercialization Service Scope -->
+<section class="py-16 sm:py-24" aria-labelledby="product-engineering-heading">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <SectionHeading HeadingId="product-suite-heading"
-                        Eyebrow="@(Lang == "tr" ? "Ar-Ge Ürün Portföyü" : "Proprietary R&D Portfolio")"
-                        Title="@P.ProductsTitle" />
-        <ProductShowcase Products="@Content.Products" Lang="@Lang" />
+        <SectionHeading HeadingId="product-engineering-heading"
+                        Eyebrow="@(IsTr ? "Ürün Mühendisliği Disiplinimiz" : "Product Engineering Discipline")"
+                        Title="@(IsTr ? "Fikirden Ölçeklenebilir Bulut Ürüne Uçtan Uca Teslimat" : "End-to-End Delivery from Concept to Scalable Cloud Product")"
+                        Description="@(IsTr
+                            ? "Kurumlar ve teknoloji girişimleri için çok kiracılı (multi-tenant) mimari, yüksek kullanılabilirlik ve sürdürülebilir ürün yol haritasıyla ölçeklenebilir yazılım ürünleri inşa ediyoruz."
+                            : "We architect and build scalable software products for enterprises and technology ventures with multi-tenant cloud design, high availability, and sustainable roadmaps.")" />
+
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-3 lg:gap-8">
+            @foreach (var pillar in EngineeringPillars)
+            {
+                <article class="discipline flex flex-col justify-between">
+                    <div>
+                        <span class="contact-icon-well inline-flex h-11 w-11 items-center justify-center rounded-xl">
+                            <Icon Name="@pillar.Icon" Class="h-5 w-5" />
+                        </span>
+                        <h3 class="mt-5 text-lg font-semibold text-[var(--text-primary)]">@pillar.Title</h3>
+                        <p class="mt-2.5 text-sm leading-relaxed text-[var(--text-secondary)]">@pillar.Description</p>
+                    </div>
+                </article>
+            }
+        </div>
+
+        <div class="launch-actions mt-10">
+            <a href="@(IsTr ? "#iletisim" : "#contact-us")" class="k-btn-primary">
+                <span>@(IsTr ? "Ürün Fikrinizi Değerlendirelim" : "Discuss Your Product Roadmap")</span>
+                <Icon Name="arrow-right" Class="k-btn-arrow h-4 w-4" />
+            </a>
+            <a href="@(IsTr ? "/yazilim-gelistirme" : "/en/software-development")" class="k-btn-secondary">
+                <span>@(IsTr ? "Tamamlanan Projelerimiz" : "Explore Completed Projects")</span>
+            </a>
+        </div>
     </div>
 </section>
 
@@ -22,7 +50,21 @@
 @code {
     private string CurrentPath => new Uri(Navigation.Uri).AbsolutePath;
     private string Lang => SiteData.DetectLocale(CurrentPath);
+    private bool IsTr => Lang == "tr";
     private LocaleSiteContent Content => SiteData.GetLocale(Lang);
     private ProductDevContent P => Content.ProductDev;
-}
 
+    private sealed record EngineeringPillar(string Icon, string Title, string Description);
+
+    private EngineeringPillar[] EngineeringPillars => IsTr
+        ? [
+            new("cloud", "Bulut & Çok Kiracılı Mimari", "Yüksek erişilebilirlik, yatay ölçeklenebilirlik, rol tabanlı yetkilendirme ve güvenli veri izolasyonuyla kurumsal ölçeğe hazır SaaS ve yerel (On-Prem) ürün mimarileri kuruyoruz."),
+            new("code", "İteratif Teslimat & Kalite Güvence", "MVP aşamasından üretim sürümlerine kadar çevik sprint döngüleri, otomatik test kapsamı ve performans odaklı kod kalitesiyle öngörülebilir ürün geliştirme sağlıyoruz."),
+            new("rocket", "Ticarileştirme & Sürdürülebilir Yaşam Döngüsü", "Sürüm yönetimi, gözlemlenebilirlik, bakım anlaşmaları ve müşteri geri bildirimine dayalı yol haritasıyla yazılım ürününüzün uzun vadeli büyümesini destekliyoruz.")
+        ]
+        : [
+            new("cloud", "Cloud & Multi-Tenant Architecture", "We design enterprise-ready SaaS and on-premise product architectures with high availability, horizontal scalability, role-based security, and strict tenant isolation."),
+            new("code", "Iterative Delivery & Quality Assurance", "From MVP validation to production releases, we deliver predictable engineering velocity with agile sprints, automated testing, and performance-focused codebases."),
+            new("rocket", "Commercialization & Lifecycle Continuity", "We support long-term product growth through structured release management, observability, SLA maintenance, and customer-driven roadmap evolution.")
+        ];
+}

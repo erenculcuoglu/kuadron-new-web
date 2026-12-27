@@ -8,15 +8,15 @@
 }
 
 <PageMeta Lang="@lang"
-          Title="@(isTr ? "Sayfa Bulunamadı (404) | Kuadron Bilişim Teknolojileri A.Ş." : "Page Not Found (404) | Kuadron Information Technologies Inc.")"
+          Title="@(isTr ? "Sayfa Bulunamadı (404) | Kuadron Bilişim Teknolojileri Ltd. Şti." : "Page Not Found (404) | Kuadron Information Technologies Ltd.")"
           Description="@(isTr ? "Aradığınız sayfa taşınmış veya kaldırılmış olabilir." : "The page you are looking for may have been moved or removed.")" />
 
 <section class="py-24 sm:py-32" aria-labelledby="not-found-title">
     <div class="mx-auto max-w-2xl px-4 text-center sm:px-6">
-        <span class="inline-flex items-center rounded-full bg-[var(--brand-amber-bg)] px-4 py-1.5 font-mono text-xs font-bold uppercase tracking-wider text-[var(--brand-amber-text)]">
+        <span class="project-meta-chip">
             @(isTr ? "404 • Sayfa Bulunamadı" : "404 • Page Not Found")
         </span>
-        <h1 id="not-found-title" class="mt-6 text-3xl font-extrabold tracking-tight text-[var(--text-primary)] sm:text-5xl">
+        <h1 id="not-found-title" class="mt-6 text-3xl font-semibold tracking-tight text-[var(--text-primary)] sm:text-5xl">
             @(isTr ? "Aradığınız sayfa bulunamadı" : "The page you requested was not found")
         </h1>
         <p class="mt-4 text-base leading-relaxed text-[var(--text-secondary)]">
@@ -25,9 +25,9 @@
                 : "This URL may have moved or been updated. Return to the homepage or explore our enterprise engineering projects.")
         </p>
         <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
-            <a href="@(isTr ? "/" : "/en")" class="k-btn-amber">
+            <a href="@(isTr ? "/" : "/en")" class="k-btn-primary">
                 <span>@(isTr ? "Ana Sayfaya Dön" : "Back to Home")</span>
-                <Icon Name="arrow-right" Class="h-4 w-4" />
+                <Icon Name="arrow-right" Class="k-btn-arrow h-4 w-4" />
             </a>
             <a href="@(isTr ? "/yazilim-gelistirme" : "/en/software-development")" class="k-btn-secondary">
                 <span>@(isTr ? "Projelerimizi İnceleyin" : "Explore Projects")</span>

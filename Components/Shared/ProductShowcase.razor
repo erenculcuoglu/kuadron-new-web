@@ -3,17 +3,19 @@
     {
         var external = product.Url?.StartsWith("https://", StringComparison.OrdinalIgnoreCase) == true
             || product.Url?.StartsWith("http://", StringComparison.OrdinalIgnoreCase) == true;
-        <article id="@product.Id" class="@($"product-row{(product.IsNew ? " product-row-featured" : "")}")" data-product="@product.Id">
-            <ProductMedia Product="@product" Lang="@Lang" />
+        <article id="@product.Id" class="product-row" data-product="@product.Id">
+            <div class="products-stage-visual-well">
+                <ProductMedia Product="@product" Lang="@Lang" />
+            </div>
             <div class="product-copy">
                 <p class="section-label"><span aria-hidden="true"></span>@product.StatusBadge</p>
                 <h3>@product.Name</h3>
                 <p class="product-tagline">@product.Tagline</p>
                 <p class="section-description">@product.Description</p>
-                <ul class="product-features" role="list">
+                <ul class="specs" role="list">
                     @foreach (var feature in product.Features)
                     {
-                        <li><Icon Name="check" Class="h-4 w-4 shrink-0" /><span>@feature</span></li>
+                        <li><span>@feature</span></li>
                     }
                 </ul>
                 @if (!string.IsNullOrEmpty(product.Url) && !string.IsNullOrEmpty(product.CtaLabel))
@@ -24,7 +26,7 @@
                        class="editorial-link"
                        aria-label="@($"{product.Name}: {product.CtaLabel}")">
                         <span>@product.CtaLabel</span>
-                        <Icon Name="@(external ? "external" : "arrow-right")" Class="h-4 w-4" />
+                        <Icon Name="@(external ? "external" : "arrow-right")" Class="editorial-link-arrow h-4 w-4" />
                     </a>
                 }
             </div>
@@ -36,4 +38,3 @@
     [Parameter, EditorRequired] public List<ProductItem> Products { get; set; } = new();
     [Parameter] public string Lang { get; set; } = "tr";
 }
-

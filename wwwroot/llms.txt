@@ -1,0 +1,71 @@
+# Kuadron Bilişim Teknolojileri Ltd. Şti.
+
+> Kuadron Bilişim Teknolojileri Ltd. Şti. (Kuadron Information Technologies Ltd.) is a Turkish enterprise software engineering company headquartered at Kocaeli Üniversitesi Teknopark (Başiskele, Kocaeli, Türkiye). With over 20 years of enterprise software engineering experience, Kuadron designs, builds, and operates mission-critical custom software platforms, national e-auction and dealer automation systems, enterprise ERP/CRM integrations, and KVKK-compliant digital transformation and AI consultancy for public institutions, national federations, and large enterprises.
+
+## Corporate Identity & Contact
+
+- Legal Name (TR): Kuadron Bilişim Teknolojileri Ltd. Şti.
+- Legal Name (EN): Kuadron Information Technologies Ltd.
+- Headquarters: Kocaeli Üniversitesi Teknopark, Yeniköy Merkez, Vatan Cd. No:73E İç Kapı No:104, 41275 Başiskele/Kocaeli, Türkiye
+- Website: https://www.kuadron.com/
+- English Homepage: https://www.kuadron.com/en
+- Email: info@kuadron.com
+- Phone: +90 312 503 20 51
+- LinkedIn: https://www.linkedin.com/company/kuadron/
+- Languages: Turkish (tr, primary `/`), English (en, `/en`)
+
+## Core Capabilities
+
+- AI-Powered Data Analytics (Yapay Zeka ile Veri Analitiği)
+- ERP Systems & CRM Systems (Mikro ERP, OBASE ERP, Logo J-HR)
+- Custom Enterprise Software & Cloud-Native Platforms
+- Dealer Network Automation & National E-Auction Platforms
+- Enterprise B2B Retail & B2E Employee Portals
+- Mobile Application Engineering (iOS & Android), Quality Management Systems (QMS), HR Systems, and IT & Architecture Consultancy
+
+## Canonical Pages (Turkish — TR)
+
+- [Ana Sayfa](https://www.kuadron.com/): Kurumsal yazılım mühendisliği, 8 özel yazılım projesi, 3 kurumsal ERP/CRM entegrasyonu ve güncel duyurular.
+- [Yazılım Geliştirme & Projeler](https://www.kuadron.com/yazilim-gelistirme): Çevik mühendislik teslimat süreci, 8 sipariş üzerine özel yazılım projesi ve 3 kurumsal entegrasyon vakası.
+- [Ürün Geliştirme Hizmeti](https://www.kuadron.com/urun-gelistirme): Fikirden MVP doğrulamaya ve ticarileştirmeye uçtan uca yazılım ürünü mühendisliği.
+- [Dijital Dönüşüm ve YZ Danışmanlığı](https://www.kuadron.com/dijital-donusum-ve-yz-danismanligi): Süreç analizi, bütünsel dijital mimari ve KVKK uyumlu kurumsal yapay zeka karar destek çözümleri.
+- [Hakkımızda](https://www.kuadron.com/hakkimizda): 20+ yıllık yazılım mühendisliği birikimi, kurumsal değerler ve mühendislik kültürü.
+- [Haberler & Duyurular](https://www.kuadron.com/haberler): Enerjim Sensin 2026 final sahnesi duyurusu ve doğrulanmış ulusal basın arşivi.
+- [Çerez Politikası](https://www.kuadron.com/cerez-politikasi): Çerez kullanımı ve KVKK bilgilendirme metni.
+
+## Canonical Pages (English — EN)
+
+- [Home](https://www.kuadron.com/en): Enterprise software engineering, 8 bespoke software systems, 3 ERP/CRM integrations, and announcements.
+- [Software Development & Projects](https://www.kuadron.com/en/software-development): Agile delivery lifecycle, 8 custom public & enterprise case studies, and 3 enterprise integrations.
+- [Software Product Engineering](https://www.kuadron.com/en/product-development): End-to-end software product architecture from scoping and MVP validation to commercial launch.
+- [Digital Transformation & AI Consultancy](https://www.kuadron.com/en/digital-transformation-and-ai-consultancy): Process assessment, unified digital architecture, and privacy-first enterprise AI applications.
+- [About Us](https://www.kuadron.com/en/about-us): Over 20 years of enterprise engineering values and team culture.
+- [News & Announcements](https://www.kuadron.com/en/news): Enerjim Sensin 2026 stage showcase and verified press coverage archive.
+- [Cookie Policy](https://www.kuadron.com/en/cookie-policy): Cookie usage policy and visitor data preferences.
+
+## Flagship Custom Software Projects (8 Production Systems)
+
+- [01 — TİGEM Bayi Otomasyon Sistemi](https://www.kuadron.com/yazilim-gelistirme#tigem-bayi-otomasyon): National cloud seed-sales & dealer automation serving 280+ active dealers and 14 agricultural enterprises across all 81 provinces of Türkiye.
+- [02 — TİGEM Online Damızlık İhale Sistemi](https://www.kuadron.com/yazilim-gelistirme#tigem-damizlik-ihale): Enterprise-wide deposit-verified online breeding livestock e-auction platform with centralized settlement and audit trail.
+- [03 — TİGEM Online At İhale Sistemi](https://www.kuadron.com/yazilim-gelistirme#tigem-at-ihale): Live hybrid floor & remote online purebred horse auction platform with pedigree/health catalogs and bank deposit integration.
+- [04 — Tarım Kredi KooPNet](https://www.kuadron.com/yazilim-gelistirme#tarim-kredi-koopnet): Enterprise intranet & employee portal (Web & Mobile PWA) uniting 11,000+ employees across 1,400+ units with mandatory KİP announcements, Logo J-HR self-service HR, Codease/E-Flow BPM, PostgreSQL, and LDAP + SMS (KVKK).
+- [05 — Tarım Kredi KooPBakkal](https://www.kuadron.com/yazilim-gelistirme#tarim-kredi-koopbakkal): End-to-end B2B retail supply & field operations platform (Web, Mobile, Fiscal POS) integrating GİB/MERSİS, Maptriks GIS, 3D Secure, and bidirectional OBASE ERP accounts.
+- [06 — Ankara Büyükşehir Belediyesi Merkezi Veri Toplama](https://www.kuadron.com/yazilim-gelistirme#abb-veri-toplama): Centralized municipal subsidiary data aggregation and executive decision-support platform.
+- [07 — Türkiye Sutopu Federasyonu SYS](https://www.kuadron.com/yazilim-gelistirme#sutopu-sys): National water polo competition, licensing, disciplinary, and match analytics management system.
+- [08 — Kütahya Çini Gaz Kalite Yönetim Sistemi (KYS)](https://www.kuadron.com/yazilim-gelistirme#cinigaz-kys): Enterprise ISO quality management, assurance, and audit platform for regional natural gas distribution.
+
+## Enterprise System Integrations (3 Production Systems)
+
+- [Vilmeks / VsTrading — Mikro ERP ⇄ Foreign Trade Data & CFO Reporting](https://www.kuadron.com/yazilim-gelistirme#vilmeks-mikro-entegrasyon): Contract-level steel & mining export tracking, multi-currency (USD/TRY) receivables/aging, and MT/kg CFO reporting.
+- [Parkim Parfüm Plastik ve Kimya — Mikro ERP ⇄ Enterprise CRM](https://www.kuadron.com/yazilim-gelistirme#parkim-mikro-crm): Bidirectional Mikro ERP integration for quotes, orders, current accounts, and warehouse stock movements.
+- [Aktüel Sistem ve Bilgi Teknolojileri — Mikro ERP ⇄ CRM & BI](https://www.kuadron.com/yazilim-gelistirme#aktuel-sistem-mikro-tork): Bidirectional sync for accounts, products, services, and orders with live Mikro current-account balance visibility and multi-currency accounting reports.
+
+## Latest Announcement
+
+- [Enerjim Sensin Final Stage — October 28, 2026](https://www.kuadron.com/haberler#duyurular): On the Final Stage of the ELDER Enerjim Sensin program, Kuadron presented its enterprise data analytics and AI vision for energy infrastructure, met with Türkiye’s 21 electricity distribution utilities (EDAŞ) for business development, and welcomed Minister of Energy and Natural Resources of the Republic of Türkiye, Alparslan Bayraktar, to the Kuadron booth.
+
+## Extended Machine-Readable Resources
+
+- [Full Engineering & Citation Dossier (TR + EN)](https://www.kuadron.com/llms-full.txt): Complete factual reference covering all 8 custom software projects, 3 enterprise integrations, services, verified press archive, and bilingual Q&A.
+- [XML Sitemap](https://www.kuadron.com/sitemap.xml): Complete list of 14 canonical TR & EN URLs with hreflang alternates.
+- [Robots Policy](https://www.kuadron.com/robots.txt): Crawler and generative search indexing directives.

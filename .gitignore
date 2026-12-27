@@ -22,3 +22,15 @@ appsettings.Development.local.json
 .env
 .env.*
 App_Data/
+
+# Working / Office / Raw Media Files
+*.pdf
+*.xlsx
+*.xls
+*.pptx
+*.docx
+*.psd
+*.ai
+/bakan_ziyaret_kisa.mp4
+/Bakan Ziyaret *.mp4
+

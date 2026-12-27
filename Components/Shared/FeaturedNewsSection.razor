@@ -1,50 +1,49 @@
 @inject SiteDataService SiteData
 
-<section class="editorial-section press-section" aria-labelledby="featured-news-heading">
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <SectionHeading HeadingId="featured-news-heading"
-                        Eyebrow="@News.Eyebrow"
-                        Title="@News.Title"
-                        Href="@News.ViewAllHref"
-                        LinkLabel="@News.ViewAllLabel" />
-        <div class="press-grid">
-            @foreach (var card in News.Cards)
-            {
-                var imgAlt = !string.IsNullOrWhiteSpace(card.ImageAlt)
-                    ? card.ImageAlt
-                    : $"{card.Source} — {card.Title}";
-                <article class="press-card">
-                    <div class="press-card-media">
-                        <img src="@card.Image"
-                             alt="@imgAlt"
-                             width="233"
-                             height="156"
-                             loading="lazy"
-                             decoding="async"
-                             class="press-card-thumb" />
-                    </div>
-                    <div class="press-card-body">
-                        <div class="press-card-meta">
-                            <span class="press-source-pill">@card.Source</span>
-                            @if (!string.IsNullOrWhiteSpace(card.PublishedDate))
-                            {
-                                <time class="press-date-label">@card.PublishedDate</time>
-                            }
+@if (News.Cards is { Count: > 0 })
+{
+    <section class="editorial-section press-section" aria-labelledby="featured-news-heading">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <SectionHeading HeadingId="featured-news-heading"
+                            Eyebrow="@News.Eyebrow"
+                            Title="@News.Title"
+                            Href="@News.ViewAllHref"
+                            LinkLabel="@News.ViewAllLabel" />
+            <div class="press-grid">
+                @foreach (var card in News.Cards)
+                {
+                    var imgAlt = !string.IsNullOrWhiteSpace(card.ImageAlt)
+                        ? card.ImageAlt
+                        : $"{card.Source} — {card.Title}";
+                    <article class="press-card">
+                        <div class="press-card-media">
+                            <img src="@card.Image"
+                                 alt="@imgAlt"
+                                 width="233"
+                                 height="156"
+                                 loading="lazy"
+                                 decoding="async"
+                                 class="press-card-thumb" />
                         </div>
-                        <h3 class="press-card-title">
-                            <a href="@card.Url" target="_blank" rel="noopener noreferrer nofollow">@card.Title</a>
-                        </h3>
-                        <p class="press-card-excerpt">@card.Excerpt</p>
-                        <a href="@card.Url" target="_blank" rel="noopener noreferrer nofollow" class="editorial-link press-card-link">
-                            <span>@card.CtaLabel</span>
-                            <Icon Name="external" Class="h-4 w-4" />
-                        </a>
-                    </div>
-                </article>
-            }
+                        <div class="press-card-body">
+                            <div class="press-card-meta">
+                                <span class="press-source-pill">@card.Source</span>
+                            </div>
+                            <h3 class="press-card-title">
+                                <a href="@card.Url" target="_blank" rel="noopener noreferrer nofollow">@card.Title</a>
+                            </h3>
+                            <p class="press-card-excerpt">@card.Excerpt</p>
+                            <a href="@card.Url" target="_blank" rel="noopener noreferrer nofollow" class="editorial-link press-card-link">
+                                <span>@card.CtaLabel</span>
+                                <Icon Name="external" Class="editorial-link-arrow h-4 w-4" />
+                            </a>
+                        </div>
+                    </article>
+                }
+            </div>
         </div>
-    </div>
-</section>
+    </section>
+}
 
 @code {
     [Parameter] public string Lang { get; set; } = "tr";

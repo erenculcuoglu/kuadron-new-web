@@ -59,7 +59,7 @@ public sealed class ContactMailService
         var cleanName = SanitizeHeader(submission.Name);
         var cleanEmail = SanitizeHeader(submission.Email);
         var formCategory = !string.IsNullOrWhiteSpace(submission.CompanyCity)
-            ? $"Bayilik Başvurusu ({SanitizeHeader(submission.CompanyCity)})"
+            ? $"Kurumsal Başvuru ({SanitizeHeader(submission.CompanyCity)})"
             : "Hızlı İletişim Formu";
 
         using var mail = new MailMessage

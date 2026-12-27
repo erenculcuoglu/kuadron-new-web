@@ -14,18 +14,22 @@
 
     var isCorporateActive = content.Nav.CorporateItems.Any(i => IsActive(i.Href));
     var isServicesActive = content.Nav.ServicesItems.Any(i => IsActive(i.Href));
+    var directLinks = content.Nav.DirectLinks
+        .Where(l => !l.Href.Contains("#urunler", StringComparison.OrdinalIgnoreCase)
+            && !l.Href.Contains("#products", StringComparison.OrdinalIgnoreCase))
+        .ToList();
 }
 
-<header class="site-header sticky top-0 z-50 backdrop-blur-md">
-    <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6 lg:px-8">
-        <a href="@homeHref" class="site-brand inline-flex min-h-11 min-w-0 shrink-0 items-center gap-2 transition-opacity hover:opacity-85" aria-label="@content.SiteName">
-            <KuadronLogo Class="kuadron-logo" />
+<header class="site-header sticky top-0 z-50">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
+        <a href="@homeHref" class="site-brand inline-flex min-h-11 min-w-0 shrink-0 items-center gap-2 transition-opacity" aria-label="@content.SiteName">
+            <KuadronLogo Class="kuadron-logo" ResponsiveSymbol="true" />
         </a>
 
         <!-- Right-aligned Navigation & Action Controls -->
-        <div class="site-header-right ml-auto flex items-center gap-2 lg:gap-4">
+        <div class="site-header-right ml-auto flex items-center gap-2">
             <nav class="hidden items-center gap-1 lg:flex" aria-label="@(Lang == "tr" ? "Ana menü" : "Main navigation")">
-                @foreach (var link in content.Nav.DirectLinks)
+                @foreach (var link in directLinks)
                 {
                     var active = IsActive(link.Href);
                     <a href="@link.Href" aria-current="@(active ? "page" : null)" class="site-nav-link @(active ? "is-active" : "")">
@@ -38,12 +42,12 @@
                         <span>@content.Nav.ServicesLabel</span>
                         <Icon Name="chevron-down" Class="h-4 w-4 transition-transform duration-200 group-open:rotate-180" />
                     </summary>
-                    <div class="site-nav-dropdown-wrap absolute right-0 top-full z-50 w-88 pt-2">
-                        <div class="site-nav-dropdown rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] p-2 shadow-xl">
+                    <div class="site-nav-dropdown-wrap absolute top-full z-50 w-88 pt-2">
+                        <div class="site-nav-dropdown rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] p-2">
                             @foreach (var item in content.Nav.ServicesItems)
                             {
                                 var active = IsActive(item.Href);
-                                <a href="@item.Href" aria-current="@(active ? "page" : null)" class="block rounded-xl px-3.5 py-2.5 transition-colors @(active ? "bg-[var(--brand-amber-bg)] text-[var(--brand-amber-text)]" : "hover:bg-[var(--bg-subtle)]")">
+                                <a href="@item.Href" aria-current="@(active ? "page" : null)" class="site-dropdown-item @(active ? "is-active" : "")">
                                     <div class="text-sm font-semibold text-[var(--text-primary)]">@item.Label</div>
                                     <div class="mt-0.5 text-xs leading-snug text-[var(--text-muted)]">@item.Desc</div>
                                 </a>
@@ -57,12 +61,12 @@
                         <span>@content.Nav.CorporateLabel</span>
                         <Icon Name="chevron-down" Class="h-4 w-4 transition-transform duration-200 group-open:rotate-180" />
                     </summary>
-                    <div class="site-nav-dropdown-wrap absolute right-0 top-full z-50 w-80 pt-2">
-                        <div class="site-nav-dropdown rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] p-2 shadow-xl">
+                    <div class="site-nav-dropdown-wrap absolute top-full z-50 w-80 pt-2">
+                        <div class="site-nav-dropdown rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] p-2">
                             @foreach (var item in content.Nav.CorporateItems)
                             {
                                 var active = IsActive(item.Href);
-                                <a href="@item.Href" aria-current="@(active ? "page" : null)" class="block rounded-xl px-3.5 py-2.5 transition-colors @(active ? "bg-[var(--brand-amber-bg)] text-[var(--brand-amber-text)]" : "hover:bg-[var(--bg-subtle)]")">
+                                <a href="@item.Href" aria-current="@(active ? "page" : null)" class="site-dropdown-item @(active ? "is-active" : "")">
                                     <div class="text-sm font-semibold text-[var(--text-primary)]">@item.Label</div>
                                     <div class="mt-0.5 text-xs leading-snug text-[var(--text-muted)]">@item.Desc</div>
                                 </a>
@@ -72,27 +76,27 @@
                 </details>
             </nav>
 
-            <span class="site-header-divider hidden lg:block" aria-hidden="true"></span>
+            <span class="site-header-divider" aria-hidden="true"></span>
 
             <div class="flex items-center gap-2">
-                <a href="@altHref" class="site-icon-btn px-3 text-xs font-bold tracking-wider" hreflang="@content.AltLang" aria-label="@(content.AltLang == "en" ? "Switch to English" : "Türkçe diline geç")">
+                <a href="@altHref" class="site-icon-btn text-xs font-semibold tracking-wider" hreflang="@content.AltLang" aria-label="@(content.AltLang == "en" ? "Switch to English" : "Türkçe diline geç")">
                     @content.LangLabel
                 </a>
 
                 <button type="button" data-theme-toggle class="site-icon-btn">
                     <span class="theme-toggle-dark-label items-center justify-center">
-                        <Icon Name="moon" Class="h-4.5 w-4.5" />
+                        <Icon Name="moon" Class="h-4 w-4" />
                         <span class="visually-hidden">@content.Nav.ThemeSwitchToDark</span>
                     </span>
                     <span class="theme-toggle-light-label items-center justify-center">
-                        <Icon Name="sun" Class="h-4.5 w-4.5 text-[#FBB040]" />
+                        <Icon Name="sun" Class="h-4 w-4" />
                         <span class="visually-hidden">@content.Nav.ThemeSwitchToLight</span>
                     </span>
                 </button>
 
-                <a href="@content.Nav.CtaHref" class="k-btn-amber hidden !min-h-11 !px-4 !py-2 !text-sm sm:inline-flex">
+                <a href="@content.Nav.CtaHref" class="k-btn-primary site-header-cta hidden sm:inline-flex">
                     <span>@content.Nav.CtaButton</span>
-                    <Icon Name="arrow-right" Class="h-4 w-4" />
+                    <Icon Name="arrow-right" Class="k-btn-arrow h-4 w-4" />
                 </a>
 
                 <button type="button" data-open-dialog="mobile-nav-dialog" class="site-icon-btn lg:hidden" aria-label="@content.Nav.OpenMenu">
@@ -120,11 +124,11 @@
             <div class="mt-4 space-y-6">
                 <div>
                     <ul class="space-y-1">
-                        @foreach (var link in content.Nav.DirectLinks)
+                        @foreach (var link in directLinks)
                         {
                             var active = IsActive(link.Href);
                             <li>
-                                <a href="@link.Href" data-close-dialog aria-current="@(active ? "page" : null)" class="block rounded-xl px-3 py-2.5 text-base font-bold transition-colors @(active ? "bg-[var(--brand-amber-bg)] text-[var(--brand-amber-text)]" : "text-[var(--text-primary)] hover:bg-[var(--bg-subtle)]")">
+                                <a href="@link.Href" data-close-dialog aria-current="@(active ? "page" : null)" class="site-drawer-link @(active ? "is-active" : "")">
                                     @link.Label
                                 </a>
                             </li>
@@ -133,7 +137,7 @@
                 </div>
 
                 <div class="border-t border-[var(--border-subtle)] pt-5">
-                    <p class="px-2 font-mono text-xs font-semibold uppercase tracking-wider text-[var(--brand-amber-text)]">
+                    <p class="site-drawer-section-label px-2 font-mono text-xs font-semibold uppercase tracking-wider">
                         @content.Nav.ServicesLabel
                     </p>
                     <ul class="mt-2 space-y-1">
@@ -141,7 +145,7 @@
                         {
                             var active = IsActive(item.Href);
                             <li>
-                                <a href="@item.Href" data-close-dialog aria-current="@(active ? "page" : null)" class="block rounded-xl px-3 py-2.5 text-base font-semibold transition-colors @(active ? "bg-[var(--brand-amber-bg)] text-[var(--brand-amber-text)]" : "text-[var(--text-primary)] hover:bg-[var(--bg-subtle)]")">
+                                <a href="@item.Href" data-close-dialog aria-current="@(active ? "page" : null)" class="site-drawer-link @(active ? "is-active" : "")">
                                     @item.Label
                                 </a>
                             </li>
@@ -150,7 +154,7 @@
                 </div>
 
                 <div class="border-t border-[var(--border-subtle)] pt-5">
-                    <p class="px-2 font-mono text-xs font-semibold uppercase tracking-wider text-[var(--brand-amber-text)]">
+                    <p class="site-drawer-section-label px-2 font-mono text-xs font-semibold uppercase tracking-wider">
                         @content.Nav.CorporateLabel
                     </p>
                     <ul class="mt-2 space-y-1">
@@ -158,7 +162,7 @@
                         {
                             var active = IsActive(item.Href);
                             <li>
-                                <a href="@item.Href" data-close-dialog aria-current="@(active ? "page" : null)" class="block rounded-xl px-3 py-2.5 text-base font-semibold transition-colors @(active ? "bg-[var(--brand-amber-bg)] text-[var(--brand-amber-text)]" : "text-[var(--text-primary)] hover:bg-[var(--bg-subtle)]")">
+                                <a href="@item.Href" data-close-dialog aria-current="@(active ? "page" : null)" class="site-drawer-link @(active ? "is-active" : "")">
                                     @item.Label
                                 </a>
                             </li>
@@ -169,9 +173,9 @@
         </div>
 
         <div class="mt-8 border-t border-[var(--border-subtle)] pt-5">
-            <a href="@content.Nav.CtaHref" data-close-dialog class="k-btn-amber w-full">
+            <a href="@content.Nav.CtaHref" data-close-dialog class="k-btn-primary w-full">
                 <span>@content.Nav.CtaButton</span>
-                <Icon Name="arrow-right" Class="h-4 w-4" />
+                <Icon Name="arrow-right" Class="k-btn-arrow h-4 w-4" />
             </a>
         </div>
     </div>

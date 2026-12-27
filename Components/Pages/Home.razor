@@ -5,285 +5,297 @@
 
 <PageMeta Title="@H.MetaTitle" Description="@H.MetaDescription" />
 
-<!-- 1. Airy, Calm Corporate Hero (Daylight-First Light / Distinct Obsidian Dark) -->
-<section class="home-hero" aria-labelledby="home-title">
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div class="hero-copy">
-            <h1 id="home-title">
-                <span class="hero-title-main">@H.HeroTitleLine1</span>
-                <span class="hero-title-accent">@H.HeroTitleHighlight</span>
-            </h1>
-            <p class="hero-lead">@H.HeroSubtitle</p>
-            <div class="hero-actions">
-                <a href="@HeroPrimaryCtaHref" class="k-btn-amber">
-                    <span>@HeroPrimaryCtaLabel</span>
-                    <Icon Name="arrow-right" Class="h-4 w-4" />
+<!-- 1. 57%/43% Architectural Hero with Isometric Layered Glass & Silicon {K} SVG -->
+<section class="launch" aria-labelledby="home-title">
+    <div class="shell launch-grid">
+        <div class="launch-copy">
+            <h1 id="home-title"><span>@H.HeroTitleLine1</span> <span>@H.HeroTitleHighlight</span></h1>
+            <p>@H.HeroSubtitle</p>
+            <div class="launch-actions">
+                <a href="@HeroPrimaryCtaHref" class="k-btn-primary">
+                    @HeroPrimaryCtaLabel
+                    <Icon Name="arrow-right" Class="k-btn-arrow h-4 w-4" />
                 </a>
-                <a href="@HeroSecondaryCtaHref" class="k-btn-secondary">
-                    <span>@HeroSecondaryCtaLabel</span>
-                </a>
+                <a href="@HeroSecondaryCtaHref" class="k-btn-secondary">@HeroSecondaryCtaLabel</a>
             </div>
         </div>
 
-        <!-- Clean 4-Column Institutional Metrics -->
-        <dl class="hero-facts">
-            @foreach (var stat in H.Stats)
-            {
-                <div>
-                    <dt>@stat.Label</dt>
-                    <dd>@stat.Value</dd>
+        <svg class="architecture" aria-hidden="true" viewBox="0 0 660 570" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <pattern id="lattice" width="84" height="48" patternUnits="userSpaceOnUse">
+                    <path d="M0 0L84 48M0 48L84 0" stroke="currentColor" stroke-width=".65" opacity=".21"></path>
+                    <circle cx="42" cy="24" r="1.3" fill="currentColor" opacity=".44"></circle>
+                </pattern>
+                <linearGradient id="glass" x2=".8" y2="1">
+                    <stop stop-color="var(--ice)" stop-opacity=".98"></stop>
+                    <stop offset=".44" stop-color="var(--frost)" stop-opacity=".87"></stop>
+                    <stop offset=".75" stop-color="var(--ice)" stop-opacity=".91"></stop>
+                    <stop offset="1" stop-color="#fbb040" stop-opacity=".71"></stop>
+                </linearGradient>
+                <linearGradient id="edge">
+                    <stop stop-color="#d97b16"></stop>
+                    <stop offset=".035" stop-color="#fff4d6"></stop>
+                    <stop offset=".09" stop-color="#fbb040"></stop>
+                    <stop offset=".44" stop-color="#ffe4a8"></stop>
+                    <stop offset=".49" stop-color="#fff"></stop>
+                    <stop offset=".52" stop-color="#f5a532"></stop>
+                    <stop offset=".9" stop-color="#b85600"></stop>
+                    <stop offset=".97" stop-color="#ffebb8"></stop>
+                    <stop offset="1" stop-color="#dd7e18"></stop>
+                </linearGradient>
+                <linearGradient id="amber" x1="0" y1="1" x2=".82" y2="0">
+                    <stop stop-color="#ffe082"></stop>
+                    <stop offset=".38" stop-color="#fbb040"></stop>
+                    <stop offset=".78" stop-color="#d96b00"></stop>
+                    <stop offset="1" stop-color="#ff9e2c"></stop>
+                </linearGradient>
+                <linearGradient id="depth">
+                    <stop stop-color="#d96c00"></stop>
+                    <stop offset=".065" stop-color="#ffd573"></stop>
+                    <stop offset=".46" stop-color="#e37b09"></stop>
+                    <stop offset=".5" stop-color="#ffcb5c"></stop>
+                    <stop offset=".54" stop-color="#c45800"></stop>
+                    <stop offset=".94" stop-color="#7a3200"></stop>
+                    <stop offset="1" stop-color="#f29422"></stop>
+                </linearGradient>
+                <filter id="soft" x="-70%" y="-100%" width="240%" height="300%">
+                    <feGaussianBlur stdDeviation="17"></feGaussianBlur>
+                </filter>
+                <path id="tile" d="M-195 -10L-19 -110Q0 -121 19 -110L195 -10Q212 0 195 10L19 110Q0 121 -19 110L-195 10Q-212 0 -195 -10Z"></path>
+                <path id="wall" d="M-203.5 0V18Q-203 24 -195 28L-19 128Q0 139 19 128L195 28Q203 24 203.5 18V0L0 94Z"></path>
+                <g id="sheet">
+                    <use href="#wall" fill="url(#edge)" opacity=".84" stroke="#f5b85c"></use>
+                    <use href="#tile" fill="url(#glass)" stroke="var(--shine)" stroke-width="2"></use>
+                    <use href="#tile" transform="scale(.934)" stroke="var(--shine)" opacity=".94"></use>
+                    <use href="#tile" transform="translate(0 15)" stroke="var(--shine)" opacity=".53"></use>
+                </g>
+                <g id="silicon">
+                    <use href="#wall" fill="url(#depth)" transform="scale(1 1.07)"></use>
+                    <use href="#tile" fill="url(#amber)" stroke="#ffe8a3" stroke-width="2"></use>
+                    <use href="#tile" transform="scale(.94)" stroke="#fff1c7" opacity=".6"></use>
+                </g>
+                <g id="node">
+                    <ellipse cy="9" rx="20" ry="11" fill="#f59a23" filter="url(#soft)"></ellipse>
+                    <path d="M-12 -7L0 -14L12 -7V7L0 14L-12 7Z" fill="url(#depth)" stroke="#ffc66b"></path>
+                    <path d="M-12 -7L0 -14L12 -7L0 0Z" fill="#ffda85"></path>
+                    <path d="M0 0V14" stroke="#fff3cc"></path>
+                </g>
+                <g id="traces" stroke="currentColor" stroke-width="1.25">
+                    <path d="M-535 -15L-361 84H-291L-83 203M-480 220L-360 151H-291L-114 50M-330 290L-225 230V203L-117 141"></path>
+                    <path d="M-455 45L-333 115H-267L-78 223M-450 -119L-176 38V87L-95 133" stroke="#e88617" stroke-width="2"></path>
+                    <circle cx="-361" cy="84" r="4" fill="var(--ice)"></circle>
+                    <circle cx="-225" cy="230" r="4" fill="var(--ice)"></circle>
+                    <path d="M-291 115h24l52 30" stroke="#ffc95c" stroke-width="3"></path>
+                </g>
+            </defs>
+            <rect x="-250" y="-120" width="1220" height="850" fill="url(#lattice)"></rect>
+            <g transform="translate(330 264)">
+                <use href="#traces"></use>
+                <use href="#traces" transform="scale(-1 1) translate(0 -72)"></use>
+                <use href="#traces" transform="scale(-1 -1) translate(0 10)" opacity=".46"></use>
+                <use href="#traces" transform="scale(1 -1) translate(0 18)" opacity=".46"></use>
+                <g stroke="currentColor" stroke-dasharray="4 5" opacity=".65">
+                    <path d="M-205 -145V152M205 -145V152M0 -247V274M-292 -110V115M264 -200V175"></path>
+                    <use href="#tile" transform="translate(0 -117) scale(1.16)"></use>
+                </g>
+                <use href="#tile" transform="translate(0 160)" fill="#d47412" opacity=".38" filter="url(#soft)"></use>
+                <use href="#sheet" y="123"></use>
+                <use href="#tile" transform="translate(0 114) scale(.89)" fill="#f08e16" opacity=".66" filter="url(#soft)"></use>
+                <use href="#sheet" y="69"></use>
+                <use href="#tile" transform="translate(0 64) scale(.9)" fill="#d96a00" opacity=".75" filter="url(#soft)"></use>
+                <use href="#silicon" y="-6"></use>
+                <use href="#tile" transform="translate(0 -18) scale(.82)" fill="#ffc64d" filter="url(#soft)"></use>
+                <use href="#sheet" y="-102"></use>
+                <g transform="translate(0 -102) matrix(1 .567 -1 .567 0 0)">
+                    <g id="signature" stroke-linejoin="round" stroke-linecap="round" stroke-width="8">
+                        <path d="M-39 -34 Q-52 -34 -52 -23 V-12Q-52 0 -64 0Q-52 0 -52 12 V23Q-52 34 -39 34M39 -34Q52 -34 52 -23V-12Q52 0 64 0Q52 0 52 12V23Q52 34 39 34"></path>
+                        <path d="M-17 -26V26M-17 6L15 -26M-5 -6L18 26" stroke-width="11"></path>
+                    </g>
+                    <use href="#signature" transform="translate(2 2)" stroke="#7a3400"></use>
+                    <use href="#signature" stroke="var(--mark)"></use>
+                    <g fill="currentColor">
+                        <circle cx="-56" cy="-82" r="1.35"></circle>
+                        <circle cx="-56" cy="82" r="1.35"></circle>
+                        <circle cx="-42" cy="-82" r="1.35"></circle>
+                        <circle cx="-42" cy="82" r="1.35"></circle>
+                        <circle cx="-28" cy="-82" r="1.35"></circle>
+                        <circle cx="-28" cy="82" r="1.35"></circle>
+                        <circle cx="-14" cy="-82" r="1.35"></circle>
+                        <circle cx="-14" cy="82" r="1.35"></circle>
+                        <circle cx="0" cy="-82" r="1.35"></circle>
+                        <circle cx="0" cy="82" r="1.35"></circle>
+                        <circle cx="14" cy="-82" r="1.35"></circle>
+                        <circle cx="14" cy="82" r="1.35"></circle>
+                        <circle cx="28" cy="-82" r="1.35"></circle>
+                        <circle cx="28" cy="82" r="1.35"></circle>
+                        <circle cx="42" cy="-82" r="1.35"></circle>
+                        <circle cx="42" cy="82" r="1.35"></circle>
+                        <circle cx="56" cy="-82" r="1.35"></circle>
+                        <circle cx="56" cy="82" r="1.35"></circle>
+                    </g>
+                </g>
+                <use href="#node" x="-267" y="115"></use>
+                <use href="#node" x="264" y="-125"></use>
+                <use href="#node" transform="translate(-210 -140) scale(.7)"></use>
+                <use href="#node" transform="translate(220 155) scale(.78)"></use>
+                <use href="#node" transform="translate(114 -218) scale(.5)"></use>
+            </g>
+        </svg>
+    </div>
+</section>
+
+<!-- 2. Editorial Partner Ticker with Full Official Company Names & Pause/Play Control -->
+<section class="partners" aria-labelledby="partners-title">
+    <div class="shell">
+        <h2 id="partners-title">@ReferencesSliderTitle</h2>
+        <div class="ticker">
+            <div class="belt">
+                <ul>
+                    @foreach (var partner in PartnerItems)
+                    {
+                        <li>@partner</li>
+                    }
+                </ul>
+                <ul aria-hidden="true">
+                    @foreach (var partner in PartnerItems)
+                    {
+                        <li>@partner</li>
+                    }
+                </ul>
+            </div>
+        </div>
+        <button type="button"
+                data-motion
+                aria-label="@(IsTr ? "Hareketi duraklat" : "Pause scrolling")"
+                aria-pressed="false"></button>
+    </div>
+</section>
+
+<!-- 3. Interactive Accordion Project Directory (8 Custom Software Projects) -->
+<section id="@ProjectsAnchor" class="editorial-section portfolio" aria-labelledby="projects-heading">
+    <div class="shell" data-project-filter-root>
+        <div class="portfolio-head">
+            <h2 id="projects-heading">@PortfolioHeading</h2>
+            <div class="project-filter-bar">
+                <div class="project-filter-group" role="group" aria-label="@(IsTr ? "Projeleri sektöre göre filtrele" : "Filter projects by sector")">
+                    <button type="button"
+                            class="project-filter-btn is-active"
+                            data-project-filter="all"
+                            aria-pressed="true">
+                        <span>@(IsTr ? "Tümü" : "All")</span>
+                        <span class="project-filter-count">@FeaturedProjects.Count</span>
+                    </button>
+                    <button type="button"
+                            class="project-filter-btn"
+                            data-project-filter="public"
+                            aria-pressed="false">
+                        <span>@(IsTr ? "Kamu & Federasyon" : "Public & Federations")</span>
+                        <span class="project-filter-count">@PublicProjectsCount</span>
+                    </button>
+                    <button type="button"
+                            class="project-filter-btn"
+                            data-project-filter="enterprise"
+                            aria-pressed="false">
+                        <span>@(IsTr ? "Kurumsal & Perakende" : "Enterprise & Retail")</span>
+                        <span class="project-filter-count">@EnterpriseProjectsCount</span>
+                    </button>
                 </div>
-            }
-        </dl>
-    </div>
-</section>
-
-<!-- 2. Sleek References Slider (Edge-Dissolved Continuous Corporate Marquee) -->
-<section class="references-slider-section" aria-labelledby="references-slider-heading">
-    <div class="references-slider-header">
-        <span class="references-slider-rule" aria-hidden="true"></span>
-        <h2 id="references-slider-heading" class="references-slider-title">@ReferencesSliderTitle</h2>
-        <span class="references-slider-rule" aria-hidden="true"></span>
-    </div>
-
-    <!-- Reduced-motion fallback: static centered roster -->
-    <ul class="references-static-list" role="list">
-        @foreach (var institution in ReferenceInstitutions)
-        {
-            <li>@institution</li>
-        }
-    </ul>
-
-    <!-- Continuous edge-faded marquee -->
-    <div class="references-marquee-viewport">
-        <div class="references-marquee-track">
-            <ul class="references-marquee-group" role="list">
-                @foreach (var institution in ReferenceInstitutions)
-                {
-                    <li class="references-marquee-item">
-                        <span class="references-marquee-name">@institution</span>
-                        <span class="references-marquee-diamond" aria-hidden="true"></span>
-                    </li>
-                }
-            </ul>
-            <div class="references-marquee-group" aria-hidden="true">
-                @foreach (var institution in ReferenceInstitutions)
-                {
-                    <span class="references-marquee-item">
-                        <span class="references-marquee-name">@institution</span>
-                        <span class="references-marquee-diamond"></span>
-                    </span>
-                }
+                <p class="visually-hidden" aria-live="polite" data-project-filter-status></p>
             </div>
         </div>
-    </div>
-</section>
 
-<!-- 3. Flagship Projects Showcase (CENTERPIECE — Immediately Below Hero & References Slider) -->
-<section id="@ProjectsAnchor" class="editorial-section projects-section" aria-labelledby="projects-heading">
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" data-project-filter-root>
-        <SectionHeading HeadingId="projects-heading"
-                        Eyebrow="@H.ProjectsEyebrow"
-                        Title="@H.ProjectsTitle"
-                        Description="@H.ProjectsSubtitle"
-                        Href="@H.ViewAllProjectsHref"
-                        LinkLabel="@H.ViewAllProjectsLabel" />
-
-        <div class="project-filter-bar">
-            <div class="project-filter-group" role="group" aria-label="@(IsTr ? "Projeleri sektöre göre filtrele" : "Filter projects by sector")">
-                <button type="button"
-                        class="project-filter-btn is-active"
-                        data-project-filter="all"
-                        aria-pressed="true">
-                    <span>@(IsTr ? "Tümü" : "All")</span>
-                    <span class="project-filter-count">@FeaturedProjects.Count</span>
-                </button>
-                <button type="button"
-                        class="project-filter-btn"
-                        data-project-filter="public"
-                        aria-pressed="false">
-                    <span>@(IsTr ? "Kamu & Federasyon" : "Public & Federations")</span>
-                    <span class="project-filter-count">@PublicProjectsCount</span>
-                </button>
-                <button type="button"
-                        class="project-filter-btn"
-                        data-project-filter="enterprise"
-                        aria-pressed="false">
-                    <span>@(IsTr ? "Kurumsal & Sanayi" : "Enterprise & Industry")</span>
-                    <span class="project-filter-count">@EnterpriseProjectsCount</span>
-                </button>
-            </div>
-            <p class="visually-hidden" aria-live="polite" data-project-filter-status></p>
-        </div>
-
-        <div class="flagship-projects-grid" data-project-grid>
+        <div class="cases" data-project-grid>
             @for (int index = 0; index < FeaturedProjects.Count; index++)
             {
                 var project = FeaturedProjects[index];
-                var isLead = index < 2;
                 var sectorKey = GetProjectSector(project);
-                var imgSrc = !string.IsNullOrEmpty(project.HomeImage) ? project.HomeImage : project.Image;
-                var imgAlt = !string.IsNullOrWhiteSpace(project.ImageAlt)
-                    ? project.ImageAlt
-                    : $"{project.Client} — {project.Title}";
-                var scaleMetric = GetScaleFallback(project);
+                var hasPhoto = HasUniqueProjectPhoto(project);
+                var imgSrc = !string.IsNullOrWhiteSpace(project.HomeImage) ? project.HomeImage : project.Image;
+                var imgAlt = !string.IsNullOrWhiteSpace(project.ImageAlt) ? project.ImageAlt : $"{project.Client} — {project.Title}";
+                var iconName = GetProjectIcon(project);
+                var headlineMetric = GetHeadlineMetric(project);
+                var headlineSub = GetHeadlineSub(project);
                 var detailHref = $"{H.ViewAllProjectsHref}#{project.Id}";
 
-                <article id="@($"project-{project.Id}")"
-                         class="@($"project-card{(isLead ? " project-card-lead" : "")}")"
+                <details class="case"
+                         name="projects"
+                         open="@(index == 0)"
+                         id="@($"project-{project.Id}")"
                          data-project-card
                          data-project-sector="@sectorKey">
-                    <div class="project-card-media">
-                        <img src="@imgSrc"
-                             alt="@imgAlt"
-                             width="720"
-                             height="460"
-                             loading="lazy"
-                             decoding="async"
-                             class="project-card-img" />
-                    </div>
-
-                    <div class="project-card-body">
-                        <div class="project-meta-row">
-                            <span class="project-sector-pill">
-                                @(!string.IsNullOrWhiteSpace(project.SectorLabel) ? project.SectorLabel : project.CategoryBadge)
-                            </span>
-                            @if (!string.IsNullOrWhiteSpace(scaleMetric))
+                    <summary>
+                        <span class="serial">@($"{index + 1:00}")</span>
+                        <span class="client">@project.Client</span>
+                        <strong>@project.Title</strong>
+                        <Icon Name="plus" Class="expand" />
+                    </summary>
+                    <div class="case-inner">
+                        <div class="case-art">
+                            @if (hasPhoto && !string.IsNullOrWhiteSpace(imgSrc))
                             {
-                                <span class="project-scale-pill">@scaleMetric</span>
+                                <img loading="@(index == 0 ? "eager" : "lazy")"
+                                     decoding="async"
+                                     src="@imgSrc"
+                                     alt="@imgAlt"
+                                     width="600"
+                                     height="400" />
                             }
-                            @if (!string.IsNullOrWhiteSpace(project.Status))
+                            else
                             {
-                                <span class="project-status-pill">@project.Status</span>
+                                <Icon Name="@iconName" Class="case-symbol" />
+                                <strong>@headlineMetric</strong>
+                                @if (!string.IsNullOrWhiteSpace(headlineSub))
+                                {
+                                    <small>@headlineSub</small>
+                                }
                             }
                         </div>
-
-                        <p class="project-client">@project.Client</p>
-                        <h3 class="project-title">@project.Title</h3>
-                        <p class="project-desc">@project.Description</p>
-
-                        <ul class="project-deliverables" role="list">
-                            @foreach (var feature in project.Features.Take(isLead ? 4 : 3))
-                            {
-                                <li>
-                                    <Icon Name="check" Class="project-deliverable-icon h-4 w-4 shrink-0" />
-                                    <span>@feature</span>
-                                </li>
-                            }
-                        </ul>
-
-                        <div class="project-card-footer">
-                            <a href="@detailHref" class="editorial-link project-card-link">
-                                <span>@(IsTr ? "Proje Detaylarını İncele" : "View Case Study")</span>
+                        <div class="case-copy">
+                            <p class="section-label">@project.CategoryBadge</p>
+                            <p>@project.Description</p>
+                            <a class="editorial-link" href="@detailHref">
+                                @(IsTr ? "Projeyi inceleyin" : "Explore project")
                                 <Icon Name="arrow-right" Class="h-4 w-4" />
                             </a>
                         </div>
                     </div>
-                </article>
+                </details>
             }
         </div>
+
+        <a href="@H.ViewAllProjectsHref" class="editorial-link">
+            @H.ViewAllProjectsLabel
+            <Icon Name="arrow-right" Class="h-4 w-4" />
+        </a>
     </div>
 </section>
 
-<!-- 4. Minimalist 2-Product Showcase (Reportql & TORK — Light-Native + Dark-Native) -->
-<section id="@ProductsAnchor" class="editorial-section products-section" aria-labelledby="products-heading">
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <SectionHeading HeadingId="products-heading"
-                        Eyebrow="@H.ProductsEyebrow"
-                        Title="@H.ProductsTitle"
-                        Description="@H.ProductsSubtitle"
-                        Href="@ProductsPageHref"
-                        LinkLabel="@H.ViewAllProductsLabel" />
+<!-- 4. Open Border-Top Editorial Integrations (Vilmeks, Parkim Grup, Aktüel Sistem) -->
+<IntegrationsSection Lang="@Lang"
+                     SectionId="@IntegrationsAnchor"
+                     HeadingId="integrations-heading"
+                     Eyebrow="@IntegrationsEyebrow"
+                     Title="@IntegrationsTitle"
+                     Description="@IntegrationsSubtitle"
+                     ViewAllHref="@($"{H.ViewAllProjectsHref}#{IntegrationsAnchor}")"
+                     ViewAllLabel="@(IsTr ? "Tüm Entegrasyon Detayları" : "All Integration Case Studies")"
+                     Items="@Content.Integrations" />
 
-        @if (Portfolio.Count > 0)
-        {
-            <div class="products-stage" data-product-stage>
-                <div class="products-stage-header">
-                    <p class="products-stage-kicker">@(IsTr ? "Tescilli Yazılım Ürünlerimiz" : "Proprietary Software Platforms")</p>
-                    <div class="products-stage-tabs" role="tablist" aria-label="@(IsTr ? "Kuadron yazılım ürünleri" : "Kuadron software products")">
-                        @for (int i = 0; i < Portfolio.Count; i++)
-                        {
-                            var product = Portfolio[i];
-                            var isFirst = i == 0;
-                            <button type="button"
-                                    role="tab"
-                                    id="@($"home-product-tab-{product.Id}")"
-                                    aria-controls="@($"home-product-panel-{product.Id}")"
-                                    aria-selected="@(isFirst ? "true" : "false")"
-                                    tabindex="@(isFirst ? 0 : -1)"
-                                    class="@($"products-stage-tab{(isFirst ? " is-active" : "")}")"
-                                    data-stage-product="@product.Id">
-                                <span class="products-stage-tab-num">@($"0{i + 1}")</span>
-                                <span class="products-stage-tab-meta">
-                                    <strong>@product.Name</strong>
-                                    <small>@product.StatusBadge</small>
-                                </span>
-                            </button>
-                        }
-                    </div>
-                </div>
+<!-- 5. Unified News, Announcements & Press Highlights (Enerjim Sensin + Live Press Coverage) -->
+<AnnouncementsSection Lang="@Lang"
+                      SectionId="@AnnouncementsAnchor"
+                      HeadingId="announcements-heading"
+                      Eyebrow="@AnnouncementsEyebrow"
+                      Title="@AnnouncementsTitle"
+                      Description="@AnnouncementsSubtitle"
+                      ShowArchiveLink="true"
+                      Items="@Content.Announcements"
+                      PressCards="@Content.FeaturedNewsSection.Cards"
+                      PressLabel="@Content.FeaturedNewsSection.Eyebrow" />
 
-                @foreach (var product in Portfolio)
-                {
-                    <span id="@product.Id" class="anchor-target" aria-hidden="true"></span>
-                }
-
-                @for (int i = 0; i < Portfolio.Count; i++)
-                {
-                    var product = Portfolio[i];
-                    var isFirst = i == 0;
-                    var external = product.Url?.StartsWith("http", StringComparison.OrdinalIgnoreCase) == true;
-                    <div role="tabpanel"
-                         id="@($"home-product-panel-{product.Id}")"
-                         aria-labelledby="@($"home-product-tab-{product.Id}")"
-                         hidden="@(!isFirst)"
-                         class="products-stage-panel"
-                         data-product="@product.Id">
-                        <div class="products-stage-visual">
-                            <ProductMedia Product="@product" Lang="@Lang" />
-                        </div>
-                        <div class="products-stage-copy">
-                            <p class="section-label"><span aria-hidden="true"></span>@product.StatusBadge</p>
-                            <h3>@product.Name</h3>
-                            <p class="product-tagline">@product.Tagline</p>
-                            <p class="section-description">@product.Description</p>
-                            <ul class="product-features" role="list">
-                                @foreach (var feature in product.Features)
-                                {
-                                    <li>
-                                        <Icon Name="check" Class="h-4 w-4 shrink-0" />
-                                        <span>@feature</span>
-                                    </li>
-                                }
-                            </ul>
-                            <div class="products-stage-actions">
-                                @if (!string.IsNullOrEmpty(product.Url) && !string.IsNullOrEmpty(product.CtaLabel))
-                                {
-                                    <a href="@product.Url"
-                                       target="@(external ? "_blank" : null)"
-                                       rel="@(external ? "noopener noreferrer" : null)"
-                                       class="k-btn-primary !min-h-11 !px-5 !py-2.5 !text-sm"
-                                       aria-label="@($"{product.Name}: {product.CtaLabel}")">
-                                        <span>@product.CtaLabel</span>
-                                        <Icon Name="@(external ? "external" : "arrow-right")" Class="h-4 w-4" />
-                                    </a>
-                                }
-                                <a href="@($"{H.ViewAllProductsHref}#{product.Id}")" class="editorial-link">
-                                    <span>@(IsTr ? "Ürün Detayları" : "Product Details")</span>
-                                    <Icon Name="arrow-right" Class="h-4 w-4" />
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                }
-            </div>
-        }
-    </div>
-</section>
-
-<!-- 5. Engineering Capabilities & Domains (Positioned BELOW Proof) -->
+<!-- 6. Engineering Capabilities & Collapsible Expertise / Engineering Standards -->
 <section id="@CapabilitiesAnchor" class="editorial-section capabilities-section" aria-labelledby="capabilities-heading">
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="shell">
         <div class="services-layout">
             <div>
                 <p class="section-label"><span aria-hidden="true"></span>@H.ServicesEyebrow</p>
@@ -306,65 +318,48 @@
             </div>
         </div>
 
-        <div class="capability-groups" role="region" aria-label="@(IsTr ? "Uzmanlık alanlarımız" : "Our engineering domains")">
-            @foreach (var group in GetCapabilityGroups())
-            {
-                <div class="capability-group">
-                    <div class="capability-group-head">
-                        <h3 class="capability-group-title">@group.Title</h3>
+        <details class="expertise">
+            <summary>
+                @(IsTr ? "Uzmanlık alanlarımız" : "Engineering capabilities")
+                <Icon Name="plus" Class="expand" />
+            </summary>
+            <ul>
+                @foreach (var service in H.ServiceList)
+                {
+                    <li>
+                        <Icon Name="@service.Icon" Class="h-5 w-5 shrink-0" />
+                        @service.Title
+                    </li>
+                }
+            </ul>
+        </details>
+
+        <details class="expertise">
+            <summary>
+                @H.PillarsEyebrow
+                <Icon Name="plus" Class="expand" />
+            </summary>
+            <h3>@H.PillarsTitle</h3>
+            <p>@H.PillarsDescription</p>
+            <dl>
+                @foreach (var pillar in H.Pillars)
+                {
+                    <div>
+                        <dt>@pillar.Title</dt>
+                        <dd>@pillar.Description</dd>
                     </div>
-                    <ul class="capability-items" role="list">
-                        @foreach (var service in group.Items)
-                        {
-                            <li class="capability-item">
-                                <Icon Name="@service.Icon" Class="capability-icon" />
-                                <div class="capability-copy">
-                                    <span class="capability-category">@service.Category</span>
-                                    <strong class="capability-title">@service.Title</strong>
-                                </div>
-                            </li>
-                        }
-                    </ul>
-                </div>
-            }
-        </div>
+                }
+            </dl>
+        </details>
     </div>
 </section>
 
-<!-- 6. Engineering Standards & Delivery Principles -->
-<section class="editorial-section approach-section" aria-labelledby="approach-heading">
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <SectionHeading HeadingId="approach-heading"
-                        Eyebrow="@H.PillarsEyebrow"
-                        Title="@H.PillarsTitle"
-                        Description="@H.PillarsDescription" />
-        <div class="approach-grid">
-            @for (int i = 0; i < H.Pillars.Count; i++)
-            {
-                var pillar = H.Pillars[i];
-                <article class="approach-item">
-                    <div class="approach-item-head">
-                        <span class="approach-icon-wrap">
-                            <Icon Name="@pillar.Icon" Class="h-5 w-5" />
-                        </span>
-                        <span class="approach-index" aria-hidden="true">@($"0{i + 1}")</span>
-                    </div>
-                    <h3>@pillar.Title</h3>
-                    <p>@pillar.Description</p>
-                </article>
-            }
-        </div>
-    </div>
-</section>
-
-<!-- 7. Client Testimonials & Featured Press -->
+<!-- 7. Client Testimonials -->
 <TestimonialsSection Eyebrow="@H.TestimonialsEyebrow"
                      Title="@H.TestimonialsTitle"
                      Testimonials="@Content.Testimonials"
                      PrevLabel="@(IsTr ? "Önceki müşteri yorumu" : "Previous testimonial")"
                      NextLabel="@(IsTr ? "Sonraki müşteri yorumu" : "Next testimonial")" />
-
-<FeaturedNewsSection Lang="@Lang" />
 
 <!-- 8. Enterprise Contact CTA -->
 <ContactSection Lang="@Lang" />
@@ -381,17 +376,47 @@
         ? H.ProjectsAnchor
         : (IsTr ? "referanslar" : "references");
 
-    private string ProductsAnchor => !string.IsNullOrWhiteSpace(H.ProductsAnchor)
-        ? H.ProductsAnchor
-        : (IsTr ? "urunler" : "products");
+    private string PortfolioHeading => IsTr ? "Yazılım Projelerimiz" : "Software Projects";
+
+    private string IntegrationsAnchor => !string.IsNullOrWhiteSpace(H.IntegrationsAnchor)
+        ? H.IntegrationsAnchor
+        : (IsTr ? "entegrasyonlar" : "integrations");
+
+    private string IntegrationsEyebrow => !string.IsNullOrWhiteSpace(H.IntegrationsEyebrow)
+        ? H.IntegrationsEyebrow
+        : (IsTr ? "Kurumsal Entegrasyonlar" : "Enterprise Integrations");
+
+    private string IntegrationsTitle => !string.IsNullOrWhiteSpace(H.IntegrationsTitle)
+        ? H.IntegrationsTitle
+        : (IsTr ? "ERP ve CRM Entegrasyonu Projeleri" : "ERP & CRM Integration Projects");
+
+    private string IntegrationsSubtitle => !string.IsNullOrWhiteSpace(H.IntegrationsSubtitle)
+        ? H.IntegrationsSubtitle
+        : (IsTr
+            ? "Yazılım geliştirme projelerimizden ayrı olarak, kurumların mevcut ERP, muhasebe ve ticari sistemlerini tek veri katmanında birleştiren entegrasyon çözümleri sunuyoruz."
+            : "Distinct from our software development projects, we deliver integration solutions that unify existing ERP, accounting, and commercial systems into a single data layer.");
+
+    private string AnnouncementsAnchor => !string.IsNullOrWhiteSpace(H.AnnouncementsAnchor)
+        ? H.AnnouncementsAnchor
+        : (IsTr ? "duyurular" : "announcements");
+
+    private string AnnouncementsEyebrow => !string.IsNullOrWhiteSpace(H.AnnouncementsEyebrow)
+        ? H.AnnouncementsEyebrow
+        : (IsTr ? "Güncel" : "Latest");
+
+    private string AnnouncementsTitle => !string.IsNullOrWhiteSpace(H.AnnouncementsTitle)
+        ? H.AnnouncementsTitle
+        : (IsTr ? "Haberler & Duyurular" : "News & Announcements");
+
+    private string AnnouncementsSubtitle => !string.IsNullOrWhiteSpace(H.AnnouncementsSubtitle)
+        ? H.AnnouncementsSubtitle
+        : (IsTr
+            ? "Sektörel hızlandırma programları, etkinlik duyurularımız ve ulusal basın yansımalarımız."
+            : "Industry acceleration programs, institutional announcements, and national press highlights.");
 
     private string CapabilitiesAnchor => !string.IsNullOrWhiteSpace(H.CapabilitiesAnchor)
         ? H.CapabilitiesAnchor
         : (IsTr ? "yetkinlikler" : "capabilities");
-
-    private string ProductsPageHref => H.ViewAllProductsHref.Contains('#')
-        ? H.ViewAllProductsHref
-        : $"{H.ViewAllProductsHref}#{ProductsAnchor}";
 
     private string HeroPrimaryCtaLabel => !string.IsNullOrWhiteSpace(H.HeroPrimaryCtaLabel)
         ? H.HeroPrimaryCtaLabel
@@ -411,46 +436,45 @@
 
     private string ReferencesSliderTitle => !string.IsNullOrWhiteSpace(H.TrustStripLabel)
         ? H.TrustStripLabel
-        : (IsTr ? "Referanslarımız" : "Our References");
+        : (IsTr ? "Referanslarımız" : "Our clients");
+
+    private string[] PartnerItems => IsTr
+        ? [
+            "Tarım İşletmeleri Genel Müdürlüğü (TİGEM)",
+            "Tarım Kredi Kooperatifleri",
+            "Ankara Büyükşehir Belediyesi",
+            "Türkiye Sutopu Federasyonu",
+            "Torosgaz",
+            "Vilmeks Dış Ticaret",
+            "VS Trading",
+            "Parkim Group",
+            "Reis Pazarlama",
+            "Aktüel Sistem ve Bilgi Teknolojileri"
+        ]
+        : [
+            "General Directorate of Agricultural Enterprises (TİGEM)",
+            "Agricultural Credit Cooperatives of Türkiye",
+            "Ankara Metropolitan Municipality",
+            "Turkish Water Polo Federation",
+            "Torosgaz",
+            "Vilmeks Dış Ticaret",
+            "VS Trading",
+            "Parkim Group",
+            "Reis Pazarlama",
+            "Aktüel Sistem & Information Technologies"
+        ];
 
     private List<ProjectItem> FeaturedProjects
     {
         get
         {
             var featured = Content.Projects.Where(p => p.FeaturedOnHome).ToList();
-            return featured.Count >= 4 ? featured : Content.Projects.Take(6).ToList();
-        }
-    }
-
-    private List<string> ReferenceInstitutions
-    {
-        get
-        {
-            var names = FeaturedProjects
-                .Select(p => p.Client)
-                .Where(c => !string.IsNullOrWhiteSpace(c))
-                .Distinct()
-                .ToList();
-
-            string[] extraClients = IsTr
-                ? ["Argesan Kalıp", "Mavion Bilişim", "Conpromac", "IOTISS"]
-                : ["Argesan Mold", "Mavion IT", "Conpromac", "IOTISS"];
-
-            foreach (var client in extraClients)
-            {
-                if (!names.Contains(client, StringComparer.OrdinalIgnoreCase))
-                {
-                    names.Add(client);
-                }
-            }
-            return names;
+            return featured.Count >= 4 ? featured : Content.Projects.Take(8).ToList();
         }
     }
 
     private int PublicProjectsCount => FeaturedProjects.Count(p => GetProjectSector(p) == "public");
     private int EnterpriseProjectsCount => FeaturedProjects.Count(p => GetProjectSector(p) == "enterprise");
-
-    private List<ProductItem> Portfolio => Content.Products.Where(p => p.FeaturedOnHome).ToList();
 
     private static string GetProjectSector(ProjectItem project)
     {
@@ -459,61 +483,37 @@
             return project.Sector.Trim().ToLowerInvariant();
         }
 
-        return project.Id is "tigem-bayi-otomasyon" or "abb-veri-toplama" or "sutopu-sys" or "tigem-at-ihale"
+        return project.Id is "tigem-bayi-otomasyon" or "abb-veri-toplama" or "sutopu-sys" or "tigem-at-ihale" or "tigem-damizlik-ihale"
             ? "public"
             : "enterprise";
     }
 
-    private string? GetScaleFallback(ProjectItem project)
-    {
-        if (!string.IsNullOrWhiteSpace(project.ScaleMetric))
-        {
-            return project.ScaleMetric;
-        }
+    private static bool HasUniqueProjectPhoto(ProjectItem project) =>
+        project.Id is not ("tarim-kredi-koopnet" or "tarim-kredi-koopbakkal" or "tigem-damizlik-ihale");
 
-        return project.Id switch
-        {
-            "tigem-bayi-otomasyon" => IsTr ? "81 İl • 280+ Bayi" : "81 Provinces • 280+ Dealers",
-            "tarim-kredi-intranet" => IsTr ? "800B+ İş Ortağı" : "800K+ Partners",
-            "abb-veri-toplama" => IsTr ? "Merkezi Veri Mimarisi" : "Central Data Hub",
-            "sutopu-sys" => IsTr ? "Ulusal Federasyon" : "National Federation",
-            _ => null
-        };
+    private static string GetProjectIcon(ProjectItem project) => project.Id switch
+    {
+        "tigem-bayi-otomasyon" => "network",
+        "tarim-kredi-koopnet" => "users",
+        "tarim-kredi-koopbakkal" => "shopping-bag",
+        "tigem-at-ihale" => "sparkles",
+        "tigem-damizlik-ihale" => "shield",
+        "abb-veri-toplama" => "database",
+        "sutopu-sys" => "award",
+        "cinigaz-kys" => "layers",
+        _ => "globe"
+    };
+
+    private static string GetHeadlineMetric(ProjectItem project)
+    {
+        if (!string.IsNullOrWhiteSpace(project.HighlightMetric)) return project.HighlightMetric;
+        if (!string.IsNullOrWhiteSpace(project.ScaleMetric)) return project.ScaleMetric;
+        return project.CategoryBadge;
     }
 
-    private sealed record CapabilityGroup(string Title, List<ServiceCapabilityItem> Items);
-
-    private List<CapabilityGroup> GetCapabilityGroups()
+    private static string? GetHeadlineSub(ProjectItem project)
     {
-        var specs = new (string Title, string[] Icons)[]
-        {
-            (IsTr ? "Kurumsal İş Sistemleri" : "Enterprise Business Systems", ["layers", "users", "network", "briefcase"]),
-            (IsTr ? "Özel Mühendislik & Bulut" : "Custom Engineering & Cloud", ["code", "smartphone", "cloud", "rocket"]),
-            (IsTr ? "Strateji, Kalite & Dönüşüm" : "Strategy, Quality & Transformation", ["compass", "award", "building"])
-        };
-
-        var used = new HashSet<ServiceCapabilityItem>();
-        var groups = specs.Select(spec =>
-        {
-            var items = new List<ServiceCapabilityItem>();
-            foreach (var icon in spec.Icons)
-            {
-                foreach (var item in H.ServiceList)
-                {
-                    if (item.Icon == icon && used.Add(item))
-                    {
-                        items.Add(item);
-                    }
-                }
-            }
-            return new CapabilityGroup(spec.Title, items);
-        }).ToList();
-
-        foreach (var rem in H.ServiceList.Where(i => !used.Contains(i)))
-        {
-            groups[^1].Items.Add(rem);
-        }
-
-        return groups;
+        if (!string.IsNullOrWhiteSpace(project.HighlightSub)) return project.HighlightSub;
+        return project.CategoryBadge;
     }
 }

@@ -7,7 +7,7 @@
 
 <PageHero Lang="@Lang" Eyebrow="@D.Eyebrow" Title="@D.Title" Lead="@D.Lead" />
 
-<!-- 1. Görsel & İnteraktif Dönüşüm Özeti: İş Yazılımları ve Sağlıkta Yapay Zeka -->
+<!-- 1. Görsel & İnteraktif Dönüşüm Özeti: Kurumsal Veri, ERP Entegrasyonu ve Yapay Zeka -->
 <section class="py-16 sm:py-24">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-12">
@@ -22,12 +22,12 @@
                          class="dt-studio-photo" />
                     <div class="p-5 sm:p-6">
                         <p class="font-mono text-xs font-semibold uppercase tracking-wider text-[var(--brand-amber-text)]">
-                            @(IsTr ? "İŞ YAZILIMLARI & SAĞLIK TEKNOLOJİLERİ" : "BUSINESS SOFTWARE & HEALTHCARE AI")
+                            @(IsTr ? "KURUMSAL VERİ & YAPAY ZEKA" : "ENTERPRISE DATA & AI")
                         </p>
                         <h2 class="mt-2 text-lg font-bold text-[var(--text-primary)] sm:text-xl">
                             @(IsTr
-                                ? "Kurumsal Yönetimden Klinik Süreçlere Uçtan Uca Yapay Zeka Çözümleri"
-                                : "End-to-End AI Solutions from Enterprise Operations to Healthcare")
+                                ? "Kurumsal İş Yazılımlarından Karar Destek Sistemlerine Uçtan Uca Yapay Zeka"
+                                : "End-to-End AI Solutions from Core Enterprise Software to Decision Support")
                         </h2>
                         <div class="dt-kpi-grid mt-4">
                             @foreach (var kpi in StudioKpis)
@@ -42,15 +42,15 @@
                 </div>
             </div>
 
-            <!-- Sağ: Yalın 3 Sekmeli Uygulama Alanları (İş Yazılımları, Sağlık, Süreç Otomasyonu) -->
+            <!-- Sağ: Yalın 3 Sekmeli Uygulama Alanları (İş Yazılımları, ERP & Veri Entegrasyonu, Süreç Otomasyonu) -->
             <div class="lg:col-span-7" data-ai-studio>
                 <p class="section-label">
                     <span></span>@(IsTr ? "Uygulama Alanlarımız" : "Application Domains")
                 </p>
                 <h2 class="mt-3 text-2xl font-extrabold tracking-tight text-[var(--text-primary)] sm:text-4xl">
                     @(IsTr
-                        ? "İş Yazılımları ve Sağlıkta Yapay Zeka ile Nasıl Değer Üretiyoruz?"
-                        : "How We Deliver Value Across Business Software & Healthcare AI")
+                        ? "Kurumsal Yazılım ve Yapay Zeka ile Nasıl Değer Üretiyoruz?"
+                        : "How We Deliver Value with Enterprise Software & Applied AI")
                 </h2>
                 <p class="mt-3 text-base leading-relaxed text-[var(--text-secondary)]">
                     @(IsTr
@@ -108,7 +108,7 @@
                             </div>
                         </div>
 
-                        <div class="mt-5 flex flex-wrap items-center gap-2 border-t border-[var(--border-subtle)] pt-3">
+                        <div class="mt-5 flex flex-wrap items-center gap-2 border-t border-[var(--border-subtle)] pt-4">
                             @foreach (var tag in uc.Deliverables)
                             {
                                 <span class="inline-flex items-center gap-1.5 rounded-md bg-[var(--bg-subtle)] px-2.5 py-1 font-mono text-xs font-semibold text-[var(--text-primary)]">
@@ -136,31 +136,31 @@
             </p>
             <h2 class="mt-3 text-2xl font-extrabold tracking-tight text-[var(--text-primary)] sm:text-4xl">
                 @(IsTr
-                    ? "İş Dünyası ve Sağlık Sektörü İçin Akıllı Yazılım Çözümleri"
-                    : "Intelligent Software Solutions for Business & Healthcare")
+                    ? "Kurumlar İçin Akıllı Yazılım ve Veri Çözümleri"
+                    : "Intelligent Software & Data Solutions for Enterprises")
             </h2>
             <p class="mt-4 text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg">
                 @(IsTr
-                    ? "Kurumsal iş yazılımlarınızın ve sağlık yönetim sistemlerinizin mevcut yapısını koruyarak, günlük iş yükünü azaltan ve karar süreçlerini destekleyen yapay zeka çözümleri geliştiriyoruz."
-                    : "Preserving your existing software investments while adding practical AI capabilities that reduce manual workload and strengthen executive and clinical decisions.")
+                    ? "Kurumsal iş yazılımlarınızın ve operasyonel sistemlerinizin mevcut yapısını koruyarak, günlük iş yükünü azaltan ve karar süreçlerini destekleyen yapay zeka çözümleri geliştiriyoruz."
+                    : "Preserving your existing software investments while adding practical AI capabilities that reduce manual workload and strengthen operational and executive decisions.")
             </p>
         </div>
 
         <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:gap-8">
             @foreach (var pillar in AiPillars)
             {
-                <article class="k-card k-card-hover flex flex-col justify-between border-t-2 border-t-[var(--brand-amber)] p-6 sm:p-7">
+                <article class="discipline flex flex-col justify-between">
                     <div>
                         <div class="mb-4 flex items-center justify-between gap-3">
-                            <span class="inline-flex items-center rounded-full bg-[var(--brand-amber-bg)] px-3 py-1 font-mono text-xs font-semibold text-[var(--brand-amber-text)]">
+                            <span class="project-meta-chip">
                                 @pillar.Badge
                             </span>
-                            <span class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--brand-amber-bg)] text-[var(--brand-amber-text)]">
+                            <span class="contact-icon-well inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg">
                                 <Icon Name="@pillar.Icon" Class="h-5 w-5" />
                             </span>
                         </div>
 
-                        <h3 class="mb-2.5 text-lg font-bold leading-snug text-[var(--text-primary)] sm:text-xl">
+                        <h3 class="mb-3 text-lg font-semibold leading-snug text-[var(--text-primary)] sm:text-xl">
                             @pillar.Title
                         </h3>
                         <p class="mb-5 text-sm leading-relaxed text-[var(--text-secondary)] sm:text-base">
@@ -171,8 +171,7 @@
                     <ul class="flex flex-wrap gap-2 border-t border-[var(--border-subtle)] pt-4">
                         @foreach (var metric in pillar.Metrics)
                         {
-                            <li class="inline-flex items-center gap-1.5 rounded bg-[var(--bg-subtle)] px-2.5 py-1 text-xs font-semibold text-[var(--text-primary)]">
-                                <span class="h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--brand-amber)]"></span>
+                            <li class="project-meta-chip">
                                 <span>@metric</span>
                             </li>
                         }
@@ -200,13 +199,13 @@
     private KpiItem[] StudioKpis => IsTr
         ? [
             new("İş Yazılımları", "Finans, Satış ve Operasyon Analitiği"),
-            new("Sağlık & Klinik", "Hekim, Kurum ve Sigorta Çözümleri"),
+            new("ERP & Entegrasyon", "Çoklu Sistem ve Kurumsal Veri Katmanı"),
             new("Hızlı Karar", "Doğal Dilde Sorgulama ve Özet Rapor"),
             new("Tam Güvenlik", "KVKK ve Regülasyonlara Uyumlu Yapı")
         ]
         : [
             new("Business Apps", "Finance, Sales & Operations Analytics"),
-            new("Healthcare AI", "Clinical, Provider & Insurance Solutions"),
+            new("ERP & Integration", "Unified ERP, CRM & Operational Data"),
             new("Faster Decisions", "Natural-Language Q&A & Summaries"),
             new("Full Privacy", "Regulation-Compliant Architecture")
         ];
@@ -224,15 +223,15 @@
                 "Mevcut iş yazılımlarınızla doğrudan konuşarak doğal dilde soru sorma, gelir/maliyet eğilimlerini görme ve anlık yönetici özetleri alma imkanı.",
                 ["Doğal Dilde Veri Sorgulama", "Gelir ve Maliyet Tahminleme", "Otomatik Yönetici Raporları"]),
             new(
-                "saglik-yz",
-                "Sağlıkta Yapay Zeka",
-                "award",
-                "SAĞLIK & KLİNİK UYGULAMALARI",
-                "Hekimler, Sağlık Kurumları ve Sigorta Süreçleri İçin Akıllı Asistanlar",
-                "Hızlı Klinik Özet & Risk Analizi",
-                "Yıllara yayılmış hasta geçmişinin ve tetkik sonuçlarının manuel incelenmesi; sağlık kurumları ve sigorta değerlendirme süreçlerinde yaşanan zaman kaybı.",
-                "Hasta geçmişini saniyeler içinde özetleyen klinik karar destek asistanları, muayenehane/kurum süreç otomasyonu ve gerekçeli risk değerlendirme çözümleri.",
-                ["Klinik Hasta Özeti & Sesli Sorgu", "Sağlık Kurumu Süreç Yönetimi", "Açıklanabilir Risk Değerlendirmesi"]),
+                "erp-veri-entegrasyon",
+                "ERP & Veri Entegrasyonu",
+                "database",
+                "KURUMSAL VERİ & ENTEGRASYON",
+                "ERP, CRM ve Operasyon Sistemlerini Birleştiren Akıllı Veri Katmanı",
+                "Kesintisiz Veri Akışı & İzlenebilirlik",
+                "ERP, muhasebe, depo ve saha sistemlerinde birbirinden kopuk tutulan verilerin elle aktarılması; tutarsızlıklar ve gecikmeli operasyonel görünürlük.",
+                "Mevcut ERP ve iş yazılımlarını çift yönlü entegrasyon ve ortak veri katmanıyla birleştirerek, yapay zeka ve karar destek sistemleri için temiz ve güncel veri akışı.",
+                ["Çift Yönlü ERP & CRM Entegrasyonu", "Çoklu Kaynak Veri Konsolidasyonu", "Gerçek Zamanlı Operasyon İzleme"]),
             new(
                 "surec-otomasyon",
                 "Süreç & Doküman Zekası",
@@ -256,15 +255,15 @@
                 "Query your existing business software in plain language to uncover revenue trends, cost drivers, and instant executive summaries.",
                 ["Natural-Language Data Queries", "Revenue & Cost Forecasting", "Automated Management Reports"]),
             new(
-                "healthcare-ai",
-                "Healthcare AI",
-                "award",
-                "HEALTHCARE & CLINICAL APPLICATIONS",
-                "Intelligent Assistants for Physicians, Providers & Insurers",
-                "Fast Clinical Summary & Risk Insights",
-                "Manually reviewing multi-year patient histories and lab results, leading to time-consuming clinical workflows and slow insurance assessments.",
-                "Clinical assistants that summarize longitudinal patient data in seconds, streamline practice operations, and provide transparent risk assessments.",
-                ["Clinical Summary & Voice Q&A", "Healthcare Practice Management", "Explainable Risk Assessment"]),
+                "erp-data-integration",
+                "ERP & Data Integration",
+                "database",
+                "ENTERPRISE DATA & INTEGRATION",
+                "Unified Data Layer Connecting ERP, CRM & Operational Systems",
+                "Continuous Data Flow & Traceability",
+                "Manually transferring disconnected data across ERP, accounting, warehouse, and field systems—causing inconsistencies and delayed operational visibility.",
+                "Connecting existing ERP and business applications through bidirectional integrations and a shared data layer that feeds clean, real-time data into AI and analytics.",
+                ["Bidirectional ERP & CRM Sync", "Multi-Source Data Consolidation", "Real-Time Operational Visibility"]),
             new(
                 "process-automation",
                 "Process & Document AI",
@@ -282,28 +281,28 @@
             new("İş Yazılımlarında Yapay Zeka", "Kurumsal Veri Analitiği ve Karar Destek",
                 "Finans, satış, satınalma ve stok yönetimi yazılımlarınızdaki verileri doğal dilde sorgulanabilir hale getiriyor; yöneticiler için anlaşılır tahminleme ve kök neden özetleri üretiyoruz.",
                 ["Doğal Dilde Raporlama", "Finans ve Stok Öngörüleri", "Yönetici Karar Kokpiti"], "chart"),
-            new("Sağlıkta Yapay Zeka Uygulamaları", "Klinik Özet, Kurum Yönetimi ve Risk Analizi",
-                "Hekimler için hasta geçmişini hızla özetleyen klinik asistanlar, sağlık kurumları için dijital iş akışı çözümleri ve sağlık sigortacılığı için açıklanabilir risk değerlendirme modelleri sunuyoruz.",
-                ["Hekim Karar Destek Asistanı", "Muayenehane & Kurum Yönetimi", "Sağlık Sigortası Risk Analizi"], "award"),
+            new("Kurumsal Veri & Entegrasyon", "ERP, CRM ve Saha Sistemleri Veri Mimarisi",
+                "Kurumunuzdaki ERP, muhasebe, bayi ve saha yazılımlarında biriken verileri tekil ve güvenilir bir mimaride toplayarak raporlama ve yapay zeka modelleri için hazır hale getiriyoruz.",
+                ["Çift Yönlü ERP Entegrasyonu", "Ortak Kurumsal Veri Katmanı", "Anomali ve Süreç Takibi"], "database"),
             new("Dijital Süreç Dönüşümü", "Uçtan Uca Süreç Otomasyonu ve Entegrasyon",
                 "Kurum içindeki dağınık yazılımları ve manuel takip edilen işleri tek bir dijital çatı altında birleştiriyor; departmanlar arası veri akışını hızlandırıyoruz.",
                 ["Mevcut Sistemlerle Uyum", "Süreç ve Onay Otomasyonu", "Kurumsal Doküman Hafızası"], "layers"),
             new("Güvenli ve Uyumlu Mimari", "Veri Gizliliği ve Kuruma Özel Kurulum",
-                "Hem ticari iş verilerinizin hem de hassas sağlık verilerinin gizliliğini koruyan, KVKK ve sektörel standartlara tam uyumlu bulut veya kurum içi kurulum modelleri sağlıyoruz.",
+                "Ticari ve operasyonel kurumsal verilerinizin gizliliğini koruyan, KVKK ve kurumsal güvenlik standartlarına tam uyumlu bulut veya kurum içi kurulum modelleri sağlıyoruz.",
                 ["KVKK ve Mevzuat Uyumu", "Kurum İçi veya Bulut Kurulum", "Yetki ve Erişim Güvenliği"], "compass")
         ]
         : [
             new("AI in Business Software", "Enterprise Data Analytics & Decision Support",
                 "Turn finance, sales, procurement, and inventory software data into plain-language insights with clear forecasting and root-cause summaries for executives.",
                 ["Plain-Language Reporting", "Finance & Inventory Forecasts", "Executive Decision Cockpit"], "chart"),
-            new("AI in Healthcare", "Clinical Summaries, Practice Management & Risk Analytics",
-                "Deliver clinical assistants that summarize patient histories for physicians, digital workflow tools for healthcare providers, and explainable risk models for insurers.",
-                ["Physician Clinical Assistant", "Practice & Provider Workflows", "Health Insurance Risk Analytics"], "award"),
+            new("Enterprise Data & Integration", "ERP, CRM & Field Operations Data Architecture",
+                "Unify data across ERP, finance, dealer, and field systems into a single reliable architecture ready for executive reporting and applied AI models.",
+                ["Bidirectional ERP Integration", "Unified Enterprise Data Layer", "Anomaly & Process Monitoring"], "database"),
             new("Digital Process Transformation", "End-to-End Workflow Automation & Integration",
                 "Unify disconnected software tools and manual operations under a cohesive digital architecture to accelerate cross-departmental collaboration.",
                 ["Seamless System Integration", "Workflow & Approval Automation", "Institutional Knowledge Base"], "layers"),
             new("Secure & Compliant Architecture", "Data Privacy & Flexible Deployment",
-                "Protect both commercial business records and sensitive health data with regulation-compliant cloud or on-premise deployment models.",
+                "Protect your commercial and operational enterprise records with KVKK and corporate security-compliant cloud or on-premise deployment models.",
                 ["Regulatory & Privacy Compliance", "On-Premise or Cloud Setup", "Role-Based Security"], "compass")
         ];
 }

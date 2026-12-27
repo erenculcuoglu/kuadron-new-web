@@ -1,11 +1,11 @@
 {
-  "name": "Kuadron Bilişim Teknolojileri",
+  "name": "Kuadron Bilişim Teknolojileri Ltd. Şti.",
   "short_name": "Kuadron",
-  "description": "İş Yazılımları, Ürün Geliştirme ve Dijital Dönüşüm Danışmanlığı",
+  "description": "Kamu ve Kurumsal Ölçekte Güvenilir Yazılım Çözümleri",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0b1320",
-  "theme_color": "#1D3557",
+  "background_color": "#ffffff",
+  "theme_color": "#5D3A00",
   "icons": [
     {
       "src": "/assets/icons/favicon-32x32.png",

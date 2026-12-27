@@ -1,4 +1,49 @@
+# Kuadron Bilişim Teknolojileri Ltd. Şti. — Search & Generative Engine Crawling Policy
+# LLM & AI Search Index: https://www.kuadron.com/llms.txt
+# Full Machine-Readable Dossier: https://www.kuadron.com/llms-full.txt
+
 User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /404
+
+# Generative Search & AI Citation Crawlers
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /404
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+Disallow: /404
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Disallow: /404
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /404
+
+User-agent: Claude-User
+Allow: /
+Disallow: /api/
+Disallow: /404
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+Disallow: /404
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+Disallow: /404
+
+User-agent: Bingbot
 Allow: /
 Disallow: /api/
 Disallow: /404

@@ -7,14 +7,15 @@
 
 <PageHero Lang="@Lang" Eyebrow="@S.Eyebrow" Title="@S.Title" Lead="@S.Lead" StepsHeading="@S.WorkflowTitle" Steps="@S.Steps" />
 
-<section class="py-16 sm:py-24" aria-labelledby="software-projects-heading">
+<!-- Track 1: 8 Completed Custom Software Projects -->
+<section id="@(IsTr ? "ozel-yazilim-projeleri" : "custom-software-projects")" class="py-16 sm:py-24" aria-labelledby="software-projects-heading">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="mb-12">
             <p class="section-label">
                 <span aria-hidden="true"></span>
-                @(Lang == "tr" ? "Kurumsal Proje Portföyü" : "Enterprise Project Portfolio")
+                @(IsTr ? "Portföy" : "Portfolio")
             </p>
-            <h2 id="software-projects-heading" class="mt-3 text-2xl font-extrabold tracking-tight text-[var(--text-primary)] sm:text-4xl">
+            <h2 id="software-projects-heading" class="mt-3 text-2xl font-bold tracking-tight text-[var(--text-primary)] sm:text-4xl">
                 @S.ProjectsTitle
             </h2>
         </div>
@@ -23,13 +24,40 @@
     </div>
 </section>
 
+<!-- Track 2: Dedicated Enterprise Integrations (Vilmeks, Parkim Grup, Aktüel Sistem) -->
+<IntegrationsSection Lang="@Lang"
+                     SectionId="@IntegrationsAnchor"
+                     HeadingId="software-integrations-heading"
+                     Eyebrow="@(IsTr ? "Kurumsal Entegrasyon Projeleri" : "Enterprise Integration Projects")"
+                     Title="@IntegrationsTitle"
+                     Description="@IntegrationsSubtitle"
+                     Items="@Content.Integrations" />
+
 <FeaturedNewsSection Lang="@Lang" />
 <ContactSection Lang="@Lang" />
 
 @code {
     private string CurrentPath => new Uri(Navigation.Uri).AbsolutePath;
     private string Lang => SiteData.DetectLocale(CurrentPath);
+    private bool IsTr => Lang == "tr";
     private LocaleSiteContent Content => SiteData.GetLocale(Lang);
     private SoftwareDevContent S => Content.SoftwareDev;
-}
 
+    private string IntegrationsAnchor => !string.IsNullOrWhiteSpace(Content.Home.IntegrationsAnchor)
+        ? Content.Home.IntegrationsAnchor
+        : (IsTr ? "entegrasyonlar" : "integrations");
+
+    private string IntegrationsTitle => !string.IsNullOrWhiteSpace(S.IntegrationsTitle)
+        ? S.IntegrationsTitle
+        : (!string.IsNullOrWhiteSpace(Content.Home.IntegrationsTitle)
+            ? Content.Home.IntegrationsTitle
+            : (IsTr ? "ERP ve Kurumsal Sistem Entegrasyonları" : "ERP & Enterprise System Integrations"));
+
+    private string IntegrationsSubtitle => !string.IsNullOrWhiteSpace(S.IntegrationsSubtitle)
+        ? S.IntegrationsSubtitle
+        : (!string.IsNullOrWhiteSpace(Content.Home.IntegrationsSubtitle)
+            ? Content.Home.IntegrationsSubtitle
+            : (IsTr
+                ? "Mevcut Mikro ERP, CRM ve raporlama altyapılarını çift yönlü bağlayan aktif entegrasyon projelerimiz."
+                : "Live enterprise integration projects connecting existing Mikro ERP, CRM, and reporting platforms bi-directionally."));
+}

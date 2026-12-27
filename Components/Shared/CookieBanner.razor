@@ -13,11 +13,11 @@
                 @banner.LinkLabel
             </a>
         </p>
-        <div class="flex shrink-0 flex-wrap gap-2">
-            <button type="button" data-cookie-reject class="k-btn-secondary !min-h-10 !px-4 !text-xs">
+        <div class="cookie-banner-actions flex shrink-0 flex-wrap gap-2">
+            <button type="button" data-cookie-reject class="k-btn-secondary !min-h-11 !px-4 !text-xs">
                 @(Lang == "tr" ? "İzlemeyi reddet" : "Reject analytics")
             </button>
-            <button type="button" data-cookie-accept class="k-btn-amber !min-h-10 shrink-0 !px-5 !py-2 !text-xs">
+            <button type="button" data-cookie-accept class="k-btn-primary !min-h-11 shrink-0 !px-5 !py-2 !text-xs">
                 @banner.AcceptLabel
             </button>
         </div>

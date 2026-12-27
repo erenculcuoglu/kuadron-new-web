@@ -10,8 +10,8 @@
     @if (!string.IsNullOrWhiteSpace(Href) && !string.IsNullOrWhiteSpace(LinkLabel))
     {
         <a href="@Href" class="editorial-link">
-            @LinkLabel
-            <Icon Name="arrow-right" Class="h-4 w-4" />
+            <span>@LinkLabel</span>
+            <Icon Name="arrow-right" Class="editorial-link-arrow h-4 w-4" />
         </a>
     }
 </div>

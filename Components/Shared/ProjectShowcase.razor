@@ -1,87 +1,70 @@
-<div class="space-y-8 sm:space-y-12">
+<div class="cases" data-project-grid>
     @for (int index = 0; index < Items.Count; index++)
     {
         var item = Items[index];
-        var imgSrc = UseHomeImages && !string.IsNullOrEmpty(item.HomeImage) ? item.HomeImage : item.Image;
+        var sectorKey = GetProjectSector(item);
+        var hasPhoto = HasUniqueProjectPhoto(item);
+        var imgSrc = !string.IsNullOrWhiteSpace(item.HomeImage) ? item.HomeImage : item.Image;
         var imgAlt = !string.IsNullOrWhiteSpace(item.ImageAlt) ? item.ImageAlt : $"{item.Client} — {item.Title}";
-        var isEven = index % 2 == 1;
-        var isExternal = !string.IsNullOrWhiteSpace(item.Url)
-            && (item.Url.StartsWith("http://", StringComparison.OrdinalIgnoreCase)
-                || item.Url.StartsWith("https://", StringComparison.OrdinalIgnoreCase));
+        var iconName = GetProjectIcon(item);
+        var metric = !string.IsNullOrWhiteSpace(item.HighlightMetric)
+            ? item.HighlightMetric
+            : (!string.IsNullOrWhiteSpace(item.ScaleMetric) ? item.ScaleMetric : item.CategoryBadge);
+        var metricSub = !string.IsNullOrWhiteSpace(item.HighlightSub) ? item.HighlightSub : item.Client;
         var contactAnchor = Lang == "tr" ? "#iletisim" : "#contact-us";
-        <article id="@item.Id" class="k-card case-study-card overflow-hidden p-5 sm:p-8 lg:p-10">
-            <div class="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12">
-                <div class="@($"lg:col-span-6{(isEven ? " lg:order-2" : "")}")">
-                    <div class="overflow-hidden rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-subtle)]">
-                        <img src="@imgSrc"
-                             alt="@imgAlt"
-                             loading="lazy"
+
+        <details class="case" open id="@item.Id" data-project-card data-project-sector="@sectorKey">
+            <summary>
+                <span class="serial">@($"{index + 1:00}")</span>
+                <span class="client">@item.Client</span>
+                <strong>@item.Title</strong>
+                <Icon Name="plus" Class="expand" />
+            </summary>
+            <div class="case-inner">
+                <div class="case-art">
+                    @if (hasPhoto && !string.IsNullOrWhiteSpace(imgSrc))
+                    {
+                        <img loading="@(index == 0 ? "eager" : "lazy")"
                              decoding="async"
-                             width="720"
-                             height="460"
-                             class="aspect-[16/10] w-full object-cover transition-transform duration-300 hover:scale-[1.02]" />
-                    </div>
+                             src="@imgSrc"
+                             alt="@imgAlt"
+                             width="600"
+                             height="400" />
+                    }
+                    else
+                    {
+                        <Icon Name="@iconName" Class="case-symbol" />
+                        <strong>@metric</strong>
+                        @if (!string.IsNullOrWhiteSpace(metricSub))
+                        {
+                            <small>@metricSub</small>
+                        }
+                    }
                 </div>
-
-                <div class="@($"lg:col-span-6{(isEven ? " lg:order-1" : "")}")">
-                    <div class="project-meta-row">
-                        @if (!string.IsNullOrWhiteSpace(item.SectorLabel))
-                        {
-                            <span class="project-sector-pill">@item.SectorLabel</span>
-                        }
-                        <span class="project-category-pill">@item.CategoryBadge</span>
-                        @if (!string.IsNullOrWhiteSpace(item.ScaleMetric))
-                        {
-                            <span class="project-scale-pill">@item.ScaleMetric</span>
-                        }
-                        @if (!string.IsNullOrWhiteSpace(item.Status))
-                        {
-                            <span class="project-status-pill">@item.Status</span>
-                        }
-                    </div>
-
-                    <p class="mt-4 text-sm font-bold uppercase tracking-wider text-[var(--brand-sky)]">
-                        @item.Client
-                    </p>
-                    <h3 class="mt-1 text-2xl font-extrabold text-[var(--text-primary)] sm:text-3xl">
-                        @item.Title
-                    </h3>
-
-                    <p class="mt-4 text-base leading-relaxed text-[var(--text-secondary)]">
-                        @item.Description
-                    </p>
-
-                    <ul class="mt-6 grid grid-cols-1 gap-2.5 sm:grid-cols-2" role="list">
-                        @foreach (var feat in item.Features)
-                        {
-                            <li class="flex items-start gap-2 text-sm font-medium text-[var(--text-primary)]">
-                                <span class="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[var(--brand-amber-bg)] text-[var(--brand-amber-text)]">
-                                    <Icon Name="check" Class="h-3.5 w-3.5" />
-                                </span>
-                                <span>@feat</span>
-                            </li>
-                        }
-                    </ul>
-
-                    <div class="mt-8 flex flex-wrap items-center gap-3">
-                        <a href="@contactAnchor" class="k-btn-secondary !min-h-11 !px-5 !py-2.5 !text-sm">
-                            <span>@(Lang == "tr" ? "Benzer Proje İçin Görüşün" : "Discuss a Similar Project")</span>
-                            <Icon Name="arrow-right" Class="h-4 w-4" />
+                <div class="case-copy">
+                    <p class="section-label">@item.CategoryBadge</p>
+                    <p>@item.Description</p>
+                    @if (item.Features is { Count: > 0 })
+                    {
+                        <ul class="specs" role="list">
+                            @foreach (var feat in item.Features)
+                            {
+                                <li>@feat</li>
+                            }
+                        </ul>
+                    }
+                    @if (item.TechTags is { Count: > 0 })
+                    {
+                        <p class="tech">@string.Join(" · ", item.TechTags)</p>
+                    }
+                    <div class="launch-actions">
+                        <a class="k-btn-secondary" href="@contactAnchor">
+                            @(Lang == "tr" ? "Projenizi konuşalım" : "Discuss your project")
                         </a>
-                        @if (isExternal)
-                        {
-                            <a href="@item.Url"
-                               target="_blank"
-                               rel="noopener noreferrer nofollow"
-                               class="editorial-link !text-sm">
-                                <span>@item.CtaLabel</span>
-                                <Icon Name="external" Class="h-4 w-4" />
-                            </a>
-                        }
                     </div>
                 </div>
             </div>
-        </article>
+        </details>
     }
 </div>
 
@@ -89,5 +72,32 @@
     [Parameter, EditorRequired] public List<ProjectItem> Items { get; set; } = new();
     [Parameter] public bool UseHomeImages { get; set; }
     [Parameter] public string Lang { get; set; } = "tr";
-}
 
+    private static string GetProjectSector(ProjectItem project)
+    {
+        if (!string.IsNullOrWhiteSpace(project.Sector))
+        {
+            return project.Sector.Trim().ToLowerInvariant();
+        }
+
+        return project.Id is "tigem-bayi-otomasyon" or "abb-veri-toplama" or "sutopu-sys" or "tigem-at-ihale" or "tigem-damizlik-ihale"
+            ? "public"
+            : "enterprise";
+    }
+
+    private static bool HasUniqueProjectPhoto(ProjectItem project) =>
+        project.Id is not ("tarim-kredi-koopnet" or "tarim-kredi-koopbakkal" or "tigem-damizlik-ihale");
+
+    private static string GetProjectIcon(ProjectItem project) => project.Id switch
+    {
+        "tigem-bayi-otomasyon" => "network",
+        "tarim-kredi-koopnet" => "users",
+        "tarim-kredi-koopbakkal" => "shopping-bag",
+        "tigem-at-ihale" => "sparkles",
+        "tigem-damizlik-ihale" => "shield",
+        "abb-veri-toplama" => "database",
+        "sutopu-sys" => "award",
+        "cinigaz-kys" => "layers",
+        _ => "globe"
+    };
+}

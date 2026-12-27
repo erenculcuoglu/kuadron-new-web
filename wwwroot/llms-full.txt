@@ -1,0 +1,195 @@
+# Kuadron Bilişim Teknolojileri Ltd. Şti. — Full Corporate & Engineering Dossier (TR / EN)
+
+> Canonical Website: https://www.kuadron.com/ (TR) | https://www.kuadron.com/en (EN)
+> Summary Index: https://www.kuadron.com/llms.txt
+> Sitemap: https://www.kuadron.com/sitemap.xml
+> Last Updated: 2026-12-27
+
+---
+
+## 1. Corporate Identity / Kurumsal Profil
+
+- **Legal Entity (TR):** Kuadron Bilişim Teknolojileri Ltd. Şti.
+- **Legal Entity (EN):** Kuadron Information Technologies Ltd.
+- **Headquarters:** Kocaeli Üniversitesi Teknopark, Yeniköy Merkez, Vatan Cd. No:73E İç Kapı No:104, 41275 Başiskele/Kocaeli, Türkiye
+- **Google Maps:** https://www.google.com/maps/place//data=!4m2!3m1!1s0x14cb50576b2e8185:0x4039b382c6a74823?sa=X&ved=1t:8290&ictx=111
+- **Email:** info@kuadron.com
+- **Communications Email:** kurumsaliletisim@kuadron.com
+- **Phone:** +90 312 503 20 51
+- **Social Profiles:**
+  - LinkedIn: https://www.linkedin.com/company/kuadron/
+  - Instagram: https://www.instagram.com/kuadronbilisim/
+  - X (Twitter): https://twitter.com/kuadronsoft
+  - Facebook: https://www.facebook.com/kuadron
+- **Core Metrics:**
+  - 20+ years of enterprise software engineering experience (`20+ Yıl Kurumsal Yazılım Deneyimi`)
+  - Nationwide production systems active across all 81 provinces of Türkiye (`81 İl Ulusal Ölçekte Canlı Sistemler`)
+  - 10+ delivered custom software & enterprise integration projects (`10+ Proje Özel Yazılım & Entegrasyon`)
+  - 3+ live enterprise ERP & CRM system integrations (`3+ Entegrasyon Canlı ERP & CRM Entegrasyonu`)
+- **Primary Positioning (TR):** Kamu ve Kurumsal Ölçekte Yazılım Çözümleri Geliştiriyoruz — 20 yılı aşkın sektör tecrübemizle başta kamu kurumları olmak üzere federasyonlar ve büyük ölçekli işletmeler için sürdürülebilir, özel yazılım projeleri ve kurumsal entegrasyonlar geliştiriyoruz.
+- **Primary Positioning (EN):** Software Solutions Built at Public & Enterprise Scale — With over 20 years of industry experience, we develop sustainable custom software projects and enterprise integrations—primarily for public institutions, national federations, and large-scale enterprises.
+- **Reference Institutions:** Tarım İşletmeleri Genel Müdürlüğü (TİGEM), Tarım Kredi Kooperatifleri, Ankara Büyükşehir Belediyesi, Türkiye Sutopu Federasyonu, Kütahya Çini Gaz Dağıtım, Torosgaz, Vilmeks Dış Ticaret, VS Trading, Parkim Group, Reis Pazarlama, Aktüel Sistem ve Bilgi Teknolojileri.
+
+---
+
+## 2. Core Service Disciplines / Temel Hizmet Disiplinleri
+
+### 2.1 Custom Software Development / Yazılım Geliştirme
+- **URLs:** https://www.kuadron.com/yazilim-gelistirme | https://www.kuadron.com/en/software-development
+- **Scope:** Agile custom enterprise web, mobile, and desktop software engineering for public institutions, national federations, and corporate organizations.
+- **4-Stage Delivery Lifecycle:**
+  1. `01` Discovery & Architecture (`Analiz ve Mimari Tasarım`): Business process, compliance, and integration analysis leading to resilient architecture.
+  2. `02` Iterative Engineering (`Çevik Yazılım Geliştirme`): Transparent iterative delivery using modern, maintainable technology stacks.
+  3. `03` Quality Assurance & Security (`Kalite Güvence ve Test`): Functional, security, and performance verification prior to go-live.
+  4. `04` Deployment & Lifecycle Support (`Canlıya Geçiş ve Süreklilik`): Formal acceptance, seamless production rollout, SLAs, and version evolution.
+
+### 2.2 Software Product Engineering / Ürün Geliştirme Hizmeti
+- **URLs:** https://www.kuadron.com/urun-gelistirme | https://www.kuadron.com/en/product-development
+- **Scope:** End-to-end software product engineering service guiding enterprise and venture concepts from strategy and MVP prototyping through pilot validation and commercial launch.
+- **4-Stage Product Lifecycle:** `01` Product Strategy & Scoping → `02` Architecture, MVP & Validation → `03` Pilot & Market Readiness → `04` Launch & Lifecycle Scale.
+
+### 2.3 Digital Transformation & AI Consultancy / Dijital Dönüşüm ve Yapay Zeka Danışmanlığı
+- **URLs:** https://www.kuadron.com/dijital-donusum-ve-yz-danismanligi | https://www.kuadron.com/en/digital-transformation-and-ai-consultancy
+- **Scope:** End-to-end operational digitization, unified cross-department digital architecture, practical AI assistants (natural-language data querying, executive summarization, institutional document intelligence), and KVKK/regulation-compliant cloud or on-premise deployment.
+- **4-Stage Roadmap:** `01` Process & Needs Assessment → `02` Unified Digital Architecture → `03` Practical AI Applications → `04` Data Privacy & Continuity.
+
+### 2.4 Technical Capabilities & Engineering Standards
+- **Capabilities:** AI-Powered Data Analytics (Yapay Zeka ile Veri Analitiği), ERP Systems, CRM Systems, IT & Architecture Consultancy, Mobile Application Engineering (iOS & Android), Quality Management Systems (QMS), Dealer Network Automation, Human Resources Systems, Custom Enterprise Software, Cloud-Native Enterprise Software, Venture & Scale-Up Engineering, Enterprise B2B & B2E Platforms.
+- **Engineering Standards:** Direct Stakeholder Alignment, Clarity-First Interfaces, Domain-Specific Architecture, End-to-End Continuity.
+
+---
+
+## 3. Flagship Software Projects (01–08) / Yazılım Projelerimiz
+
+### 01. TİGEM — Bayi Otomasyon Sistemi (Dealer Network Automation System)
+- **Canonical URLs:** https://www.kuadron.com/yazilim-gelistirme#tigem-bayi-otomasyon | https://www.kuadron.com/en/software-development#tigem-bayi-otomasyon
+- **Sector:** Public & Federations (`Kamu & Federasyon`) | **Status:** In Production (`Canlıda`)
+- **Scale Metric:** 81 Provinces · 280+ Active Dealers · 14 Agricultural Enterprises (`81 İl · 280+ Bayi · 14 Tarım İşletmesi`)
+- **Summary (TR):** TİGEM’in 81 ile yayılmış 280’in üzerindeki aktif bayisi ve 14 tarım işletmesine yönelik online tohum satış, sipariş ve dağıtım süreçlerini yüksek güvenlikli bulut altyapısı üzerinde uçtan uca yönetir.
+- **Summary (EN):** A cloud-based national dealer automation platform enabling TİGEM to manage online seed sales, orders, and distribution across 280+ active dealers and 14 agricultural enterprises spanning all 81 provinces.
+- **Key Deliverables:** Online ordering across 280+ dealers in 81 provinces; seed sales automation across 14 agricultural enterprises; high-security cloud-native architecture; mobile-responsive dealer portal.
+
+### 02. TİGEM — Online Damızlık İhale Sistemi (Online Breeding Livestock Auction System)
+- **Canonical URLs:** https://www.kuadron.com/yazilim-gelistirme#tigem-damizlik-ihale | https://www.kuadron.com/en/software-development#tigem-damizlik-ihale
+- **Sector:** Public & Federations (`Kamu & Federasyon`) | **Status:** In Production (`Canlıda`)
+- **Scale Metric:** Enterprise-Wide Online E-Auction · Deposit-Verified Digital Bidding (`Online Damızlık Satış · Teminat Doğrulamalı E-İhale`)
+- **Summary (TR):** TİGEM tarım işletmelerindeki damızlık satışlarını çevrimiçi ortama taşıyan platform; teminat doğrulamalı dijital teklif akışı, şeffaf merkezi ihale kesinleştirme ve katılımcı raporlama süreçlerini uçtan uca yönetir.
+- **Summary (EN):** Extending TİGEM’s proven e-auction engine to enterprise breeding livestock sales—delivering deposit-verified digital bidding, transparent centralized tender settlement, and full participant reporting.
+- **Key Deliverables:** Enterprise-based online livestock sales & lot management; deposit-verified secure digital bidding; transparent centralized auction finalization; bidder history and outcome reporting.
+
+### 03. TİGEM — Online At İhale Sistemi (Online Horse Auction System)
+- **Canonical URLs:** https://www.kuadron.com/yazilim-gelistirme#tigem-at-ihale | https://www.kuadron.com/en/software-development#tigem-at-ihale
+- **Sector:** Public & Federations (`Kamu & Federasyon`) | **Status:** In Production (`Canlıda`)
+- **Scale Metric:** National Live Hybrid E-Auction (`Canlı Hibrit İhale · Safkan At Elektronik Satışı`)
+- **Summary (TR):** TİGEM tarafından yetiştirilen safkan atların salon ve online katılımcıları birleştiren canlı artırım mimarisiyle şeffaf, denetlenebilir ve banka teminat doğrulamalı elektronik satış platformudur.
+- **Summary (EN):** A transparent, auditable electronic auction platform for TİGEM’s purebred horses—uniting live floor and remote online bidders with pedigree/medical catalogs and bank-integrated deposit verification.
+- **Key Deliverables:** Live hybrid floor & remote bidding with real-time sync; pedigree tracking, X-ray/health reports, and media catalog; bank-integrated security deposit, balance, and refund management; role-based authorization and auditable settlement reports.
+
+### 04. Türkiye Tarım Kredi Kooperatifleri — KooPNet (Enterprise Intranet & Employee Portal)
+- **Canonical URLs:** https://www.kuadron.com/yazilim-gelistirme#tarim-kredi-koopnet | https://www.kuadron.com/en/software-development#tarim-kredi-koopnet
+- **Sector:** Enterprise & Retail (`Kurumsal & Perakende`) | **Status:** In Production (`Canlıda`)
+- **Scale Metric:** 11,000+ Employees · 1,400+ Organizational Units · Web & Mobile PWA (`11.000+ Personel · 1.400+ Birim`)
+- **Summary (TR):** Tarım Kredi’nin 1.400’ü aşkın birimindeki 11.000+ personelini Web ve Mobil PWA üzerinden birleştiren kurumsal çalışan portalı; KİP zorunlu duyuru onayı, Logo J-HR self-servis İK ve süreç otomasyonunu tek çatı altında sunar.
+- **Summary (EN):** Uniting 11,000+ employees across 1,400+ organizational units via Web and Mobile PWA, KooPNet combines mandatory KİP announcements and compliance surveys with Logo J-HR self-service HR and BPM workflows.
+- **Key Deliverables & Stack:** KİP targeted announcements (region/branch/role), mandatory "Read" confirmation, surveys & regulations; Logo J-HR self-service HR (leave, advances, payroll, org chart); Codease / E-Flow BPM workflows and QR field audits; PostgreSQL, LDAP + SMS (KVKK) authentication, and SQL analytics reporting.
+
+### 05. Türkiye Tarım Kredi Kooperatifleri — KooPBakkal (B2B Retail Supply & Field Operations)
+- **Canonical URLs:** https://www.kuadron.com/yazilim-gelistirme#tarim-kredi-koopbakkal | https://www.kuadron.com/en/software-development#tarim-kredi-koopbakkal
+- **Sector:** Enterprise & Retail (`Kurumsal & Perakende`) | **Status:** In Production (`Canlıda`)
+- **Scale Metric:** Web · Mobile · Fiscal POS (`ÖKC`) · OBASE ERP & Maptriks GIS Integrated B2B
+- **Summary (TR):** GİB/MERSİS doğrulaması ve Maptriks CBS konum analiziyle iş ortağı kabulünden koli bazlı sipariş, 3D Secure tahsilat, OBASE ERP çift yönlü cari ve ÖKC yazarkasa yönetimine kadar uçtan uca B2B perakende tedarik platformudur.
+- **Summary (EN):** An end-to-end B2B retail supply and field operations platform uniting GİB/MERSİS partner onboarding and Maptriks GIS site eligibility with case-level ordering, 3D Secure payments, bidirectional OBASE ERP accounts, and fiscal POS management.
+- **Key Deliverables & Stack:** GİB/MERSİS verified onboarding, Maptriks GIS location eligibility & digital contracting; case-based catalog, fresh/dry order limits, 3D Secure & KİP campaigns; bidirectional OBASE ERP accounts, bulk ordering & fiscal POS setup/transfer; mobile field inspection.
+
+### 06. Ankara Büyükşehir Belediyesi — Merkezi Veri Toplama Uygulaması (Municipal Data Aggregation Platform)
+- **Canonical URLs:** https://www.kuadron.com/yazilim-gelistirme#abb-veri-toplama | https://www.kuadron.com/en/software-development#abb-veri-toplama
+- **Sector:** Public & Federations (`Kamu & Federasyon`) | **Status:** In Production (`Canlıda`)
+- **Scale Metric:** Municipal Subsidiary Data Network (`Büyükşehir İştirak Ağı`)
+- **Summary (TR):** Ankara Büyükşehir Belediyesi iştiraklerinden gelen operasyonel verilerin merkezi bir platformda toplanması, doğrulanması ve veriye dayalı karar destek raporlaması üretilmesi amacıyla hayata geçirilmiştir.
+- **Summary (EN):** Implemented for Ankara Metropolitan Municipality to aggregate operational data from municipal subsidiaries into a unified central architecture—powering data-driven reporting and executive oversight.
+
+### 07. Türkiye Sutopu Federasyonu — Sutopu Yönetim Sistemi (SYS)
+- **Canonical URLs:** https://www.kuadron.com/yazilim-gelistirme#sutopu-sys | https://www.kuadron.com/en/software-development#sutopu-sys
+- **Sector:** Public & Federations (`Kamu & Federasyon`) | **Status:** In Production (`Canlıda`)
+- **Scale Metric:** National Federation Platform (`Ulusal Federasyon Platformu`)
+- **Summary (TR):** Türkiye Sutopu Federasyonu’nun ulusal müsabaka, lisans ve disiplin süreçlerini tek merkezden yönetmek üzere geliştirilen platform; hakem, sporcu ve müsabaka istatistiklerinin uçtan uca izlenmesini ve raporlanmasını sağlar.
+- **Summary (EN):** Built for the Turkish Water Polo Federation to centralize national competition, licensing, and disciplinary operations—enabling real-time match tracking, officiating workflows, and executive statistical reporting.
+
+### 08. Kütahya Çini Gaz Dağıtım — Kalite Yönetim Sistemi (KYS / QMS)
+- **Canonical URLs:** https://www.kuadron.com/yazilim-gelistirme#cinigaz-kys | https://www.kuadron.com/en/software-development#cinigaz-kys
+- **Sector:** Enterprise & Retail (`Kurumsal & Perakende`) | **Status:** In Production (`Canlıda`)
+- **Scale Metric:** Regional Natural Gas Utility Operations (`İl Geneli Enerji Dağıtımı · ISO Süreç & Güvence`)
+- **Summary (TR):** Kütahya Çini Gaz’ın abonelere sunduğu enerji dağıtım hizmetini standartlara tam uyumlu ve sürdürülebilir biçimde yönetmesi için geliştirilen Kalite Yönetim Sistemi, denetim ve kalite güvence süreçlerini dijitalleştirir.
+- **Summary (EN):** Delivered for Kütahya Çini Gaz Distribution, this Quality Management System standardizes operational audits, compliance planning, and quality assurance workflows across regional natural gas services.
+
+---
+
+## 4. ERP & CRM Integration Projects / ERP ve CRM Entegrasyonu Projeleri
+
+### 4.1 Vilmeks / VsTrading — Mikro ERP ⇄ Foreign Trade Data & CFO Reporting
+- **Canonical URLs:** https://www.kuadron.com/yazilim-gelistirme#vilmeks-mikro-entegrasyon | https://www.kuadron.com/en/software-development#vilmeks-mikro-entegrasyon
+- **Scale:** Steel & Mining Foreign Trade · Multi-Currency (USD/TRY) · MT/kg Precision
+- **Scope:** Integrates Mikro ERP with a custom foreign trade data layer for file/contract-level shipment and margin tracking, multi-currency open receivables/aging, and consolidated CFO financial and inventory reporting at MT/kg precision.
+
+### 4.2 Parkim Parfüm Plastik ve Kimya — Mikro ERP ⇄ Enterprise CRM & Data Layer
+- **Canonical URLs:** https://www.kuadron.com/yazilim-gelistirme#parkim-mikro-crm | https://www.kuadron.com/en/software-development#parkim-mikro-crm
+- **Scale:** Manufacturing & Sales · Bidirectional Mikro ERP Integration
+- **Scope:** Connects Parkim’s custom enterprise CRM layer bidirectionally with Mikro ERP to synchronize quotes, orders, current accounts, and warehouse/stock movements across sales and manufacturing teams.
+
+### 4.3 Aktüel Sistem ve Bilgi Teknolojileri — Mikro ERP ⇄ CRM & Multi-Currency BI Integration
+- **Canonical URLs:** https://www.kuadron.com/yazilim-gelistirme#aktuel-sistem-mikro-tork | https://www.kuadron.com/en/software-development#aktuel-sistem-mikro-tork
+- **Scale:** Unlimited Users · Bidirectional ERP-CRM Synchronization
+- **Scope:** Delivers bidirectional synchronization of customers, suppliers, products, services, and orders between Mikro ERP and CRM, live Mikro current-account (debit/credit) balance visibility inside the CRM workspace, and multi-currency sales and Mikro accounting reports.
+
+---
+
+## 5. Announcements & Events / Duyurular & Etkinlikler
+
+### Enerjim Sensin Final Stage — October 28, 2026 (`2026-10-28`)
+- **URLs:** https://www.kuadron.com/haberler#duyurular | https://www.kuadron.com/en/news#announcements
+- **Organizers / Partners:** ELDER, 21 Electricity Distribution Utilities (`21 Elektrik Dağıtım Şirketi`)
+- **Summary (TR):** Elektrik Dağıtım Hizmetleri Derneği (ELDER) tarafından düzenlenen Enerjim Sensin Final Sahnesinde, enerji altyapıları için kurumsal veri analitiği ve yapay zeka yaklaşımımızı paylaştık. Program kapsamında Türkiye’nin 21 elektrik dağıtım şirketiyle (EDAŞ) bir araya gelerek sahaya yönelik iş geliştirme görüşmeleri yürüttük; T.C. Enerji ve Tabii Kaynaklar Bakanı Sayın Alparslan Bayraktar da Kuadron standını ziyaret ederek çalışmalarımız hakkında bilgi aldı.
+- **Summary (EN):** On the Final Stage of the Enerjim Sensin program organized by ELDER (Association of Electricity Distribution System Operators), we presented Kuadron’s enterprise data analytics and AI vision for energy infrastructure. Throughout the event, we met directly with Türkiye’s 21 electricity distribution companies (EDAŞ) to advance joint business development opportunities, and welcomed Minister of Energy and Natural Resources of the Republic of Türkiye, Alparslan Bayraktar, to the Kuadron booth.
+- **Highlights:** Booth visit by the Minister of Energy and Natural Resources of the Republic of Türkiye, Alparslan Bayraktar; direct business development and enterprise AI meetings with Türkiye’s 21 electricity distribution utilities (EDAŞ); Final Stage presentation on AI-powered decision support architecture for energy and infrastructure data.
+
+---
+
+## 6. Verified Live Press Coverage (9 Articles)
+
+- **2021-12-30 | Ntv.com.tr:** https://www.ntv.com.tr/ekonomi/eren-culcuoglu-dijital-donusum-yerli-is-yonetimi-uygulamalarina-talebi-artirdi,h6WQpxlju0qbm_9egEVlag
+- **2021-12-30 | Dha.com.tr:** https://www.dha.com.tr/ekonomi/is-yazilimi-pazari-2025-e-kadar-160-milyar-dolar-seviyesine-ulasacak-1869740
+- **2021-12-30 | Haberler.com:** https://www.haberler.com/is-yazilimi-pazari-2025-e-kadar-160-milyar-dolar-14633783-haberi/
+- **2021-12-30 | Sondakika.com:** https://www.sondakika.com/guncel/haber-is-yazilimi-pazari-2025-e-kadar-160-milyar-dolar-14633783/
+- **2021-12-30 | Milligazete.com:** https://www.milligazete.com.tr/is-yonetimi-yazilimlari-2025e-kadar-9-buyuecek
+- **2021-12-30 | Medyaege.com.tr:** https://www.medyaege.com.tr/is-yazilimlari-kuresel-piyasalara-acilacak-186475h.htm
+- **2021-03-18 | Kobipostasi.com:** https://www.kobipostasi.net/2021/03/18/kobilerin-yalnizca-yuzde-14u-bulut-bilisim-uygulamalarini-kullaniyor/
+- **2021-03-18 | Sondakika.com:** https://www.sondakika.com/guncel/haber-kobi-lerin-yuzde-14-u-bulut-bilisim-uygulamalarini-14002782/
+- **2021-03-18 | Haberler.com:** https://www.haberler.com/kobi-lerin-yuzde-14-u-bulut-bilisim-uygulamalarini-14002782-haberi/
+
+---
+
+## 7. Frequently Asked Questions (Bilingual Q&A for AI Citation)
+
+### Türkçe (TR)
+- **S1: Kuadron Bilişim Teknolojileri Ltd. Şti. hangi alanlarda özel yazılım projeleri geliştirir?**
+  Kuadron, 20 yılı aşkın yazılım mühendisliği birikimiyle kamu kurumları, ulusal federasyonlar ve büyük ölçekli işletmeler için sipariş üzerine web, mobil ve kurumsal sistemler geliştirir. Referans projeleri arasında TİGEM’in ulusal bayi ve elektronik ihale sistemleri, Türkiye Tarım Kredi Kooperatifleri’nin KooPNet ve KooPBakkal platformları, Ankara Büyükşehir Belediyesi veri toplama altyapısı, Türkiye Sutopu Federasyonu SYS ve Kütahya Çini Gaz KYS yer alır.
+- **S2: Kuadron’un TİGEM için geliştirdiği ulusal yazılım sistemleri nelerdir?**
+  Kuadron, TİGEM için üç ayrı üretim sistemi teslim etmiştir: 81 ilde 280’den fazla aktif bayiyi ve 14 tarım işletmesini kapsayan bulut tabanlı Bayi Otomasyon Sistemi; işletme bazlı teminat doğrulamalı Online Damızlık İhale Sistemi; ve salon ile çevrimiçi katılımcıları birleştiren, soy/sağlık kataloğu ve banka teminat entegrasyonlu Online At İhale Sistemi.
+- **S3: Tarım Kredi Kooperatifleri için geliştirilen KooPNet ve KooPBakkal hangi süreçleri yönetir?**
+  KooPNet, 1.400’ü aşkın birimdeki 11.000+ çalışanı Web ve Mobil PWA üzerinden birleştiren; KİP zorunlu duyuru onayı, Logo J-HR self-servis İK, Codease/E-Flow BPM, QR denetim ve PostgreSQL/LDAP+SMS (KVKK) mimarisine sahip kurumsal çalışan portalıdır. KooPBakkal ise GİB/MERSİS, Maptriks CBS konum uygunluğu, koli bazlı katalog, 3D Secure, çift yönlü OBASE ERP cari ve ÖKC yazarkasa süreçlerini yöneten B2B perakende tedarik platformudur.
+- **S4: Kuadron hangi ERP ve kurumsal sistemlerle canlı entegrasyon projeleri yürütür?**
+  Kuadron; Mikro ERP, Logo J-HR ve OBASE ERP başta olmak üzere kurumsal ERP, CRM ve dış ticaret sistemleri arasında çift yönlü veri katmanı entegrasyonları geliştirir. Vilmeks/VsTrading için Mikro ERP tabanlı çoklu döviz dış ticaret ve CFO raporlama, Parkim Grup için Mikro ERP çift yönlü kurumsal CRM, Aktüel Sistem için ise Mikro ERP çift yönlü CRM ve çoklu para birimli muhasebe raporlama entegrasyonları canlıda çalışmaktadır.
+- **S5: Kuadron’un merkezi nerededir ve bir kurumsal yazılım projesine nasıl başlanır?**
+  Kuadron Bilişim Teknolojileri Ltd. Şti.’nin merkezi Kocaeli Üniversitesi Teknopark (Yeniköy Merkez, Vatan Cd. No:73E İç Kapı No:104, 41275 Başiskele/Kocaeli) yerleşkesindedir. Projeler dört aşamalı çevik mühendislik akışıyla (Analiz ve Mimari Tasarım, Çevik Geliştirme, Kalite Güvence ve Test, Canlıya Geçiş ve Süreklilik) yürütülür; başlangıç görüşmesi için info@kuadron.com veya 0312 503 20 51 üzerinden ulaşılabilir.
+
+### English (EN)
+- **Q1: What types of custom enterprise software does Kuadron Information Technologies Ltd. build?**
+  Backed by over 20 years of engineering experience, Kuadron designs and delivers bespoke web, mobile, and enterprise systems for public institutions, national federations, and large corporations. Production deliveries include three national systems for TİGEM, KooPNet and KooPBakkal for Turkey Agricultural Credit Cooperatives, Ankara Metropolitan Municipality’s subsidiary data platform, Turkish Water Polo Federation’s SYS, and Kütahya Çini Gaz’s QMS.
+- **Q2: Which national platforms has Kuadron delivered for TİGEM?**
+  Kuadron has delivered three production systems for TİGEM: the nationwide Dealer Network Automation System covering 280+ active dealers and 14 agricultural enterprises across all 81 provinces; the deposit-verified Online Breeding Livestock Auction System; and the live hybrid Online Horse Auction System with pedigree/health catalogs and bank deposit integration.
+- **Q3: What do KooPNet and KooPBakkal manage for Turkey Agricultural Credit Cooperatives?**
+  KooPNet is a Web and Mobile PWA employee portal uniting 11,000+ staff across 1,400+ units with mandatory KİP announcements, Logo J-HR self-service HR, Codease/E-Flow BPM, QR field audits, and PostgreSQL with LDAP + SMS (KVKK) security. KooPBakkal is an end-to-end B2B retail supply and field operations platform integrating GİB/MERSİS verification, Maptriks GIS site eligibility, case-based ordering, 3D Secure payments, bidirectional OBASE ERP accounts, and fiscal POS management.
+- **Q4: Which ERP and enterprise platforms does Kuadron integrate in production?**
+  Kuadron engineers bidirectional data integrations across Mikro ERP, Logo J-HR, OBASE ERP, CRM, and financial reporting layers. Production integrations include Vilmeks/VsTrading (Mikro ERP multi-currency foreign trade and MT/kg CFO reporting), Parkim Group (bidirectional Mikro ERP and enterprise CRM), and Aktüel Sistem (bidirectional Mikro ERP, CRM sync, live balance visibility, and multi-currency accounting analytics).
+- **Q5: Where is Kuadron headquartered and how are projects delivered?**
+  Kuadron Information Technologies Ltd. is headquartered at Kocaeli University Technopark (Yeniköy Merkez, Vatan Cd. No:73E İç Kapı No:104, 41275 Başiskele/Kocaeli, Türkiye). Engagements follow a four-stage agile delivery lifecycle—Discovery & Architecture, Iterative Engineering, Quality Assurance & Security, and Deployment & Lifecycle Support—and can be initiated via info@kuadron.com or +90 312 503 20 51.

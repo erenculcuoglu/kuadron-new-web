@@ -1,21 +1,18 @@
 {
   "company": {
-    "legalNameTR": "Kuadron Bilişim Teknolojileri A.Ş.",
-    "legalNameEN": "Kuadron Information Technologies Inc.",
+    "legalNameTR": "Kuadron Bilişim Teknolojileri Ltd. Şti.",
+    "legalNameEN": "Kuadron Information Technologies Ltd.",
     "addressLines": [
-      "OSTİM OSB MAH. 100.YIL BLV. NO: 55 E",
-      "İÇ KAPI NO: 32",
-      "YENİMAHALLE / ANKARA"
+      "Kocaeli Üniversitesi Teknopark",
+      "Yeniköy Merkez, Vatan Cd. No:73E İç Kapı No:104",
+      "41275 Başiskele/Kocaeli"
     ],
     "email": "info@kuadron.com",
     "channelEmail": "kanal@kuadron.com",
     "commsEmail": "kurumsaliletisim@kuadron.com",
     "phoneDisplay": "0312 503 20 51",
     "phoneHref": "tel:+903125032051",
-    "mapsUrl": "https://g.page/Kuadron?share",
-    "jotform": {
-      "franchise": "https://form.jotform.com/212274364202951"
-    },
+    "mapsUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x14cb50576b2e8185:0x4039b382c6a74823?sa=X&ved=1t:8290&ictx=111",
     "social": [
       {
         "name": "LinkedIn",
@@ -38,8 +35,8 @@
         "icon": "facebook"
       }
     ],
-    "campusLabelTR": "OSTİM Teknopark • Ankara",
-    "campusLabelEN": "OSTİM Technopark • Ankara, Türkiye"
+    "campusLabelTR": "Kocaeli Üniversitesi Teknopark",
+    "campusLabelEN": "Kocaeli University Technopark"
   },
   "routes": [
     {
@@ -49,10 +46,6 @@
     {
       "tr": "/hakkimizda",
       "en": "/en/about-us"
-    },
-    {
-      "tr": "/bayilik",
-      "en": "/en/franchising"
     },
     {
       "tr": "/haberler",
@@ -86,14 +79,9 @@
             "desc": "Değerlerimiz, mühendislik kültürümüz ve kurumsal vizyonumuz"
           },
           {
-            "label": "Bayilik",
-            "href": "/bayilik",
-            "desc": "Reportql ve TORK kurumsal yazılım iş ortaklığı ekosistemine katılın"
-          },
-          {
             "label": "Haberler",
             "href": "/haberler",
-            "desc": "Basında Kuadron, röportajlar ve sektörel yansımalar"
+            "desc": "Duyurular, etkinlik sahneleri ve basında Kuadron arşivi"
           }
         ],
         "servicesLabel": "Hizmetlerimiz",
@@ -101,12 +89,12 @@
           {
             "label": "Yazılım Geliştirme",
             "href": "/yazilim-gelistirme",
-            "desc": "Kamu ve özel sektöre özel yüksek güvenlikli web, mobil ve kurumsal sistemler"
+            "desc": "Özel yazılım projeleri ve kurumsal ERP/CRM veri entegrasyonları"
           },
           {
             "label": "Ürün Geliştirme",
             "href": "/urun-gelistirme",
-            "desc": "Fikirden ticarileştirmeye bulut tabanlı iş yönetimi ve SQL raporlama ürünleri"
+            "desc": "Fikirden ticarileştirmeye ölçeklenebilir SaaS, bulut ve kurumsal yazılım ürünleri"
           },
           {
             "label": "Dijital Dönüşüm ve YZ Danışmanlığı",
@@ -118,10 +106,6 @@
           {
             "label": "Projelerimiz",
             "href": "/#referanslar"
-          },
-          {
-            "label": "Ürünlerimiz",
-            "href": "/#urunler"
           }
         ],
         "ctaButton": "İletişime Geçin",
@@ -132,19 +116,19 @@
         "closeMenu": "Menüyü kapat"
       },
       "home": {
-        "metaTitle": "Kuadron | Kurumsal Yazılım Mühendisliği ve Bulut Ürünler",
-        "metaDescription": "Kuadron Bilişim Teknolojileri A.Ş.; kamu ve özel sektör için yüksek ölçekli yazılım projeleri ile Reportql ve TORK yazılım ürünlerini geliştirir.",
+        "metaTitle": "Kuadron | Kurumsal Yazılım Geliştirme ve Entegrasyon",
+        "metaDescription": "Kuadron Bilişim Teknolojileri Ltd. Şti.; kamu ve özel sektör için özel yazılım projeleri, kurumsal ERP/CRM entegrasyonları ve yapay zeka danışmanlığı sunar.",
         "heroEyebrow": "",
         "heroTitleLine1": "Kamu ve Kurumsal Ölçekte",
-        "heroTitleHighlight": "Güvenilir Yazılım Çözümleri",
-        "heroSubtitle": "20 yılı aşkın iş yazılımları birikimimizle kamu kurumları, ulusal federasyonlar ve büyük ölçekli işletmeler için sürdürülebilir yazılım projeleri ve bulut ürünler geliştiriyoruz.",
+        "heroTitleHighlight": "Yazılım Çözümleri Geliştiriyoruz",
+        "heroSubtitle": "20 yılı aşkın sektör tecrübemizle başta kamu kurumları olmak üzere federasyonlar ve büyük ölçekli işletmeler için sürdürülebilir, özel yazılım projeleri ve kurumsal entegrasyonlar geliştiriyoruz.",
         "heroPrimaryCtaLabel": "Projelerimizi İnceleyin",
         "heroPrimaryCtaHref": "#referanslar",
         "heroSecondaryCtaLabel": "Projenizi Konuşalım",
         "heroSecondaryCtaHref": "#iletisim",
         "heroProofEyebrow": "",
         "heroProofFooter": "",
-        "trustStripLabel": "Kamu ve Kurumsal Referans Kurumlarımız",
+        "trustStripLabel": "Referanslarımız",
         "stats": [
           {
             "value": "20+ Yıl",
@@ -156,18 +140,23 @@
           },
           {
             "value": "10+ Proje",
-            "label": "Kamu ve Özel Sektör Teslimatı"
+            "label": "Özel Yazılım & Entegrasyon"
           },
           {
-            "value": "2 Ürün",
-            "label": "Tescilli Yazılım Ürünü"
+            "value": "3+ Entegrasyon",
+            "label": "Canlı ERP & CRM Entegrasyonu"
           }
         ],
         "capabilitiesAnchor": "yetkinlikler",
         "servicesEyebrow": "Mühendislik Yetkinliklerimiz",
         "servicesTitle": "Kurumsal Yazılım, Ürün ve Dijital Dönüşüm Disiplinlerimiz",
-        "servicesDescription": "Ankara merkezli mühendislik ekibimiz; kamu ve özel sektör kurumları için uçtan uca yazılım mimarisi, bulut ürün geliştirme ve yapay zeka destekli dijital dönüşüm sunar.",
+        "servicesDescription": "Kocaeli merkezli mühendislik ekibimiz; kamu ve özel sektör kurumları için uçtan uca yazılım mimarisi, bulut ürün geliştirme ve yapay zeka destekli dijital dönüşüm sunar.",
         "serviceList": [
+          {
+            "title": "Yapay Zeka ile Veri Analitiği",
+            "icon": "sparkles",
+            "category": "Yapay Zeka & Analitik"
+          },
           {
             "title": "ERP Yazılım",
             "icon": "layers",
@@ -209,7 +198,7 @@
             "category": "Terzi İşi Mimari"
           },
           {
-            "title": "Bulut Tabanlı Yazılımlar (Bayilik Anlaşmaları)",
+            "title": "Bulut Tabanlı Kurumsal Yazılımlar",
             "icon": "cloud",
             "category": "SaaS & PaaS"
           },
@@ -250,15 +239,23 @@
           }
         ],
         "projectsAnchor": "referanslar",
-        "projectsEyebrow": "Referans Projelerimiz",
-        "projectsTitle": "Kamu ve Özel Sektörde Ölçeklenebilir Kurumsal Sistemler",
-        "projectsSubtitle": "Ulusal federasyonlardan 81 ile yayılan kamu ve kurumsal ağlara kadar yüksek güvenlikli, kesintisiz çalışan dijital altyapılar tasarlayıp teslim ediyoruz.",
+        "projectsEyebrow": "Yazılım Projelerimiz",
+        "projectsTitle": "Yazılım Projelerimiz",
+        "projectsSubtitle": "TİGEM’in ulusal ihale ve bayi ağından Tarım Kredi’nin KooPNet ve KooPBakkal platformlarına kadar kurumlara özel mimariyle tasarlanıp canlıya alınan sistemler.",
         "viewAllProjectsLabel": "Tüm Projeleri ve Sürecimizi İncele",
         "viewAllProjectsHref": "/yazilim-gelistirme",
+        "integrationsAnchor": "entegrasyonlar",
+        "integrationsEyebrow": "Kurumsal Entegrasyonlar",
+        "integrationsTitle": "ERP ve CRM Entegrasyonu Projeleri",
+        "integrationsSubtitle": "Yazılım geliştirme projelerimizden ayrı olarak, kurumların mevcut ERP, muhasebe ve ticari sistemlerini tek veri katmanında birleştiren entegrasyon çözümleri sunuyoruz.",
+        "announcementsAnchor": "duyurular",
+        "announcementsEyebrow": "Güncel",
+        "announcementsTitle": "Haberler & Duyurular",
+        "announcementsSubtitle": "Sektörel etkinlikler, kurumsal duyurularımız ve ulusal basın yansımalarımız.",
         "productsAnchor": "urunler",
         "productsEyebrow": "Ürünlerimiz",
         "productsTitle": "Kendi Ar-Ge Gücümüzle Geliştirdiğimiz Yazılım Ürünleri",
-        "productsSubtitle": "Kurumsal proje deneyimimizden doğan, veri raporlama ve iş yönetimi süreçlerini sadeleştiren iki tescilli yazılım ürünümüz: Reportql ve TORK.",
+        "productsSubtitle": "Kurumsal mühendislik deneyimimizden doğan ölçeklenebilir bulut ve veri platformları.",
         "viewAllProductsLabel": "Ürün Geliştirme Sürecimiz",
         "viewAllProductsHref": "/urun-gelistirme",
         "testimonialsEyebrow": "Müşteri Görüşleri",
@@ -269,12 +266,12 @@
           "id": "tigem-bayi-otomasyon",
           "client": "TİGEM",
           "title": "Bayi Otomasyon Sistemi",
-          "description": "TİGEM’in 81 ile yayılmış 280’in üzerindeki bayi ve 14 tarım işletmesine yönelik tohum satış, sipariş ve dağıtım operasyonlarını bulut ortamında yüksek güvenlikle yöneten ulusal bayi otomasyon platformudur.",
+          "description": "TİGEM’in 81 ile yayılmış 280’in üzerindeki aktif bayisi ve 14 tarım işletmesine yönelik online tohum satış, sipariş ve dağıtım süreçlerini yüksek güvenlikli bulut altyapısı üzerinde uçtan uca yönetir.",
           "features": [
-            "Bulut Tabanlı Mimari",
-            "Yüksek Güvenlik ve Yetkilendirme",
-            "Yalın Operasyon Arayüzü",
-            "Mobil Uyumlu Bayi Portalı"
+            "81 İlde 280+ Aktif Bayi Online Sipariş",
+            "14 Tarım İşletmesi Tohum Satış Otomasyonu",
+            "Bulut Tabanlı Yüksek Güvenlikli Altyapı",
+            "Mobil Uyumlu Yalın Bayi Portalı"
           ],
           "image": "/uploads/prj-bayi-otomaton-tigem-min.jpg",
           "homeImage": "/uploads/tigem-bayi-otomasyon.jpg",
@@ -286,30 +283,145 @@
           "sector": "public",
           "sectorLabel": "Kamu & Federasyon",
           "scaleMetric": "81 İl • 280+ Bayi • 14 İşletme",
-          "status": "Canlıda"
+          "status": "Canlıda",
+          "accentTheme": "indigo",
+          "highlightMetric": "81 İl · 280+ Bayi",
+          "highlightSub": "14 Tarım İşletmesi · Tohum Satış Otomasyonu",
+          "techTags": [
+            "Bulut Mimari",
+            "B2B Bayi Portalı",
+            "Rol Yetkilendirme",
+            "Mobil Uyumlu"
+          ]
         },
         {
-          "id": "tarim-kredi-intranet",
-          "client": "Türkiye Tarım Kredi Kooperatifleri",
-          "title": "Kurumsal İntranet Platformu",
-          "description": "Türkiye genelinde 800 binden fazla iş ortağına ve yüzlerce hizmet noktasına sahip Tarım Kredi ekosistemi için geliştirilen kurumsal intranet platformu; kurum içi iletişim, İK süreçleri ve merkezi talep yönetimini tek çatı altında toplar.",
+          "id": "tigem-damizlik-ihale",
+          "client": "TİGEM",
+          "title": "Online Damızlık İhale Sistemi",
+          "description": "TİGEM tarım işletmelerindeki damızlık satışlarını çevrimiçi ortama taşıyan platform; teminat doğrulamalı dijital teklif akışı, şeffaf merkezi ihale kesinleştirme ve katılımcı raporlama süreçlerini uçtan uca yönetir.",
           "features": [
-            "Kullanıcı Yönetimi ve Rol Yetkilendirme",
-            "Kurumsal Duyuru ve Haber Modülü",
-            "İnsan Kaynakları Süreçleri Modülü",
-            "Merkezi Talep Yönetimi Modülü"
+            "İşletme Bazlı Online Damızlık Satış ve Lot Yönetimi",
+            "Teminat Doğrulamalı Güvenli Dijital Teklif Akışı",
+            "Şeffaf Merkezi İhale Kesinleştirme Süreçleri",
+            "Katılımcı, Teklif Geçmişi ve İhale Sonuç Raporlaması"
+          ],
+          "image": "/uploads/prj-at-ihale-sistemi-tigem-min.jpg",
+          "homeImage": "/uploads/prj-at-ihale-sistemi-tigem-min.jpg",
+          "imageAlt": "TİGEM tarım işletmeleri için teminat doğrulamalı online damızlık ihale sistemi",
+          "url": "https://www.tigem.gov.tr/",
+          "ctaLabel": "Kurum Web Sitesi",
+          "featuredOnHome": true,
+          "categoryBadge": "Ulusal Damızlık E-İhale",
+          "sector": "public",
+          "sectorLabel": "Kamu & Federasyon",
+          "scaleMetric": "İşletme Bazlı Ulusal E-İhale",
+          "status": "Canlıda",
+          "accentTheme": "emerald",
+          "highlightMetric": "Online Damızlık Satış",
+          "highlightSub": "Teminat Doğrulamalı E-İhale",
+          "techTags": [
+            "Online E-İhale",
+            "Teminat Doğrulama",
+            "Merkezi Kesinleştirme",
+            "Denetim Kaydı"
+          ]
+        },
+        {
+          "id": "tigem-at-ihale",
+          "client": "TİGEM",
+          "title": "Online At İhale Sistemi",
+          "description": "TİGEM tarafından yetiştirilen safkan atların salon ve online katılımcıları birleştiren canlı artırım mimarisiyle şeffaf, denetlenebilir ve banka teminat doğrulamalı elektronik satış platformudur.",
+          "features": [
+            "Canlı Artırım Hibrit Katılım ve Anlık Teklif Yansıtma",
+            "Soy Takibi, Röntgen/Sağlık Raporu ve Medya Kataloğu",
+            "Banka Entegrasyonlu Teminat, Bakiye ve İade Yönetimi",
+            "Rol Bazlı Yetkilendirme ve Denetlenebilir Sonuç Raporları"
+          ],
+          "image": "/uploads/prj-at-ihale-sistemi-tigem-min.jpg",
+          "homeImage": "/uploads/prj-at-ihale-sistemi-tigem-min.jpg",
+          "imageAlt": "TİGEM safkan at satışları için canlı hibrit online at ihale platformu",
+          "url": "https://www.tigem.gov.tr/",
+          "ctaLabel": "Kurum Web Sitesi",
+          "featuredOnHome": true,
+          "categoryBadge": "Canlı Hibrit E-İhale Platformu",
+          "sector": "public",
+          "sectorLabel": "Kamu & Federasyon",
+          "scaleMetric": "Ulusal Canlı Hibrit E-İhale",
+          "status": "Canlıda",
+          "accentTheme": "indigo",
+          "highlightMetric": "Canlı Hibrit İhale",
+          "highlightSub": "Safkan At Elektronik Satışı",
+          "techTags": [
+            "Hibrit Canlı İhale",
+            "Banka Teminat",
+            "Soy & Sağlık Kataloğu",
+            "Anlık Teklif"
+          ]
+        },
+        {
+          "id": "tarim-kredi-koopnet",
+          "client": "Türkiye Tarım Kredi Kooperatifleri",
+          "title": "KooPNet — Kurumsal İç İletişim ve Çalışan Portalı",
+          "description": "Tarım Kredi’nin 1.400’ü aşkın birimindeki 11.000+ personelini Web ve Mobil PWA üzerinden birleştiren kurumsal çalışan portalı; KİP zorunlu duyuru onayı, Logo J-HR self-servis İK ve süreç otomasyonunu tek çatı altında sunar.",
+          "features": [
+            "KİP: Bölge/Şube/Unvan Kırılımı, Zorunlu “Okudum” Onayı, Anket & Mevzuat",
+            "Logo J-HR Entegre Self-Servis İK (İzin, Avans, Bordro, Teşkilat Şeması)",
+            "Codease / E-Flow BPM İş Akışları ve QR Saha Denetimi",
+            "PostgreSQL, LDAP + SMS (KVKK) Kimlik Doğrulama & Kurumsal Raporlama"
           ],
           "image": "/uploads/tarim-kredi-kooperatifi.jpg",
           "homeImage": "/uploads/tarim-kredi-kooperatifi.jpg",
-          "imageAlt": "Türkiye Tarım Kredi Kooperatifleri 800 binden fazla iş ortağına yönelik kurumsal B2E intranet platformu",
+          "imageAlt": "Türkiye Tarım Kredi Kooperatifleri KooPNet kurumsal iç iletişim ve çalışan portalı",
           "url": "https://www.tarimkredi.org.tr/",
           "ctaLabel": "Kurum Web Sitesi",
           "featuredOnHome": true,
-          "categoryBadge": "Kurumsal İntranet & B2E",
+          "categoryBadge": "Kurumsal İç İletişim & İK Portalı",
           "sector": "enterprise",
-          "sectorLabel": "Kurumsal & Sanayi",
-          "scaleMetric": "800.000+ İş Ortağı Ağı",
-          "status": "Canlıda"
+          "sectorLabel": "Kurumsal & Perakende",
+          "scaleMetric": "11.000+ Personel • 1.400+ Birim",
+          "status": "Canlıda",
+          "accentTheme": "emerald",
+          "highlightMetric": "11.000+ Personel",
+          "highlightSub": "1.400+ Birim · Web & Mobil PWA",
+          "techTags": [
+            "Web & Mobil PWA",
+            "Logo J-HR",
+            "Codease / E-Flow BPM",
+            "PostgreSQL · LDAP",
+            "Kurumsal Raporlama"
+          ]
+        },
+        {
+          "id": "tarim-kredi-koopbakkal",
+          "client": "Türkiye Tarım Kredi Kooperatifleri",
+          "title": "KooPBakkal — B2B Perakende Tedarik ve Saha Operasyonu",
+          "description": "GİB/MERSİS doğrulaması ve Maptriks CBS konum analiziyle iş ortağı kabulünden koli bazlı sipariş, 3D Secure tahsilat, OBASE ERP çift yönlü cari ve ÖKC yazarkasa yönetimine kadar uçtan uca B2B perakende tedarik platformudur.",
+          "features": [
+            "GİB/MERSİS Doğrulamalı Başvuru, Maptriks CBS Konum Uygunluğu & Sözleşme",
+            "Koli Bazlı Katalog, Taze/Kuru Gıda Sipariş Limitleri, 3D Secure & KİP Kampanyaları",
+            "OBASE ERP Çift Yönlü Cari, Toplu Sipariş & ÖKC Yazarkasa Kurulum/Devir",
+            "Mobil Saha Denetim ve Operasyonel Performans Takibi"
+          ],
+          "image": "/uploads/tarim-kredi-kooperatifi.jpg",
+          "homeImage": "/uploads/tarim-kredi-kooperatifi.jpg",
+          "imageAlt": "Türkiye Tarım Kredi Kooperatifleri KooPBakkal B2B perakende tedarik ve saha operasyonu platformu",
+          "url": "https://www.tarimkredi.org.tr/",
+          "ctaLabel": "Kurum Web Sitesi",
+          "featuredOnHome": true,
+          "categoryBadge": "B2B Perakende & Saha Operasyonu",
+          "sector": "enterprise",
+          "sectorLabel": "Kurumsal & Perakende",
+          "scaleMetric": "B2B Perakende • OBASE ERP & ÖKC POS",
+          "status": "Canlıda",
+          "accentTheme": "sky",
+          "highlightMetric": "Web · Mobil · ÖKC",
+          "highlightSub": "OBASE ERP & CBS Entegre B2B",
+          "techTags": [
+            "OBASE ERP",
+            "Maptriks CBS",
+            "GİB / MERSİS",
+            "3D Secure · ÖKC POS"
+          ]
         },
         {
           "id": "abb-veri-toplama",
@@ -332,7 +444,16 @@
           "sector": "public",
           "sectorLabel": "Kamu & Federasyon",
           "scaleMetric": "Büyükşehir İştirak Ağı",
-          "status": "Canlıda"
+          "status": "Canlıda",
+          "accentTheme": "sky",
+          "highlightMetric": "Merkezi Veri Mimarisi",
+          "highlightSub": "Büyükşehir İştirak Ağı",
+          "techTags": [
+            "Merkezi Veri Toplama",
+            "Yönetici Raporlama",
+            "İştirak Entegrasyonu",
+            "Yetki Yönetimi"
+          ]
         },
         {
           "id": "sutopu-sys",
@@ -356,7 +477,16 @@
           "sector": "public",
           "sectorLabel": "Kamu & Federasyon",
           "scaleMetric": "Ulusal Federasyon Platformu",
-          "status": "Canlıda"
+          "status": "Canlıda",
+          "accentTheme": "indigo",
+          "highlightMetric": "Ulusal Federasyon",
+          "highlightSub": "Müsabaka, Hakem & İstatistik",
+          "techTags": [
+            "Müsabaka Yönetimi",
+            "Lisans & Sicil",
+            "Disiplin Modülü",
+            "Web & Mobil"
+          ]
         },
         {
           "id": "cinigaz-kys",
@@ -377,53 +507,97 @@
           "featuredOnHome": true,
           "categoryBadge": "Kalite Yönetim Sistemi",
           "sector": "enterprise",
-          "sectorLabel": "Kurumsal & Sanayi",
+          "sectorLabel": "Kurumsal & Perakende",
           "scaleMetric": "İl Geneli Enerji Dağıtımı",
-          "status": "Canlıda"
+          "status": "Canlıda",
+          "accentTheme": "slate",
+          "highlightMetric": "Enerji Dağıtım KYS",
+          "highlightSub": "ISO Süreç & Güvence",
+          "techTags": [
+            "ISO Kalite Süreçleri",
+            "Denetim & Güvence",
+            "Standart Uyum",
+            "Kurumsal Raporlama"
+          ]
+        }
+      ],
+      "integrations": [
+        {
+          "id": "vilmeks-mikro-entegrasyon",
+          "client": "Vilmeks / VsTrading",
+          "title": "Dış Ticaret Veri Katmanı ve CFO Raporlama Entegrasyonu",
+          "sourceSystem": "Mikro ERP",
+          "targetSystem": "Dış Ticaret Veri & CFO Raporlama",
+          "categoryBadge": "ERP & Finansal Veri Entegrasyonu",
+          "scaleMetric": "Çelik & Maden Dış Ticaret · Çoklu Döviz",
+          "status": "Canlıda",
+          "description": "Mikro ERP ve özel dış ticaret veri katmanı üzerinde dosya/kontrat bazlı sevkiyat, açık alacak-vade takibi, çoklu döviz (USD/TL) ve MT/kg hassasiyetinde yönetici finans raporlaması sağlar.",
+          "highlights": [
+            "Dosya ve kontrat bazlı uluslararası sevkiyat ve kârlılık takibi",
+            "Çoklu döviz (USD/TL) açık alacak, vade ve nakit akışı görünürlüğü",
+            "MT/kg birim hassasiyetinde birleşik CFO finans ve stok raporlaması"
+          ],
+          "accentTheme": "indigo"
         },
         {
-          "id": "parkim-crm",
+          "id": "parkim-mikro-crm",
           "client": "Parkim Parfüm Plastik ve Kimya",
-          "title": "ERP Entegreli CRM Sistemi",
-          "description": "Parkim’in üretim ve satış dinamiklerine özel analiz edilerek geliştirilen CRM platformu; müşteri teklif, sipariş ve iş takip süreçlerini Mikro ERP ile çift yönlü ve kesintisiz entegre eder.",
-          "features": [
-            "Çift Yönlü Mikro ERP Entegrasyonu",
-            "Teklif ve Sipariş Yönetimi (CRM)",
-            "Operasyonel İş Takibi",
-            "Kurum İçi İletişim"
+          "title": "Mikro ERP Çift Yönlü Kurumsal CRM Entegrasyonu",
+          "sourceSystem": "Mikro ERP",
+          "targetSystem": "Kurumsal CRM & Veri Katmanı",
+          "categoryBadge": "ERP & CRM Entegrasyonu",
+          "scaleMetric": "Üretim & Satış · Mikro ERP",
+          "status": "Canlıda",
+          "description": "Üretim ve satış operasyonlarına özel kurgulanan CRM yapısını Mikro ERP ile çift yönlü bağlayarak teklif, sipariş, cari hesap ve stok/depo hareketlerinin kesintisiz senkronize edilmesini sağlar.",
+          "highlights": [
+            "Tekliften siparişe çift yönlü Mikro ERP veri senkronizasyonu",
+            "Anlık cari hesap, stok ve depo hareketi görünürlüğü",
+            "Satış ve üretim ekipleri arasında tek merkezli iş takibi"
           ],
-          "image": "/uploads/prj-parkim-crm-min.jpg",
-          "homeImage": "/uploads/prj-parkim-crm-min.jpg",
-          "imageAlt": "Parkim Grup için Mikro ERP entegreli kurumsal CRM ve sipariş yönetim sistemi",
-          "url": "https://www.parkimgroup.com/",
-          "ctaLabel": "Kurum Web Sitesi",
-          "featuredOnHome": true,
-          "categoryBadge": "ERP Entegreli CRM",
-          "sector": "enterprise",
-          "sectorLabel": "Kurumsal & Sanayi",
-          "scaleMetric": "Mikro ERP Entegreli",
-          "status": "Canlıda"
+          "accentTheme": "emerald"
         },
         {
-          "id": "tigem-at-ihale",
-          "client": "TİGEM",
-          "title": "Elektronik Ortamda At İhale Sistemi",
-          "description": "TİGEM tarafından yetiştirilen safkan atların şeffaf, denetlenebilir ve yüksek erişilebilirlikli elektronik ihale süreçleriyle satışa sunulması için geliştirilip kabulü tamamlanan ulusal e-ihale sistemidir.",
-          "features": [
-            "Elektronik İhale Yönetimi",
-            "Şeffaf Satış ve Teklif Süreci",
-            "Katılımcı ve Talep Toplama Ekranı"
+          "id": "aktuel-sistem-mikro-tork",
+          "client": "Aktüel Sistem ve Bilgi Teknolojileri",
+          "title": "Mikro ERP, TORK CRM ve Reportql Uçtan Uca Entegrasyonu",
+          "sourceSystem": "Mikro ERP",
+          "targetSystem": "TORK CRM & Reportql",
+          "categoryBadge": "ERP · CRM · BI Entegrasyonu",
+          "scaleMetric": "Sınırsız Kullanıcı · Çift Yönlü Senkron",
+          "status": "Canlıda",
+          "description": "Mikro ERP ile TORK CRM arasında müşteri/tedarikçi, ürün/hizmet ve sipariş verilerini çift yönlü senkronize eder; TORK içinde canlı Mikro cari bakiye izleme ve Reportql ile çoklu döviz muhasebe raporlaması sunar.",
+          "highlights": [
+            "Mikro ↔ TORK CRM çift yönlü müşteri, tedarikçi, ürün ve sipariş senkronizasyonu",
+            "TORK arayüzü içinde anlık Mikro cari bakiye (borç/alacak) görüntüleme",
+            "Reportql üzerinden çoklu para birimli satış ve Mikro muhasebe raporları"
           ],
-          "image": "/uploads/prj-at-ihale-sistemi-tigem-min.jpg",
-          "imageAlt": "TİGEM safkan at satışları için geliştirilen elektronik ihale platformu",
-          "url": "https://www.tigem.gov.tr/",
-          "ctaLabel": "Kurum Web Sitesi",
-          "featuredOnHome": false,
-          "categoryBadge": "E-İhale & Satış Platformu",
-          "sector": "public",
-          "sectorLabel": "Kamu & Federasyon",
-          "scaleMetric": "Ulusal Elektronik İhale",
-          "status": "Teslim Edildi"
+          "accentTheme": "sky"
+        }
+      ],
+      "announcements": [
+        {
+          "id": "enerjim-sensin-2026",
+          "badge": "Etkinlik & Final Sahnesi",
+          "date": "28 Ekim 2026",
+          "isoDate": "2026-10-28",
+          "pillText": "Enerjim Sensin Final Sahnesi • 28 Ekim 2026",
+          "title": "Kuadron, ELDER “Enerjim Sensin” Final Sahnesindeydi",
+          "summary": "Elektrik Dağıtım Hizmetleri Derneği (ELDER) tarafından düzenlenen Enerjim Sensin Final Sahnesinde, enerji altyapıları için kurumsal veri analitiği ve yapay zeka yaklaşımımızı paylaştık. Program kapsamında Türkiye’nin 21 elektrik dağıtım şirketiyle (EDAŞ) bir araya gelerek sahaya yönelik iş geliştirme görüşmeleri yürüttük; T.C. Enerji ve Tabii Kaynaklar Bakanı Sayın Alparslan Bayraktar da Kuadron standını ziyaret ederek çalışmalarımız hakkında bilgi aldı.",
+          "highlights": [],
+          "partners": [
+            "ELDER",
+            "21 Elektrik Dağıtım Şirketi"
+          ],
+          "image": "/uploads/enerjim-sensin-2026.jpg",
+          "imageAlt": "Kuadron temsilcisi ELDER Enerjim Sensin 28 Ekim 2026 Final Sahnesinde sunum yaparken",
+          "video": "/uploads/enerjim-sensin-bakan-ziyareti.mp4",
+          "videoPoster": "/uploads/enerjim-sensin-bakan-ziyareti-poster.jpg",
+          "videoLabel": "Stand Ziyareti",
+          "videoCaption": "Sayın Alparslan Bayraktar · Stand Ziyareti",
+          "stageLabel": "Final Sahnesi",
+          "featured": true,
+          "linkHref": "/haberler#duyurular",
+          "linkLabel": "Tüm Duyuru ve Basın Arşivi"
         }
       ],
       "products": [
@@ -464,12 +638,12 @@
       ],
       "testimonials": [
         {
-          "quote": "Kuadron’un geliştirdiği atçılık sistemi, kurumumuz tarafından üretilen safkan atların elektronik ortamda ihale ve satış süreçlerinin rahatça organize etmemiz için çok fayda sağladı. Emeği geçen proje ve yazılım geliştirme ekibine teşekkür ederiz.",
+          "quote": "Kuadron’un geliştirdiği atçılık sistemi, kurumumuz tarafından üretilen safkan atların elektronik ortamda ihale ve satış süreçlerini rahatça organize etmemiz için çok fayda sağladı. Emeği geçen proje ve yazılım geliştirme ekibine teşekkür ederiz.",
           "author": "TİGEM",
           "role": "TİGEM - Atçılık Daire Başkanlığı"
         },
         {
-          "quote": "İşletmemizde kaynaklarımızı yönetmek için eskiden word, excel gibi araçlar kullanırdık fakat süreçler, karmaşık ve zorlayıcı bir hal alırdı. Kuadron’un bize sunduğu satış odaklı iş yönetim sistemini (TORK) deneyimledikten sonra iş süreçlerimiz çok kolaylaştı. Arta kalan zamanı artık işimizi geliştirmeye ayırabiliyoruz.",
+          "quote": "İşletmemizde kaynaklarımızı yönetmek için eskiden word, excel gibi araçlar kullanırdık fakat süreçler, karmaşık ve zorlayıcı bir hal alırdı. Kuadron’un bize sunduğu satış odaklı iş yönetim sistemini deneyimledikten sonra iş süreçlerimiz çok kolaylaştı. Arta kalan zamanı artık işimizi geliştirmeye ayırabiliyoruz.",
           "author": "Orçun Çankaya",
           "role": "Argesan Kalıp San. Tic. - Yönetim Kurulu Üyesi"
         },
@@ -501,12 +675,12 @@
         {
           "quote": "Müşterilerimizle proje bazlı işler yürüten bir firmayız. Kuadron Bilişim ile geliştirdiğimiz Proje Yönetim Sistemi sayesinde yürütmekte olduğumuz her bir proje için maliyet kontrolü yapabiliyor, takip gerektiren konuları da profesyonel bir şekilde çalışan bazında planlayabilme imkanına sahip olduk.",
           "author": "Ruhi Gönüllü",
-          "role": "Mavion Bilişim Teknolojileri - Genel Müd. Yrd."
+          "role": "Mavion Bilişim Teknolojileri - Genel Müdür Yardımcısı"
         }
       ],
       "featuredNewsSection": {
         "eyebrow": "Basında Kuadron",
-        "title": "Öne Çıkan Basın Yansımaları",
+        "title": "Basın Yansımaları",
         "viewAllLabel": "Tüm Basın Arşivini Gör",
         "viewAllHref": "/haberler",
         "cards": [
@@ -531,12 +705,12 @@
             "ctaLabel": "Haberi oku"
           },
           {
-            "title": "Dijital dönüşüm yerli iş yönetimi uygulamalarına talebi artırdı",
-            "excerpt": "DHA Ekonomi bülteninde işletmelerin bulut tabanlı CRM, finans ve operasyon yazılımlarına geçişinin rekabet avantajı vurgulandı.",
+            "title": "İş yazılımı pazarı 2025’e kadar 160 milyar dolar seviyesine ulaşacak",
+            "excerpt": "DHA Ekonomi haberinde küresel iş yazılımı pazarındaki büyüme ivmesi ve yerli kurumsal yazılımların yükselişi değerlendirildi.",
             "image": "/uploads/news/haber-94-min.jpg",
-            "imageAlt": "DHA Ekonomi haber görseli — Yerli iş yönetimi ve bulut dönüşüm analizi",
+            "imageAlt": "DHA Ekonomi haber görseli — Küresel iş yazılımı pazarı ve yerli kurumsal yazılımlar",
             "publishedDate": "30 Aralık 2021",
-            "url": "https://www.dha.com.tr/ekonomi/dijital-donusum-yerli-is-yonetimi-uygulamalarina-talebi-artirdi-2031251",
+            "url": "https://www.dha.com.tr/ekonomi/is-yazilimi-pazari-2025-e-kadar-160-milyar-dolar-seviyesine-ulasacak-1869740",
             "source": "DHA Ekonomi",
             "ctaLabel": "Haberi oku"
           },
@@ -546,15 +720,15 @@
             "image": "/uploads/news/news-sondakika.jpg",
             "imageAlt": "SonDakika haber görseli — Yerli kurumsal yazılımların küresel açılımı",
             "publishedDate": "30 Aralık 2021",
-            "url": "https://www.sondakika.com/ekonomi/haber-is-yazilimi-pazari-2025-e-kadar-160-milyar-dolar-14633783/",
+            "url": "https://www.sondakika.com/guncel/haber-is-yazilimi-pazari-2025-e-kadar-160-milyar-dolar-14633783/",
             "source": "SonDakika",
             "ctaLabel": "Haberi oku"
           }
         ]
       },
       "about": {
-        "metaTitle": "Hakkımızda | Kuadron Bilişim Teknolojileri A.Ş.",
-        "metaDescription": "20 yılı aşkın yazılım mühendisliği birikimiyle kamu ve özel sektöre kurumsal projeler ile Reportql ve TORK ürünlerini geliştiren Kuadron’u tanıyın.",
+        "metaTitle": "Hakkımızda | Kuadron Bilişim Teknolojileri Ltd. Şti.",
+        "metaDescription": "20 yılı aşkın yazılım mühendisliği birikimiyle kamu ve özel sektöre özel yazılım projeleri ve kurumsal ERP/CRM entegrasyonları geliştiren Kuadron’u tanıyın.",
         "eyebrow": "Kurumsal",
         "title": "Hakkımızda",
         "valuesTitle": "Değerlerimiz",
@@ -593,79 +767,16 @@
             "title": "Takımda görev alan her çalışanın kendi potansiyelini ortaya çıkarmasına destek oluyoruz.",
             "description": "İnsan kaynağımızın departman bağımsız olarak gelişimine destek veriyor; liyakata dayalı, teknik beceri ve yetkinlik kazanarak yükselen bir mühendislik kültürü inşa ediyoruz.",
             "image": "/uploads/site/kuadron-takim-gorev.jpg",
-            "imageAlt": "Kuadron Ankara ofisinde takım çalışması ve yazılım geliştirme ortamı"
+            "imageAlt": "Kuadron ofisinde takım çalışması ve yazılım geliştirme ortamı"
           }
         ]
       },
-      "franchising": {
-        "metaTitle": "Reportql ve TORK İş Ortaklığı ve Bayilik | Kuadron",
-        "metaDescription": "Kuadron’un tescilli iş yazılımları Reportql ve TORK için yetkili satış ve çözüm ortağı olun. Kurumsal gelir paylaşımı, eğitim ve teknik destekle büyüyün.",
-        "eyebrow": "Reportql & TORK İş Ortaklığı Ekosistemi",
-        "title": "Bayilik",
-        "introTitle": "Reportql ve TORK ile kurumsal yazılım ekosisteminde yerinizi alın!",
-        "introDescription": "SQL tabanlı low-code raporlama platformumuz Reportql ve bulut tabanlı iş yönetimi platformumuz TORK ile müşterilerinize ölçülebilir verimlilik sunacak yetkili iş ortaklarımızla büyümeye devam ediyoruz.",
-        "faqs": [
-          {
-            "question": "Hangi ürünler için bayilik başvurusu yapabilirim?",
-            "answer": "Kuadron Bilişim Teknolojileri A.Ş.’nin tescilli yazılım ürünleri olan Reportql (SQL Tabanlı Low-Code Raporlama, Pivot ve Pano Platformu) ve TORK (İş Takibi, Satış/CRM, Teklif/Sipariş ve Ön Muhasebe Platformu) için satış ve çözüm ortaklığı başvurusu yapabilirsiniz. Detaylı bilgi için 0312 503 20 51 veya info@kuadron.com üzerinden bizimle iletişime geçebilirsiniz."
-          },
-          {
-            "question": "Reportql ve TORK’un satış ve gelir modeli nedir?",
-            "answer": "Reportql ve TORK; yıllık abonelik (SaaS), kurumsal lisanslama (bulut veya yerel kurulum) ve danışmanlık/entegrasyon modelleriyle iş ortaklarımıza yüksek kârlılık ve düzenli tekrarlayan gelir (ARR) avantajı sağlar. Gelir paylaşımı ve bayi kademeleri için 0312 503 20 51 veya kanal@kuadron.com üzerinden iletişime geçiniz."
-          },
-          {
-            "question": "Ürünlerin pazarlanmasına ve demo süreçlerine destek veriyor musunuz?",
-            "answer": "Reportql ve TORK saha sunumları, canlı demo/PoC ortamları, kurumsal iletişim materyalleri, dijital pazarlama ve sektörel etkinlik yönetimi süreçlerinde Kuadron Kurumsal İletişim ve Ürün ekipleri iş ortaklarımıza doğrudan destek sağlar. Detaylı bilgi için kurumsaliletisim@kuadron.com adresine e-posta gönderebilirsiniz."
-          },
-          {
-            "question": "Teknik eğitim, SQL/ERP entegrasyonu ve destek çalışmaları yapıyor musunuz?",
-            "answer": "Evet. Reportql için veritabanı bağlantısı, SQL raporlama ve pano tasarım eğitimleri; TORK için CRM, teklif/sipariş ve ön muhasebe kurulum webinarları düzenliyoruz. Teknik sertifikasyon ve destek için destek@kuadron.com adresine ulaşabilirsiniz."
-          }
-        ],
-        "benefitsTitle": "Reportql ve TORK İş Ortaklarımıza Sunduğumuz Avantajlar",
-        "benefits": [
-          {
-            "title": "Kanıtlanmış Kurumsal Ürünler",
-            "description": "Reportql’in esnek SQL raporlama gücü ve TORK’un uçtan uca CRM/iş yönetimi modülleriyle müşterilerinize hızlı geri dönüş (ROI) sunun.",
-            "icon": "rocket"
-          },
-          {
-            "title": "Akademi & Teknik Sertifikasyon",
-            "description": "Kuadron Akademi koordinasyonunda düzenlenen Reportql ve TORK ürün, satış ve teknik entegrasyon eğitimleriyle ekibinizi güçlendirin.",
-            "icon": "award"
-          },
-          {
-            "title": "Sektörel Çözüm Sinerjisi",
-            "description": "Mevcut ERP ve iş yazılımı danışmanlığınızı Reportql ve TORK ile birleştirerek katma değerli kurulum ve raporlama hizmet geliri yaratın.",
-            "icon": "code"
-          },
-          {
-            "title": "Tekrarlayan Gelir & Müşteri Sadakati",
-            "description": "Yıllık abonelik yenilemeleri, kurumsal bakım paketleri ve yüksek müşteri tutundurma oranlarıyla sürdürülebilir nakit akışı elde edin.",
-            "icon": "chart"
-          },
-          {
-            "title": "Ortak Pazarlama & Lead Desteği",
-            "description": "Reportql ve TORK için yürütülen pazarlama ve tanıtım çalışmalarından gelen kurumsal talepleri yetkin iş ortaklarımızla paylaşıyoruz.",
-            "icon": "compass"
-          },
-          {
-            "title": "Uçtan Uca Demo ve Kurulum Desteği",
-            "description": "Kurumsal müşterilerde bulut veya yerel (On-Prem) devreye alma süreçlerinde Kuadron mühendislik ekibiyle omuz omuza ilerleyin.",
-            "icon": "layers"
-          }
-        ],
-        "ctaBannerTitle": "Reportql ve TORK İş Ortağımız Olun!",
-        "ctaBannerSubtitle": "Aşağıda yer alan butonu kullanarak Reportql ve TORK bayilik başvurunuzu hemen iletebilirsiniz.",
-        "ctaButtonLabel": "Bayilik Başvuru Formu",
-        "bannerImage": "/uploads/site/kuadron-takim-gorev.jpg"
-      },
       "softwareDev": {
         "metaTitle": "Kurumsal Yazılım Geliştirme & Projeler | Kuadron",
-        "metaDescription": "TİGEM, Tarım Kredi, ABB ve ulusal federasyonlar için yüksek güvenlikli kurumsal yazılım projeleri geliştiren Kuadron’un çevik mühendislik sürecini inceleyin.",
+        "metaDescription": "TİGEM’in 3 ulusal projesi, Tarım Kredi KooPNet & KooPBakkal, ABB, Sutopu Federasyonu özel yazılımları ve Vilmeks, Parkim, Aktüel Sistem entegrasyonları.",
         "eyebrow": "Hizmetlerimiz",
         "title": "Yazılım Geliştirme",
-        "lead": "Kuadron, çevik (agile) yazılım mühendisliği prensipleriyle kamu ve özel sektör kurumlarının iş dinamiklerine özel sistem mimarisi tasarlar; yüksek güvenlikli kurumsal yazılımları uçtan uca geliştirir ve uzun vadeli sürekliliğini sağlar.",
+        "lead": "Kuadron, çevik (agile) yazılım mühendisliği prensipleriyle kamu ve özel sektör kurumlarının iş dinamiklerine özel sistem mimarisi tasarlar; yüksek güvenlikli özel yazılımları ve kurumsal ERP/CRM entegrasyonlarını uçtan uca geliştirir.",
         "workflowTitle": "Sorunsuz Mühendislik Akışı",
         "workflowSubtitle": "İş süreçlerinizi titizlikle analiz ediyor, kurumunuzun gelecekteki ölçek ihtiyaçlarını öngören sürdürülebilir sistem mimarileri tasarlıyoruz.",
         "steps": [
@@ -690,14 +801,16 @@
             "description": "Kabul testleri tamamlanan sistemi kesintisiz devreye alıyor, bakım ve sürüm güncellemeleriyle sürekliliği güvence altına alıyoruz."
           }
         ],
-        "projectsTitle": "Tamamlanan ve Canlıdaki Kurumsal Projelerimiz"
+        "projectsTitle": "Yazılım Projelerimiz",
+        "integrationsTitle": "Kurumsal Entegrasyon Projelerimiz",
+        "integrationsSubtitle": "Mevcut ERP, muhasebe ve ticari sistemleri kesintisiz veri katmanlarıyla birbirine bağlayan canlı entegrasyon çözümlerimiz."
       },
       "productDev": {
-        "metaTitle": "Ürün Geliştirme | Reportql ve TORK Yazılım Ürünleri",
-        "metaDescription": "Kuadron’un kendi mühendislik gücüyle geliştirdiği Reportql ve TORK iş yazılımlarını ve fikirden ticarileştirmeye ürün geliştirme sürecimizi inceleyin.",
-        "eyebrow": "Ürünlerimiz",
+        "metaTitle": "Ürün Geliştirme Hizmeti | Kuadron Bilişim Teknolojileri",
+        "metaDescription": "Fikirden ticarileştirmeye kadar kurumsal yazılım ürünü mimarisi, MVP doğrulama ve ölçeklenebilir SaaS ürün geliştirme mühendisliği süreçlerimizi inceleyin.",
+        "eyebrow": "Hizmetlerimiz",
         "title": "Ürün Geliştirme",
-        "lead": "Kurumların yüksek altyapı maliyetine katlanmadan bulut veya yerel ortamda hızla değer üretebileceği ölçeklenebilir raporlama ve iş yönetimi yazılımları geliştiriyoruz.",
+        "lead": "Kurumların ve girişimlerin yazılım ürünü fikirlerini; mimari tasarım, MVP doğrulama ve ölçeklenebilir bulut mühendisliğiyle fikirden ticarileştirmeye taşıyoruz.",
         "workflowTitle": "Fikirden Ticarileştirmeye",
         "workflowSubtitle": "Bir yazılım ürününün fikir aşamasından kurumsal pazara sunulmasına kadar geçen tüm yaşam döngüsünü disiplinle yönetiyoruz.",
         "steps": [
@@ -718,8 +831,8 @@
           },
           {
             "number": "04",
-            "title": "Ticarileştirme ve Ekosistem",
-            "description": "Doğrudan satış ve yetkili iş ortağı ağımızla ürünü ulusal ve uluslararası pazarda ölçekliyoruz."
+            "title": "Canlıya Geçiş ve Büyüme",
+            "description": "Ürünü yüksek erişilebilirlik, izlenebilirlik, SLA güvencesi ve düzenli sürüm güncellemeleriyle canlı ortamda ölçekliyoruz."
           }
         ],
         "productsTitle": "Tescilli Yazılım Ürünlerimiz"
@@ -756,12 +869,15 @@
         ]
       },
       "newsPage": {
-        "metaTitle": "Basında Kuadron ve Haber Arşivi | Kuadron A.Ş.",
-        "metaDescription": "Kuadron Bilişim Teknolojileri A.Ş.’nin NTV, DHA, Dünya ve ulusal teknoloji basınında yer alan röportajları, analizleri ve kurumsal haber arşivi.",
-        "eyebrow": "Basın Arşivi",
-        "title": "Haberler",
-        "subtitle": "Ulusal ekonomi ve teknoloji basınında Kuadron Bilişim Teknolojileri A.Ş. yansımaları ve basın arşivi.",
-        "searchPlaceholder": "Haber başlığı veya yayın ara (örn. Kuadron, TORK, NTV, DHA)...",
+        "metaTitle": "Duyurular ve Basında Kuadron Arşivi | Kuadron Ltd. Şti.",
+        "metaDescription": "Kuadron Bilişim Teknolojileri Ltd. Şti.’nin Enerjim Sensin final sahnesi dahil güncel etkinlik duyuruları, ulusal ekonomi ve teknoloji basını haber arşivi.",
+        "eyebrow": "Kurumsal",
+        "title": "Haberler & Duyurular",
+        "subtitle": "Kuadron’un etkinlik sahneleri, güncel duyuruları ve ulusal basın yansımaları.",
+        "announcementsEyebrow": "",
+        "announcementsTitle": "",
+        "announcementsSubtitle": "",
+        "searchPlaceholder": "Haber başlığı veya yayın ara (örn. Kuadron, NTV, DHA, Ekonomi)...",
         "searchLabel": "Haberlerde ara",
         "allYearsLabel": "Tümü",
         "readLabel": "DETAY",
@@ -771,8 +887,8 @@
         "anchor": "iletisim",
         "eyebrow": "İletişim",
         "title": "Projenizi Birlikte Değerlendirelim",
-        "description": "Kurumsal yazılım projeleri, tescilli yazılım ürünlerimiz (Reportql ve TORK) veya dijital dönüşüm danışmanlığı hakkında teknik ekibimizle doğrudan iletişime geçebilirsiniz.",
-        "formTitle": "Kurumsal İletişim Formu",
+        "description": "Özel yazılım projeleri, kurumsal ERP/CRM entegrasyonları veya dijital dönüşüm danışmanlığı hakkında teknik ekibimizle doğrudan iletişime geçebilirsiniz.",
+        "formTitle": "İletişim Formu",
         "nameLabel": "İsim ve Soyisim",
         "namePlaceholder": "Adınız Soyadınız",
         "nameError": "Lütfen adınızı ve soyadınızı girin.",
@@ -783,7 +899,7 @@
         "emailPlaceholder": "ornek@sirketiniz.com",
         "emailError": "Lütfen geçerli bir e-posta adresi girin.",
         "messageLabel": "Mesajınız",
-        "messagePlaceholder": "Projeniz, kurumsal ihtiyaçlarınız veya ürün demosu talebiniz hakkında kısaca bilgi verin...",
+        "messagePlaceholder": "Projeniz, entegrasyon veya kurumsal yazılım ihtiyaçlarınız hakkında kısaca bilgi verin...",
         "messageError": "Lütfen mesajınızı yazın.",
         "submitLabel": "Gönder",
         "submittingLabel": "Gönderiliyor...",
@@ -793,7 +909,7 @@
         "mapLabel": "Haritada Görüntüle"
       },
       "footer": {
-        "summary": "Ankara OSTİM Teknopark’ta faaliyet gösteren Kuadron Bilişim Teknolojileri A.Ş.; kamu ve özel sektör için yüksek ölçekli yazılım projeleri ve tescilli bulut ürünler geliştirir.",
+        "summary": "Kuadron Bilişim Teknolojileri Ltd. Şti.; kamu ve özel sektör için yüksek ölçekli özel yazılım projeleri ve kurumsal entegrasyonlar geliştirir.",
         "corporateTitle": "Kurumsal",
         "corporateLinks": [
           {
@@ -801,11 +917,7 @@
             "href": "/hakkimizda"
           },
           {
-            "label": "Bayilik",
-            "href": "/bayilik"
-          },
-          {
-            "label": "Haberler",
+            "label": "Haberler & Duyurular",
             "href": "/haberler"
           },
           {
@@ -835,28 +947,28 @@
             "href": "/yazilim-gelistirme#tigem-bayi-otomasyon"
           },
           {
-            "label": "Tarım Kredi — Kurumsal İntranet",
-            "href": "/yazilim-gelistirme#tarim-kredi-intranet"
+            "label": "TİGEM — Online Damızlık & At İhale",
+            "href": "/yazilim-gelistirme#tigem-damizlik-ihale"
+          },
+          {
+            "label": "Tarım Kredi — KooPNet Portalı",
+            "href": "/yazilim-gelistirme#tarim-kredi-koopnet"
+          },
+          {
+            "label": "Tarım Kredi — KooPBakkal B2B",
+            "href": "/yazilim-gelistirme#tarim-kredi-koopbakkal"
           },
           {
             "label": "Ankara Büyükşehir Bel. — Veri Platformu",
             "href": "/yazilim-gelistirme#abb-veri-toplama"
           },
           {
-            "label": "Türkiye Sutopu Fed. — SYS",
-            "href": "/yazilim-gelistirme#sutopu-sys"
-          },
-          {
-            "label": "Kütahya Çini Gaz — KYS",
-            "href": "/yazilim-gelistirme#cinigaz-kys"
-          },
-          {
-            "label": "Parkim Grup — ERP Entegreli CRM",
-            "href": "/yazilim-gelistirme#parkim-crm"
+            "label": "Vilmeks, Parkim & Aktüel Entegrasyon",
+            "href": "/yazilim-gelistirme#entegrasyonlar"
           }
         ],
         "contactTitle": "İletişim",
-        "copyright": "© 2017–2026 Kuadron Bilişim Teknolojileri A.Ş. Tüm hakları saklıdır."
+        "copyright": "© 2017–2027 Kuadron Bilişim Teknolojileri Ltd. Şti. Tüm hakları saklıdır."
       },
       "cookieBanner": {
         "text": "Site kullanımını ölçmemize izin verir misiniz? İzleme kodu yalnızca kabul ederseniz yüklenir.",
@@ -866,7 +978,31 @@
       },
       "langLabel": "EN",
       "altLang": "en",
-      "siteName": "Kuadron Bilişim Teknolojileri A.Ş."
+      "siteName": "Kuadron Bilişim Teknolojileri Ltd. Şti.",
+      "geoFaqEyebrow": "Sıkça Sorulan Sorular",
+      "geoFaqTitle": "Sıkça Sorulan Sorular",
+      "geoFaqs": [
+        {
+          "question": "Kuadron Bilişim Teknolojileri Ltd. Şti. hangi alanlarda özel yazılım projeleri geliştirir?",
+          "answer": "Kuadron, 20 yılı aşkın yazılım mühendisliği birikimiyle kamu kurumları, ulusal federasyonlar ve büyük ölçekli işletmeler için sipariş üzerine web, mobil ve kurumsal sistemler geliştirir. Referans projeleri arasında TİGEM’in ulusal bayi ve elektronik ihale sistemleri, Türkiye Tarım Kredi Kooperatifleri’nin KooPNet ve KooPBakkal platformları, Ankara Büyükşehir Belediyesi veri toplama altyapısı, Türkiye Sutopu Federasyonu SYS ve Kütahya Çini Gaz KYS yer alır."
+        },
+        {
+          "question": "Kuadron’un TİGEM için geliştirdiği ulusal yazılım sistemleri nelerdir?",
+          "answer": "Kuadron, TİGEM için üç ayrı üretim sistemi teslim etmiştir: 81 ilde 280’den fazla aktif bayiyi ve 14 tarım işletmesini kapsayan bulut tabanlı Bayi Otomasyon Sistemi; işletme bazlı teminat doğrulamalı Online Damızlık İhale Sistemi; ve salon ile çevrimiçi katılımcıları birleştiren, soy/sağlık kataloğu ve banka teminat entegrasyonlu Online At İhale Sistemi."
+        },
+        {
+          "question": "Tarım Kredi Kooperatifleri için geliştirilen KooPNet ve KooPBakkal hangi süreçleri yönetir?",
+          "answer": "KooPNet, 1.400’ü aşkın birimdeki 11.000+ çalışanı Web ve Mobil PWA üzerinden birleştiren; KİP zorunlu duyuru onayı, Logo J-HR self-servis İK, Codease/E-Flow BPM, QR denetim ve PostgreSQL/LDAP+SMS (KVKK) mimarisine sahip kurumsal çalışan portalıdır. KooPBakkal ise GİB/MERSİS, Maptriks CBS konum uygunluğu, koli bazlı katalog, 3D Secure, çift yönlü OBASE ERP cari ve ÖKC yazarkasa süreçlerini yöneten B2B perakende tedarik platformudur."
+        },
+        {
+          "question": "Kuadron hangi ERP ve kurumsal sistemlerle canlı entegrasyon projeleri yürütür?",
+          "answer": "Kuadron; Mikro ERP, Logo J-HR ve OBASE ERP başta olmak üzere kurumsal ERP, CRM ve dış ticaret sistemleri arasında çift yönlü veri katmanı entegrasyonları geliştirir. Vilmeks/VsTrading için Mikro ERP tabanlı çoklu döviz dış ticaret ve CFO raporlama, Parkim Grup için Mikro ERP çift yönlü kurumsal CRM, Aktüel Sistem için ise Mikro ERP çift yönlü CRM ve çoklu para birimli muhasebe raporlama entegrasyonları canlıda çalışmaktadır."
+        },
+        {
+          "question": "Kuadron’un merkezi nerededir ve bir kurumsal yazılım projesine nasıl başlanır?",
+          "answer": "Kuadron Bilişim Teknolojileri Ltd. Şti.’nin merkezi Kocaeli Üniversitesi Teknopark (Yeniköy Merkez, Vatan Cd. No:73E İç Kapı No:104, 41275 Başiskele/Kocaeli) yerleşkesindedir. Projeler dört aşamalı çevik mühendislik akışıyla (Analiz ve Mimari Tasarım, Çevik Geliştirme, Kalite Güvence ve Test, Canlıya Geçiş ve Süreklilik) yürütülür; başlangıç görüşmesi için info@kuadron.com veya 0312 503 20 51 üzerinden ulaşılabilir."
+        }
+      ]
     },
     "en": {
       "nav": {
@@ -878,14 +1014,9 @@
             "desc": "Our values, engineering culture, and corporate vision"
           },
           {
-            "label": "Franchising",
-            "href": "/en/franchising",
-            "desc": "Partner with Kuadron on Reportql and TORK business software platforms"
-          },
-          {
             "label": "News",
             "href": "/en/news",
-            "desc": "Press coverage, executive interviews, and media archive"
+            "desc": "Announcements, stage events, and national press archive"
           }
         ],
         "servicesLabel": "Services",
@@ -893,12 +1024,12 @@
           {
             "label": "Software Development",
             "href": "/en/software-development",
-            "desc": "Mission-critical web, mobile, and enterprise systems for public and private sectors"
+            "desc": "Bespoke enterprise software projects and ERP/CRM data integrations"
           },
           {
             "label": "Product Development",
             "href": "/en/product-development",
-            "desc": "Cloud-native business management and SQL reporting products from concept to scale"
+            "desc": "Scalable SaaS, cloud, and enterprise software product engineering from concept to launch"
           },
           {
             "label": "Digital Transformation & AI Consultancy",
@@ -910,10 +1041,6 @@
           {
             "label": "Projects",
             "href": "/en#references"
-          },
-          {
-            "label": "Products",
-            "href": "/en#products"
           }
         ],
         "ctaButton": "Contact Us",
@@ -924,19 +1051,19 @@
         "closeMenu": "Close navigation menu"
       },
       "home": {
-        "metaTitle": "Kuadron | Enterprise Software Engineering & Products",
-        "metaDescription": "Kuadron Information Technologies Inc. delivers mission-critical public and enterprise software projects alongside proprietary products Reportql and TORK.",
+        "metaTitle": "Kuadron | Enterprise Software Engineering & Integrations",
+        "metaDescription": "Kuadron Information Technologies Ltd. delivers bespoke public and enterprise software projects, ERP/CRM integrations, and AI transformation consultancy.",
         "heroEyebrow": "",
-        "heroTitleLine1": "Enterprise Software Engineering",
-        "heroTitleHighlight": "Built for Scale",
-        "heroSubtitle": "With over 20 years of engineering experience, we deliver mission-critical software projects and cloud platforms for public institutions, national federations, and enterprises.",
+        "heroTitleLine1": "Software Solutions Built at",
+        "heroTitleHighlight": "Public & Enterprise Scale",
+        "heroSubtitle": "With over 20 years of industry experience, we develop sustainable custom software projects and enterprise integrations—primarily for public institutions, national federations, and large-scale enterprises.",
         "heroPrimaryCtaLabel": "Explore Our Projects",
         "heroPrimaryCtaHref": "#references",
         "heroSecondaryCtaLabel": "Discuss Your Project",
         "heroSecondaryCtaHref": "#contact-us",
         "heroProofEyebrow": "",
         "heroProofFooter": "",
-        "trustStripLabel": "Trusted by Public & Enterprise Institutions",
+        "trustStripLabel": "Our clients",
         "stats": [
           {
             "value": "20+ Years",
@@ -948,18 +1075,23 @@
           },
           {
             "value": "10+ Projects",
-            "label": "Public & Enterprise Deliveries"
+            "label": "Custom Software & Integrations"
           },
           {
-            "value": "2 Products",
-            "label": "Proprietary Software Products"
+            "value": "3+ Integrations",
+            "label": "Production ERP & CRM Integrations"
           }
         ],
         "capabilitiesAnchor": "capabilities",
         "servicesEyebrow": "Engineering Capabilities",
         "servicesTitle": "Enterprise Software, Product & Digital Transformation Disciplines",
-        "servicesDescription": "Our Ankara-based engineering teams architect custom enterprise systems, commercialize proprietary cloud software, and deliver structured digital and AI transformation.",
+        "servicesDescription": "Our Kocaeli-based engineering teams architect custom enterprise systems, deliver cloud product engineering, and guide structured digital and AI transformation.",
         "serviceList": [
+          {
+            "title": "AI-Powered Data Analytics",
+            "icon": "sparkles",
+            "category": "AI & Analytics"
+          },
           {
             "title": "ERP Systems",
             "icon": "layers",
@@ -1001,7 +1133,7 @@
             "category": "Tailor-Made Architecture"
           },
           {
-            "title": "Cloud-Native Platforms & Licensing",
+            "title": "Cloud-Native Enterprise Software",
             "icon": "cloud",
             "category": "SaaS & Hybrid"
           },
@@ -1042,15 +1174,23 @@
           }
         ],
         "projectsAnchor": "references",
-        "projectsEyebrow": "Flagship Case Studies",
-        "projectsTitle": "Mission-Critical Systems Across Public & Private Sectors",
-        "projectsSubtitle": "From national sports federations to nationwide dealer and cooperative networks, we engineer secure, high-availability platforms built to last.",
+        "projectsEyebrow": "Software Projects",
+        "projectsTitle": "Software Projects",
+        "projectsSubtitle": "From TİGEM’s national dealer and e-auction platforms to Agricultural Credit’s KooPNet and KooPBakkal suites—mission-critical systems engineered to exact institutional requirements.",
         "viewAllProjectsLabel": "Explore All Projects & Delivery Process",
         "viewAllProjectsHref": "/en/software-development",
+        "integrationsAnchor": "integrations",
+        "integrationsEyebrow": "Enterprise Integrations",
+        "integrationsTitle": "ERP & CRM Integration Projects",
+        "integrationsSubtitle": "Distinct from our software development projects, we deliver integration solutions that unify existing ERP, accounting, and commercial systems into a single data layer.",
+        "announcementsAnchor": "announcements",
+        "announcementsEyebrow": "Latest",
+        "announcementsTitle": "News & Announcements",
+        "announcementsSubtitle": "Industry events, institutional announcements, and national press highlights.",
         "productsAnchor": "products",
         "productsEyebrow": "Our Products",
         "productsTitle": "Proprietary Software Products Built In-House",
-        "productsSubtitle": "Born from enterprise delivery experience—Reportql and TORK streamline SQL-driven reporting and daily business operations.",
+        "productsSubtitle": "Scalable cloud and data platforms born from two decades of enterprise engineering.",
         "viewAllProductsLabel": "Product Development Process",
         "viewAllProductsHref": "/en/product-development",
         "testimonialsEyebrow": "Client Endorsements",
@@ -1061,12 +1201,12 @@
           "id": "tigem-bayi-otomasyon",
           "client": "TİGEM",
           "title": "Dealer Network Automation System",
-          "description": "A cloud-based national dealer automation platform enabling TİGEM to manage online seed sales, orders, and distribution across 280+ dealers and 14 agricultural enterprises spanning all 81 provinces.",
+          "description": "A cloud-based national dealer automation platform enabling TİGEM to manage online seed sales, orders, and distribution across 280+ active dealers and 14 agricultural enterprises spanning all 81 provinces.",
           "features": [
-            "Cloud-Native Architecture",
-            "Enterprise-Grade Security",
-            "Streamlined Operations UI",
-            "Mobile-Responsive Dealer Portal"
+            "Online Ordering Across 280+ Active Dealers in 81 Provinces",
+            "Seed Sales Automation for 14 Agricultural Enterprises",
+            "High-Security Cloud-Native Infrastructure",
+            "Mobile-Responsive Streamlined Dealer Portal"
           ],
           "image": "/uploads/prj-bayi-otomaton-tigem-min.jpg",
           "homeImage": "/uploads/tigem-bayi-otomasyon.jpg",
@@ -1078,30 +1218,145 @@
           "sector": "public",
           "sectorLabel": "Public & Federations",
           "scaleMetric": "81 Provinces • 280+ Dealers • 14 Enterprises",
-          "status": "In Production"
+          "status": "In Production",
+          "accentTheme": "indigo",
+          "highlightMetric": "81 Provinces · 280+ Dealers",
+          "highlightSub": "14 Agricultural Enterprises · Online Seed Sales",
+          "techTags": [
+            "Cloud Architecture",
+            "B2B Dealer Portal",
+            "RBAC Security",
+            "Mobile Responsive"
+          ]
         },
         {
-          "id": "tarim-kredi-intranet",
-          "client": "Turkey Agricultural Credit Cooperatives",
-          "title": "Enterprise Intranet Platform",
-          "description": "Engineered for the Turkey Agricultural Credit Cooperatives ecosystem—serving 800,000+ partners across hundreds of nationwide locations—this B2E intranet centralizes internal communications, HR workflows, and request management.",
+          "id": "tigem-damizlik-ihale",
+          "client": "TİGEM",
+          "title": "Online Breeding Livestock Auction System",
+          "description": "Extending TİGEM’s proven e-auction engine to enterprise breeding livestock sales—delivering deposit-verified digital bidding, transparent centralized tender settlement, and full participant reporting.",
           "features": [
-            "Role-Based User & Access Management",
-            "Corporate Announcements & News Portal",
-            "Human Resources Workflow Module",
-            "Centralized Request Management"
+            "Enterprise-Based Online Breeding Livestock Sales & Lot Management",
+            "Deposit-Verified Secure Digital Bidding Workflow",
+            "Transparent Centralized Auction Finalization & Settlement",
+            "Comprehensive Bidder, Bid History & Outcome Reporting"
+          ],
+          "image": "/uploads/prj-at-ihale-sistemi-tigem-min.jpg",
+          "homeImage": "/uploads/prj-at-ihale-sistemi-tigem-min.jpg",
+          "imageAlt": "TİGEM deposit-verified online breeding livestock auction platform",
+          "url": "https://www.tigem.gov.tr/",
+          "ctaLabel": "Client Website",
+          "featuredOnHome": true,
+          "categoryBadge": "National Livestock E-Auction",
+          "sector": "public",
+          "sectorLabel": "Public & Federations",
+          "scaleMetric": "Enterprise-Wide Online E-Auction",
+          "status": "In Production",
+          "accentTheme": "emerald",
+          "highlightMetric": "Online Livestock Sales",
+          "highlightSub": "Deposit-Verified E-Auction",
+          "techTags": [
+            "Online E-Auction",
+            "Deposit Verification",
+            "Central Settlement",
+            "Audit Trail"
+          ]
+        },
+        {
+          "id": "tigem-at-ihale",
+          "client": "TİGEM",
+          "title": "Online Horse Auction System",
+          "description": "A transparent, auditable electronic auction platform for TİGEM’s purebred horses—uniting live floor and remote online bidders with pedigree/medical catalogs and bank-integrated deposit verification.",
+          "features": [
+            "Live Hybrid Floor & Online Bidding with Real-Time Bid Sync",
+            "Pedigree Tracking, X-Ray/Health Reports & Rich Media Catalog",
+            "Bank-Integrated Security Deposit, Balance & Refund Management",
+            "Role-Based Authorization & Auditable Auction Settlement Reports"
+          ],
+          "image": "/uploads/prj-at-ihale-sistemi-tigem-min.jpg",
+          "homeImage": "/uploads/prj-at-ihale-sistemi-tigem-min.jpg",
+          "imageAlt": "TİGEM national live hybrid electronic auction platform for purebred horses",
+          "url": "https://www.tigem.gov.tr/",
+          "ctaLabel": "Client Website",
+          "featuredOnHome": true,
+          "categoryBadge": "Live Hybrid E-Auction Platform",
+          "sector": "public",
+          "sectorLabel": "Public & Federations",
+          "scaleMetric": "National Live Hybrid E-Auction",
+          "status": "In Production",
+          "accentTheme": "indigo",
+          "highlightMetric": "Live Hybrid Auction",
+          "highlightSub": "Purebred Electronic Sales Platform",
+          "techTags": [
+            "Hybrid Live Auction",
+            "Bank Deposit Sync",
+            "Pedigree & Health Catalog",
+            "Real-Time Bidding"
+          ]
+        },
+        {
+          "id": "tarim-kredi-koopnet",
+          "client": "Turkey Agricultural Credit Cooperatives",
+          "title": "KooPNet — Enterprise Intranet & Employee Portal",
+          "description": "Uniting 11,000+ employees across 1,400+ organizational units via Web and Mobile PWA, KooPNet combines mandatory KİP announcements and compliance surveys with Logo J-HR self-service HR and BPM workflows.",
+          "features": [
+            "KİP Targeted Announcements (Region/Branch/Role), Mandatory “Read” Confirmation & Surveys",
+            "Logo J-HR Integrated Self-Service HR (Leave, Advances, Payroll & Org Chart)",
+            "Codease / E-Flow BPM Workflow Automation & QR Field Audits",
+            "PostgreSQL, LDAP + SMS (KVKK) Authentication & Enterprise Reporting"
           ],
           "image": "/uploads/tarim-kredi-kooperatifi.jpg",
           "homeImage": "/uploads/tarim-kredi-kooperatifi.jpg",
-          "imageAlt": "Turkey Agricultural Credit Cooperatives enterprise B2E intranet platform serving 800,000+ partners",
+          "imageAlt": "Turkey Agricultural Credit Cooperatives KooPNet enterprise intranet and employee portal",
           "url": "https://www.tarimkredi.org.tr/",
           "ctaLabel": "Client Website",
           "featuredOnHome": true,
-          "categoryBadge": "Enterprise Intranet & B2E",
+          "categoryBadge": "Enterprise Intranet & HR Portal",
           "sector": "enterprise",
-          "sectorLabel": "Enterprise & Industry",
-          "scaleMetric": "800,000+ Partner Network",
-          "status": "In Production"
+          "sectorLabel": "Enterprise & Retail",
+          "scaleMetric": "11,000+ Employees • 1,400+ Units",
+          "status": "In Production",
+          "accentTheme": "emerald",
+          "highlightMetric": "11,000+ Employees",
+          "highlightSub": "1,400+ Units · Web & Mobile PWA",
+          "techTags": [
+            "Web & Mobile PWA",
+            "Logo J-HR",
+            "Codease / E-Flow BPM",
+            "PostgreSQL · LDAP",
+            "Enterprise Reporting"
+          ]
+        },
+        {
+          "id": "tarim-kredi-koopbakkal",
+          "client": "Turkey Agricultural Credit Cooperatives",
+          "title": "KooPBakkal — B2B Retail Supply & Field Operations",
+          "description": "An end-to-end B2B retail supply and field operations platform uniting GİB/MERSİS partner onboarding and Maptriks GIS site eligibility with case-level ordering, 3D Secure payments, bidirectional OBASE ERP accounts, and fiscal POS management.",
+          "features": [
+            "GİB/MERSİS Verified Onboarding, Maptriks GIS Location Eligibility & Digital Contracting",
+            "Case-Based Catalog, Fresh/Dry Order Limits, 3D Secure Payments & KİP Campaigns",
+            "Bidirectional OBASE ERP Accounts, Bulk Ordering & Fiscal POS Setup/Transfer",
+            "Mobile Field Inspection & Retail Operations Monitoring"
+          ],
+          "image": "/uploads/tarim-kredi-kooperatifi.jpg",
+          "homeImage": "/uploads/tarim-kredi-kooperatifi.jpg",
+          "imageAlt": "Turkey Agricultural Credit Cooperatives KooPBakkal B2B retail supply and field operations platform",
+          "url": "https://www.tarimkredi.org.tr/",
+          "ctaLabel": "Client Website",
+          "featuredOnHome": true,
+          "categoryBadge": "B2B Retail & Field Operations",
+          "sector": "enterprise",
+          "sectorLabel": "Enterprise & Retail",
+          "scaleMetric": "B2B Retail • OBASE ERP & Fiscal POS",
+          "status": "In Production",
+          "accentTheme": "sky",
+          "highlightMetric": "Web · Mobile · POS",
+          "highlightSub": "OBASE ERP & GIS-Integrated B2B",
+          "techTags": [
+            "OBASE ERP",
+            "Maptriks GIS",
+            "GİB / MERSİS",
+            "3D Secure · Fiscal POS"
+          ]
         },
         {
           "id": "abb-veri-toplama",
@@ -1124,7 +1379,16 @@
           "sector": "public",
           "sectorLabel": "Public & Federations",
           "scaleMetric": "Municipal Subsidiary Network",
-          "status": "In Production"
+          "status": "In Production",
+          "accentTheme": "sky",
+          "highlightMetric": "Central Data Architecture",
+          "highlightSub": "Municipal Subsidiary Network",
+          "techTags": [
+            "Central Data Hub",
+            "Executive Reporting",
+            "Subsidiary Sync",
+            "Governance"
+          ]
         },
         {
           "id": "sutopu-sys",
@@ -1148,7 +1412,16 @@
           "sector": "public",
           "sectorLabel": "Public & Federations",
           "scaleMetric": "National Federation Platform",
-          "status": "In Production"
+          "status": "In Production",
+          "accentTheme": "indigo",
+          "highlightMetric": "National Federation",
+          "highlightSub": "Competitions, Officiating & Stats",
+          "techTags": [
+            "Competition Engine",
+            "Licensing Registry",
+            "Disciplinary Module",
+            "Web & Mobile"
+          ]
         },
         {
           "id": "cinigaz-kys",
@@ -1169,53 +1442,97 @@
           "featuredOnHome": true,
           "categoryBadge": "Quality Management System",
           "sector": "enterprise",
-          "sectorLabel": "Enterprise & Industry",
+          "sectorLabel": "Enterprise & Retail",
           "scaleMetric": "Regional Utility Operations",
-          "status": "In Production"
+          "status": "In Production",
+          "accentTheme": "slate",
+          "highlightMetric": "Utility QMS",
+          "highlightSub": "ISO Process & Assurance",
+          "techTags": [
+            "ISO Quality Workflows",
+            "Audit & Assurance",
+            "Standards Compliance",
+            "Management Reports"
+          ]
+        }
+      ],
+      "integrations": [
+        {
+          "id": "vilmeks-mikro-entegrasyon",
+          "client": "Vilmeks / VsTrading",
+          "title": "Foreign Trade Data Layer & CFO Reporting Integration",
+          "sourceSystem": "Mikro ERP",
+          "targetSystem": "Trade Data & CFO Reporting",
+          "categoryBadge": "ERP & Financial Data Integration",
+          "scaleMetric": "Steel & Mining Trade · Multi-Currency",
+          "status": "In Production",
+          "description": "Integrates Mikro ERP with a custom foreign trade data layer to deliver contract-level shipment tracking, open receivables and aging, multi-currency (USD/TRY) analytics, and MT/kg executive CFO reporting.",
+          "highlights": [
+            "File and contract-level international shipment and margin visibility",
+            "Multi-currency (USD/TRY) open receivables, aging, and cash-flow tracking",
+            "Consolidated CFO financial and inventory reporting at MT/kg precision"
+          ],
+          "accentTheme": "indigo"
         },
         {
-          "id": "parkim-crm",
+          "id": "parkim-mikro-crm",
           "client": "Parkim Perfume Plastic & Chemistry",
-          "title": "ERP-Integrated CRM Platform",
-          "description": "Custom-engineered around Parkim’s manufacturing and commercial operations, this CRM platform integrates quoting, order workflows, and team coordination seamlessly with Mikro ERP.",
-          "features": [
-            "Bidirectional Mikro ERP Integration",
-            "Quote & Order Lifecycle (CRM)",
-            "Operational Workflow Tracking",
-            "Internal Collaboration"
+          "title": "Bidirectional Mikro ERP & Enterprise CRM Integration",
+          "sourceSystem": "Mikro ERP",
+          "targetSystem": "Enterprise CRM & Data Layer",
+          "categoryBadge": "ERP & CRM Integration",
+          "scaleMetric": "Manufacturing & Sales · Mikro ERP",
+          "status": "In Production",
+          "description": "Connects Parkim’s custom CRM layer bidirectionally with Mikro ERP to synchronize quotes, customer orders, current accounts, and warehouse/stock movements across sales and manufacturing teams.",
+          "highlights": [
+            "Bidirectional quote-to-order synchronization with Mikro ERP",
+            "Real-time current account, stock, and warehouse movement visibility",
+            "Unified sales and production coordination from a single data layer"
           ],
-          "image": "/uploads/prj-parkim-crm-min.jpg",
-          "homeImage": "/uploads/prj-parkim-crm-min.jpg",
-          "imageAlt": "Parkim Group custom CRM and order management platform integrated with Mikro ERP",
-          "url": "https://www.parkimgroup.com/",
-          "ctaLabel": "Client Website",
-          "featuredOnHome": true,
-          "categoryBadge": "ERP-Integrated CRM",
-          "sector": "enterprise",
-          "sectorLabel": "Enterprise & Industry",
-          "scaleMetric": "Mikro ERP Integrated",
-          "status": "In Production"
+          "accentTheme": "emerald"
         },
         {
-          "id": "tigem-at-ihale",
-          "client": "TİGEM",
-          "title": "Electronic Horse Auction System",
-          "description": "A national electronic auction platform engineered and accepted for TİGEM to conduct transparent, auditable online tenders and sales of purebred horses.",
-          "features": [
-            "Electronic Tender & Auction Engine",
-            "Auditable Sales Management",
-            "Bidder & Demand Intake Portal"
+          "id": "aktuel-sistem-mikro-tork",
+          "client": "Aktüel Sistem & Information Technologies",
+          "title": "End-to-End Mikro ERP, TORK CRM & Reportql Integration",
+          "sourceSystem": "Mikro ERP",
+          "targetSystem": "TORK CRM & Reportql",
+          "categoryBadge": "ERP · CRM · BI Integration",
+          "scaleMetric": "Unlimited Users · Bidirectional Sync",
+          "status": "In Production",
+          "description": "Delivers bidirectional synchronization of accounts, products, services, and orders between Mikro ERP and TORK CRM—paired with live Mikro balance visibility inside TORK and multi-currency Reportql accounting reports.",
+          "highlights": [
+            "Bidirectional Mikro ↔ TORK CRM sync for customers, suppliers, products, and orders",
+            "Live Mikro current-account (debit/credit) balance visibility inside TORK",
+            "Multi-currency sales and Mikro accounting analytics powered by Reportql"
           ],
-          "image": "/uploads/prj-at-ihale-sistemi-tigem-min.jpg",
-          "imageAlt": "TİGEM national electronic auction and tender platform for purebred horse sales",
-          "url": "https://www.tigem.gov.tr/",
-          "ctaLabel": "Client Website",
-          "featuredOnHome": false,
-          "categoryBadge": "E-Tender & Auction Platform",
-          "sector": "public",
-          "sectorLabel": "Public & Federations",
-          "scaleMetric": "National E-Auction Platform",
-          "status": "Delivered"
+          "accentTheme": "sky"
+        }
+      ],
+      "announcements": [
+        {
+          "id": "enerjim-sensin-2026",
+          "badge": "Event & Final Stage",
+          "date": "October 28, 2026",
+          "isoDate": "2026-10-28",
+          "pillText": "Enerjim Sensin Final Stage • Oct 28, 2026",
+          "title": "Kuadron Took the Stage at the ELDER “Enerjim Sensin” Finals",
+          "summary": "On the Final Stage of the Enerjim Sensin program organized by ELDER (Association of Electricity Distribution System Operators), we presented Kuadron’s enterprise data analytics and AI vision for energy infrastructure. Throughout the event, we met directly with Türkiye’s 21 electricity distribution companies (EDAŞ) to advance joint business development opportunities, and welcomed Minister of Energy and Natural Resources of the Republic of Türkiye, Alparslan Bayraktar, to the Kuadron booth.",
+          "highlights": [],
+          "partners": [
+            "ELDER",
+            "21 Distribution Utilities"
+          ],
+          "image": "/uploads/enerjim-sensin-2026.jpg",
+          "imageAlt": "Kuadron representative presenting on the ELDER Enerjim Sensin Final Stage on October 28, 2026",
+          "video": "/uploads/enerjim-sensin-bakan-ziyareti.mp4",
+          "videoPoster": "/uploads/enerjim-sensin-bakan-ziyareti-poster.jpg",
+          "videoLabel": "Booth Visit",
+          "videoCaption": "Minister Alparslan Bayraktar · Booth Visit",
+          "stageLabel": "Final Stage",
+          "featured": true,
+          "linkHref": "/en/news#announcements",
+          "linkLabel": "View All Announcements & Press"
         }
       ],
       "products": [
@@ -1261,12 +1578,12 @@
           "role": "TİGEM — Equestrian Department"
         },
         {
-          "quote": "We previously relied on spreadsheets and documents to manage resources, which made operations complex and fragmented. Since adopting TORK, managing daily sales and workflows has become seamless, freeing our team to focus on growth.",
+          "quote": "We previously relied on spreadsheets and documents to manage resources, which made operations complex and fragmented. Since adopting Kuadron’s business management system, managing daily sales and workflows has become seamless, freeing our team to focus on growth.",
           "author": "Orçun Çankaya",
           "role": "Argesan Kalıp San. Tic. — Board Member"
         },
         {
-          "quote": "With TORK CRM, our sales team prepares structured proposals and tracks customer stages visually on a kanban board. Having clear visibility into every opportunity significantly lifted our proposal conversion rate.",
+          "quote": "With our CRM platform, our sales team prepares structured proposals and tracks customer stages visually on a kanban board. Having clear visibility into every opportunity significantly lifted our proposal conversion rate.",
           "author": "Necati Yazgan",
           "role": "Conpromac — Board Member"
         },
@@ -1298,7 +1615,7 @@
       ],
       "featuredNewsSection": {
         "eyebrow": "In The Press",
-        "title": "Featured Press Highlights",
+        "title": "Press Highlights",
         "viewAllLabel": "View Full Press Archive",
         "viewAllHref": "/en/news",
         "cards": [
@@ -1323,12 +1640,12 @@
             "ctaLabel": "Read article"
           },
           {
-            "title": "Enterprise demand for cloud CRM and operations software accelerates",
-            "excerpt": "2021 DHA Economy report detailing how cloud-native CRM, finance, and operations platforms strengthen enterprise competitiveness.",
+            "title": "Global enterprise software market projected to reach $160 billion by 2025",
+            "excerpt": "2021 DHA Economy feature examining global enterprise software growth and the expansion of domestically engineered platforms.",
             "image": "/uploads/news/haber-94-min.jpg",
-            "imageAlt": "DHA Economy press coverage — Enterprise shift to cloud business management systems",
+            "imageAlt": "DHA Economy press coverage — Global enterprise software market projection",
             "publishedDate": "Dec 30, 2021",
-            "url": "https://www.dha.com.tr/ekonomi/dijital-donusum-yerli-is-yonetimi-uygulamalarina-talebi-artirdi-2031251",
+            "url": "https://www.dha.com.tr/ekonomi/is-yazilimi-pazari-2025-e-kadar-160-milyar-dolar-seviyesine-ulasacak-1869740",
             "source": "DHA Economy",
             "ctaLabel": "Read article"
           },
@@ -1338,15 +1655,15 @@
             "image": "/uploads/news/news-sondakika.jpg",
             "imageAlt": "SonDakika press coverage — Export potential of Turkish enterprise management platforms",
             "publishedDate": "Dec 30, 2021",
-            "url": "https://www.sondakika.com/ekonomi/haber-is-yazilimi-pazari-2025-e-kadar-160-milyar-dolar-14633783/",
+            "url": "https://www.sondakika.com/guncel/haber-is-yazilimi-pazari-2025-e-kadar-160-milyar-dolar-14633783/",
             "source": "SonDakika",
             "ctaLabel": "Read article"
           }
         ]
       },
       "about": {
-        "metaTitle": "About Us | Kuadron Information Technologies Inc.",
-        "metaDescription": "Meet Kuadron—an enterprise software engineering company with 20+ years delivering public-sector platforms, custom systems, and Reportql & TORK products.",
+        "metaTitle": "About Us | Kuadron Information Technologies Ltd.",
+        "metaDescription": "Meet Kuadron—an enterprise software engineering company with 20+ years delivering public-sector platforms, custom systems, and ERP/CRM integrations.",
         "eyebrow": "Corporate",
         "title": "About Us",
         "valuesTitle": "Our Values",
@@ -1385,79 +1702,16 @@
             "title": "We empower every engineer to realize their full potential.",
             "description": "We invest in continuous cross-functional growth and uphold a merit-driven engineering culture where specialists advance through technical depth and ownership.",
             "image": "/uploads/site/kuadron-takim-gorev.jpg",
-            "imageAlt": "Kuadron engineering specialists collaborating inside the Ankara office"
+            "imageAlt": "Kuadron engineering specialists collaborating at Kuadron"
           }
         ]
       },
-      "franchising": {
-        "metaTitle": "Reportql & TORK Partnership & Franchising | Kuadron",
-        "metaDescription": "Become an authorized sales and solution partner for Kuadron’s proprietary platforms Reportql and TORK. Build recurring revenue with full technical support.",
-        "eyebrow": "Reportql & TORK Partner Ecosystem",
-        "title": "Franchising",
-        "introTitle": "Grow with our Reportql and TORK software ecosystem!",
-        "introDescription": "We partner with organizations ready to deliver high-impact business visibility and operational agility through Reportql (SQL-driven low-code BI & dashboards) and TORK (cloud CRM, work tracking, and pre-accounting).",
-        "faqs": [
-          {
-            "question": "For which products can I apply for franchising?",
-            "answer": "You can apply for sales and solution partnership for Kuadron’s proprietary business software products: Reportql (SQL-Driven Low-Code Reporting, Pivot & Dashboard Platform) and TORK (Cloud Work Tracking, Sales CRM, Quotes/Orders & Pre-Accounting Platform). For detailed information, please contact info@kuadron.com."
-          },
-          {
-            "question": "What is the sales and revenue model of Reportql and TORK?",
-            "answer": "Reportql and TORK deliver annual recurring revenue (ARR) through SaaS subscriptions, enterprise cloud or on-premise licensing, and implementation services. For partner margin tiers and details, please contact kanal@kuadron.com or info@kuadron.com."
-          },
-          {
-            "question": "Do you provide support for marketing and PoC demos?",
-            "answer": "Our Corporate Communications and Product teams support authorized partners with live demo environments, PoC engineering, co-branded marketing collateral, digital campaigns, and industry events. For details, reach out to kurumsaliletisim@kuadron.com."
-          },
-          {
-            "question": "Do you offer technical certification and integration training?",
-            "answer": "Yes. We organize regular technical webinars and certification programs covering SQL database connectivity and dashboard design for Reportql, as well as CRM, order workflow, and pre-accounting deployments for TORK. Contact destek@kuadron.com for details."
-          }
-        ],
-        "benefitsTitle": "Reportql & TORK Partner Advantages",
-        "benefits": [
-          {
-            "title": "Proven Business Platforms",
-            "description": "Deliver immediate, measurable ROI to enterprise and SME clients with Reportql’s SQL reporting engine and TORK’s unified operations suite.",
-            "icon": "rocket"
-          },
-          {
-            "title": "Academy & Technical Certification",
-            "description": "Empower your sales and engineering teams through dedicated Reportql and TORK onboarding and certification programs at Kuadron Academy.",
-            "icon": "award"
-          },
-          {
-            "title": "Vertical Solution Synergy",
-            "description": "Combine your existing ERP and IT consultancy with Reportql and TORK to unlock high-margin implementation and reporting services.",
-            "icon": "code"
-          },
-          {
-            "title": "Recurring Revenue & Retention",
-            "description": "Build predictable annual recurring revenue (ARR) backed by enterprise subscription renewals and high customer retention.",
-            "icon": "chart"
-          },
-          {
-            "title": "Co-Marketing & Lead Sharing",
-            "description": "Benefit from qualified business leads generated through national Reportql and TORK marketing campaigns.",
-            "icon": "compass"
-          },
-          {
-            "title": "End-to-End Demo & Deployment Support",
-            "description": "Work side-by-side with Kuadron engineers on smooth cloud and on-premise enterprise deployments.",
-            "icon": "layers"
-          }
-        ],
-        "ctaBannerTitle": "Become a Reportql & TORK Partner!",
-        "ctaBannerSubtitle": "Submit your Reportql and TORK partnership application right away using the button below.",
-        "ctaButtonLabel": "Franchise Application Form",
-        "bannerImage": "/uploads/site/kuadron-takim-gorev.jpg"
-      },
       "softwareDev": {
         "metaTitle": "Enterprise Software Engineering & Projects | Kuadron",
-        "metaDescription": "Explore Kuadron’s agile software engineering process and live deployments for TİGEM, Agricultural Credit Cooperatives, Ankara Municipality, and enterprises.",
+        "metaDescription": "Explore Kuadron’s 8 custom projects—TİGEM, Agricultural Credit KooPNet & KooPBakkal, Ankara Municipality—plus Vilmeks, Parkim, and Aktüel Sistem integrations.",
         "eyebrow": "Services",
         "title": "Software Development",
-        "lead": "Applying agile software engineering discipline, Kuadron architects, builds, and maintains mission-critical web, mobile, and enterprise systems tailored to the exact operational and security requirements of public institutions and large enterprises.",
+        "lead": "Applying agile software engineering discipline, Kuadron architects, builds, and maintains bespoke enterprise software platforms and mission-critical ERP/CRM data integrations tailored to public institutions and industry leaders.",
         "workflowTitle": "Structured Engineering Delivery",
         "workflowSubtitle": "We analyze your institutional workflows thoroughly and architect scalable systems built to evolve alongside your organization.",
         "steps": [
@@ -1482,14 +1736,16 @@
             "description": "Following formal acceptance, we execute seamless rollout and provide ongoing maintenance, SLAs, and version evolution."
           }
         ],
-        "projectsTitle": "Delivered Enterprise & Public-Sector Projects"
+        "projectsTitle": "Software Projects",
+        "integrationsTitle": "Enterprise System Integrations",
+        "integrationsSubtitle": "Production integration architectures uniting existing ERP, accounting, CRM, and commercial systems into a single data layer."
       },
       "productDev": {
-        "metaTitle": "Product Development | Reportql & TORK | Kuadron",
-        "metaDescription": "Explore Kuadron’s proprietary business software products—Reportql and TORK—and our structured product engineering lifecycle from concept to market launch.",
-        "eyebrow": "Our Products",
+        "metaTitle": "Software Product Engineering | Kuadron Technologies",
+        "metaDescription": "Explore Kuadron’s end-to-end software product engineering service—from concept validation and MVP architecture to scalable cloud commercialization.",
+        "eyebrow": "Services",
         "title": "Product Development",
-        "lead": "We engineer proprietary cloud and on-premise software products that enable organizations to modernize SQL reporting, CRM, and daily operations without heavy upfront infrastructure investment.",
+        "lead": "We partner with enterprises and ventures to take software product concepts from scoping and MVP validation through resilient cloud architecture and commercial launch.",
         "workflowTitle": "From Concept to Commercialization",
         "workflowSubtitle": "We manage the complete product engineering lifecycle—from initial product validation through enterprise commercialization.",
         "steps": [
@@ -1510,8 +1766,8 @@
           },
           {
             "number": "04",
-            "title": "Commercial Scale & Partners",
-            "description": "Our direct enterprise team and authorized partner ecosystem scale adoption across domestic and international markets."
+            "title": "Launch & Lifecycle Scale",
+            "description": "We scale the product in production with full observability, SLA-backed continuity, and structured release evolution."
           }
         ],
         "productsTitle": "Our Proprietary Software Products"
@@ -1548,12 +1804,15 @@
         ]
       },
       "newsPage": {
-        "metaTitle": "Press & News Archive | Kuadron Information Technologies",
-        "metaDescription": "Explore national business and technology press coverage, executive interviews, and media archive featuring Kuadron Information Technologies Inc.",
-        "eyebrow": "Press Archive",
-        "title": "News",
-        "subtitle": "National business and technology media coverage featuring Kuadron Information Technologies Inc.",
-        "searchPlaceholder": "Search headlines or publications (e.g. Kuadron, TORK, NTV, DHA)...",
+        "metaTitle": "Announcements & Press Archive | Kuadron Technologies",
+        "metaDescription": "Explore Kuadron’s latest event announcements—including the Enerjim Sensin Final Stage—alongside national business and technology press coverage.",
+        "eyebrow": "Corporate",
+        "title": "News & Announcements",
+        "subtitle": "Kuadron’s event stages, institutional announcements, and national press coverage.",
+        "announcementsEyebrow": "",
+        "announcementsTitle": "",
+        "announcementsSubtitle": "",
+        "searchPlaceholder": "Search headlines or publications (e.g. Kuadron, NTV, DHA, Economy)...",
         "searchLabel": "Search news",
         "allYearsLabel": "All Years",
         "readLabel": "READ",
@@ -1563,8 +1822,8 @@
         "anchor": "contact-us",
         "eyebrow": "Contact",
         "title": "Let’s Discuss Your Next Initiative",
-        "description": "Reach our engineering and advisory team directly to discuss custom enterprise software projects, Reportql and TORK, or digital transformation roadmaps.",
-        "formTitle": "Enterprise Inquiry Form",
+        "description": "Reach our engineering and advisory team directly to discuss custom enterprise software projects, ERP/CRM integrations, or digital transformation roadmaps.",
+        "formTitle": "Contact Form",
         "nameLabel": "Full Name",
         "namePlaceholder": "Your Full Name",
         "nameError": "Please enter your full name.",
@@ -1575,7 +1834,7 @@
         "emailPlaceholder": "you@company.com",
         "emailError": "Please enter a valid email address.",
         "messageLabel": "Your Message",
-        "messagePlaceholder": "Tell us briefly about your project scope, institutional requirements, or demo request...",
+        "messagePlaceholder": "Tell us briefly about your project scope, integration needs, or institutional requirements...",
         "messageError": "Please enter your message.",
         "submitLabel": "Send Message",
         "submittingLabel": "Sending...",
@@ -1585,7 +1844,7 @@
         "mapLabel": "View on Google Maps"
       },
       "footer": {
-        "summary": "Operating at Ankara OSTİM Technopark, Kuadron Information Technologies Inc. engineers mission-critical enterprise software projects and proprietary cloud products.",
+        "summary": "Kuadron Information Technologies Ltd. engineers mission-critical custom software projects and enterprise system integrations.",
         "corporateTitle": "Corporate",
         "corporateLinks": [
           {
@@ -1593,11 +1852,7 @@
             "href": "/en/about-us"
           },
           {
-            "label": "Franchising",
-            "href": "/en/franchising"
-          },
-          {
-            "label": "News",
+            "label": "News & Announcements",
             "href": "/en/news"
           },
           {
@@ -1627,28 +1882,28 @@
             "href": "/en/software-development#tigem-bayi-otomasyon"
           },
           {
-            "label": "Agricultural Credit — Enterprise Intranet",
-            "href": "/en/software-development#tarim-kredi-intranet"
+            "label": "TİGEM — Breeding & Horse E-Auctions",
+            "href": "/en/software-development#tigem-damizlik-ihale"
+          },
+          {
+            "label": "Agricultural Credit — KooPNet Portal",
+            "href": "/en/software-development#tarim-kredi-koopnet"
+          },
+          {
+            "label": "Agricultural Credit — KooPBakkal B2B",
+            "href": "/en/software-development#tarim-kredi-koopbakkal"
           },
           {
             "label": "Ankara Municipality — Data Platform",
             "href": "/en/software-development#abb-veri-toplama"
           },
           {
-            "label": "Water Polo Federation — SYS",
-            "href": "/en/software-development#sutopu-sys"
-          },
-          {
-            "label": "Kütahya Çini Gaz — QMS",
-            "href": "/en/software-development#cinigaz-kys"
-          },
-          {
-            "label": "Parkim Group — ERP-Integrated CRM",
-            "href": "/en/software-development#parkim-crm"
+            "label": "Vilmeks, Parkim & Aktüel Integrations",
+            "href": "/en/software-development#integrations"
           }
         ],
         "contactTitle": "Contact Us",
-        "copyright": "© 2017–2026 Kuadron Information Technologies Inc. All rights reserved."
+        "copyright": "© 2017–2027 Kuadron Information Technologies Ltd. All rights reserved."
       },
       "cookieBanner": {
         "text": "May we measure site use? Analytics loads only if you accept.",
@@ -1658,7 +1913,31 @@
       },
       "langLabel": "TR",
       "altLang": "tr",
-      "siteName": "Kuadron Information Technologies Inc."
+      "siteName": "Kuadron Information Technologies Ltd.",
+      "geoFaqEyebrow": "FAQ",
+      "geoFaqTitle": "Frequently Asked Questions",
+      "geoFaqs": [
+        {
+          "question": "What types of custom enterprise software does Kuadron Information Technologies Ltd. build?",
+          "answer": "Backed by over 20 years of engineering experience, Kuadron designs and delivers bespoke web, mobile, and enterprise systems for public institutions, national federations, and large corporations. Production deliveries include three national systems for TİGEM, KooPNet and KooPBakkal for Turkey Agricultural Credit Cooperatives, Ankara Metropolitan Municipality’s subsidiary data platform, Turkish Water Polo Federation’s SYS, and Kütahya Çini Gaz’s QMS."
+        },
+        {
+          "question": "Which national platforms has Kuadron delivered for TİGEM?",
+          "answer": "Kuadron has delivered three production systems for TİGEM: the nationwide Dealer Network Automation System covering 280+ active dealers and 14 agricultural enterprises across all 81 provinces; the deposit-verified Online Breeding Livestock Auction System; and the live hybrid Online Horse Auction System with pedigree/health catalogs and bank deposit integration."
+        },
+        {
+          "question": "What do KooPNet and KooPBakkal manage for Turkey Agricultural Credit Cooperatives?",
+          "answer": "KooPNet is a Web and Mobile PWA employee portal uniting 11,000+ staff across 1,400+ units with mandatory KİP announcements, Logo J-HR self-service HR, Codease/E-Flow BPM, QR field audits, and PostgreSQL with LDAP + SMS (KVKK) security. KooPBakkal is an end-to-end B2B retail supply and field operations platform integrating GİB/MERSİS verification, Maptriks GIS site eligibility, case-based ordering, 3D Secure payments, bidirectional OBASE ERP accounts, and fiscal POS management."
+        },
+        {
+          "question": "Which ERP and enterprise platforms does Kuadron integrate in production?",
+          "answer": "Kuadron engineers bidirectional data integrations across Mikro ERP, Logo J-HR, OBASE ERP, CRM, and financial reporting layers. Production integrations include Vilmeks/VsTrading (Mikro ERP multi-currency foreign trade and MT/kg CFO reporting), Parkim Group (bidirectional Mikro ERP and enterprise CRM), and Aktüel Sistem (bidirectional Mikro ERP, CRM sync, live balance visibility, and multi-currency accounting analytics)."
+        },
+        {
+          "question": "Where is Kuadron headquartered and how are projects delivered?",
+          "answer": "Kuadron Information Technologies Ltd. is headquartered at Kocaeli University Technopark (Yeniköy Merkez, Vatan Cd. No:73E İç Kapı No:104, 41275 Başiskele/Kocaeli, Türkiye). Engagements follow a four-stage agile delivery lifecycle—Discovery & Architecture, Iterative Engineering, Quality Assurance & Security, and Deployment & Lifecycle Support—and can be initiated via info@kuadron.com or +90 312 503 20 51."
+        }
+      ]
     }
   }
 }

@@ -9,8 +9,8 @@
           Eyebrow="@A.Eyebrow"
           Title="@A.Title"
           Lead="@(Lang == "tr"
-              ? "20 yılı aşkın mühendislik tecrübemizle kamu ve özel sektör kurumlarına değer katan yazılım projeleri ve bulut ürünler geliştiriyoruz."
-              : "With over 20 years of engineering experience, we build enterprise software projects and cloud products for public and private sector organizations.")" />
+              ? "20 yılı aşkın mühendislik tecrübemizle kamu ve özel sektör kurumlarına değer katan özel yazılım projeleri ve kurumsal entegrasyonlar geliştiriyoruz."
+              : "With over 20 years of engineering experience, we build custom software projects and enterprise integrations for public and private sector organizations.")" />
 
 <!-- Core Values & Principles -->
 <section class="py-16 sm:py-24">
@@ -24,12 +24,12 @@
                     @A.ValuesDescription
                 </p>
 
-                <ul class="mt-8 space-y-3.5">
+                <ul class="specs" role="list">
                     @foreach (var pr in A.Principles)
                     {
-                        <li class="flex items-start gap-3 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4">
-                            <span class="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[var(--brand-amber-bg)] text-[var(--brand-amber-text)]">
-                                <Icon Name="check" Class="h-3.5 w-3.5" />
+                        <li class="flex items-start gap-3">
+                            <span class="contact-icon-well mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md">
+                                <Icon Name="arrow-right" Class="h-3.5 w-3.5" />
                             </span>
                             <span class="text-sm font-semibold text-[var(--text-primary)] sm:text-base">@pr</span>
                         </li>
@@ -41,12 +41,12 @@
                 @for (int idx = 0; idx < A.ValueCards.Count; idx++)
                 {
                     var card = A.ValueCards[idx];
-                    <article class="@($"k-card k-card-hover flex flex-col gap-4 p-6 sm:flex-row sm:items-start sm:p-8{(idx == 0 ? " border-[var(--brand-amber)]" : "")}")">
-                        <span class="inline-flex h-13 w-13 shrink-0 items-center justify-center rounded-2xl bg-[var(--brand-amber-bg)] text-[var(--brand-amber-text)]">
-                            <Icon Name="@card.Icon" Class="h-6 w-6" />
+                    <article class="discipline flex gap-4 items-start">
+                        <span class="contact-icon-well inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl">
+                            <Icon Name="@card.Icon" Class="h-5 w-5" />
                         </span>
                         <div>
-                            <h3 class="text-xl font-bold text-[var(--text-primary)]">@card.Title</h3>
+                            <h3 class="text-xl font-semibold text-[var(--text-primary)]">@card.Title</h3>
                             <p class="mt-2 text-base leading-relaxed text-[var(--text-secondary)]">
                                 @card.Description
                             </p>
@@ -65,7 +65,7 @@
         {
             var blk = A.CultureBlocks[idx];
             var isOdd = idx % 2 == 1;
-            <div class="k-card overflow-hidden p-5 sm:p-8 lg:p-10">
+            <div class="culture">
                 <div class="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12">
                     <div class="@($"lg:col-span-6{(isOdd ? " lg:order-2" : "")}")">
                         <img src="@blk.Image"

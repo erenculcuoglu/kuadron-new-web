@@ -64,7 +64,21 @@
         });
     });
 
-    // 2b. Hash / Bölüm Bağlantılarında Hassas Kaydırma + Ürün Sekmesi Aktivasyonu
+    // 2a. Referans Şeridi Hareket Duraklat / Devam Ettir ([data-motion])
+    document.querySelectorAll('[data-motion]').forEach(function (pause) {
+        pause.addEventListener('click', function () {
+            var partners = pause.closest('.partners');
+            if (!partners) return;
+            var paused = partners.classList.toggle('paused');
+            pause.setAttribute('aria-pressed', String(paused));
+            var isEn = document.documentElement.lang === 'en';
+            pause.setAttribute('aria-label', paused
+                ? (isEn ? 'Resume scrolling' : 'Hareketi devam ettir')
+                : (isEn ? 'Pause scrolling' : 'Hareketi duraklat'));
+        });
+    });
+
+    // 2b. Hash / Bölüm Bağlantılarında Hassas Kaydırma + Akordeon / Ürün Aktivasyonu
     function activateStageProductIfMatching(id) {
         if (!id) return;
         var stageTab = document.querySelector('[data-product-stage] [data-stage-product="' + CSS.escape(id) + '"]');
@@ -79,6 +93,9 @@
         activateStageProductIfMatching(id);
         var target = document.getElementById(id);
         if (!target) return false;
+        if (target.matches('details.case')) {
+            target.open = true;
+        }
         var header = document.querySelector('header');
         var headerOffset = (header ? header.getBoundingClientRect().height : 64) + 12;
         var top = Math.max(0, target.getBoundingClientRect().top + window.scrollY - headerOffset);
@@ -99,8 +116,17 @@
             var normCurrent = window.location.pathname.replace(/\/+$/, '') || '/';
             var normTarget = url.pathname.replace(/\/+$/, '') || '/';
             if (normCurrent !== normTarget || !url.hash) return;
-            if (scrollToHashTarget(url.hash, true)) {
-                event.preventDefault();
+            var targetId = decodeURIComponent(url.hash.replace(/^#/, ''));
+            if (!document.getElementById(targetId)) return;
+            event.preventDefault();
+            var parentDialog = link.closest('dialog');
+            if (parentDialog && parentDialog.open) {
+                parentDialog.close();
+                window.requestAnimationFrame(function () {
+                    scrollToHashTarget(url.hash, true);
+                    history.pushState(null, '', url.hash);
+                });
+            } else if (scrollToHashTarget(url.hash, true)) {
                 history.pushState(null, '', url.hash);
             }
         });
@@ -228,6 +254,10 @@
 
                 if (grid) {
                     grid.classList.toggle('is-filtered', filter !== 'all');
+                    var first = grid.querySelector('details:not([hidden])');
+                    if (first && !grid.querySelector('details[open]:not([hidden])')) {
+                        first.open = true;
+                    }
                 }
 
                 if (statusEl) {
@@ -246,8 +276,10 @@
     if (track && prev && next) {
         var move = function (direction) {
             var firstWidth = track.firstElementChild ? track.firstElementChild.getBoundingClientRect().width : track.clientWidth;
+            var trackStyle = window.getComputedStyle(track);
+            var gap = parseFloat(trackStyle.columnGap || trackStyle.gap) || 0;
             track.scrollBy({
-                left: direction * firstWidth,
+                left: direction * (firstWidth + gap),
                 behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
             });
         };
@@ -290,11 +322,7 @@
                 yearBtns.forEach(function (b) {
                     var isCurrent = b === btn;
                     b.setAttribute('aria-pressed', isCurrent ? 'true' : 'false');
-                    b.classList.toggle('border-[var(--brand-amber)]', isCurrent);
-                    b.classList.toggle('bg-[var(--brand-amber-bg)]', isCurrent);
-                    b.classList.toggle('text-[var(--brand-amber-text)]', isCurrent);
-                    b.classList.toggle('border-[var(--border-subtle)]', !isCurrent);
-                    b.classList.toggle('bg-[var(--bg-surface)]', !isCurrent);
+                    b.classList.toggle('is-active', isCurrent);
                 });
                 filterArchive();
             });
@@ -474,5 +502,122 @@
             var firstBtn = banner.querySelector('button');
             if (firstBtn) firstBtn.focus();
         });
+    });
+
+    // 9. Enerjim Sensin Çift Medya (Monokrom Belgesel Video + Final Sahnesi)
+    var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    document.querySelectorAll('[data-announcement-reel]').forEach(function (reel) {
+        var tabs = Array.prototype.slice.call(reel.querySelectorAll('[data-reel-tab]'));
+        var views = Array.prototype.slice.call(reel.querySelectorAll('[data-reel-view]'));
+        var videoPanel = reel.querySelector('[data-reel-view="video"]');
+        var video = reel.querySelector('[data-reel-video]');
+        var toggleBtn = reel.querySelector('[data-reel-toggle]');
+        var statusEl = reel.querySelector('[data-reel-status]');
+        var userPaused = prefersReducedMotion;
+        var activeTab = 'video';
+        var inViewport = true;
+
+        function syncVideoUi(paused) {
+            if (videoPanel) {
+                videoPanel.classList.toggle('is-paused', paused);
+                videoPanel.setAttribute('data-reel-paused', paused ? 'true' : 'false');
+            }
+            if (toggleBtn) {
+                toggleBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+                var nextLabel = paused
+                    ? (toggleBtn.getAttribute('data-play-label') || 'Play video')
+                    : (toggleBtn.getAttribute('data-pause-label') || 'Pause video');
+                toggleBtn.setAttribute('aria-label', nextLabel);
+            }
+            if (statusEl) {
+                statusEl.textContent = paused
+                    ? (statusEl.getAttribute('data-paused-label') || 'PAUSED')
+                    : (statusEl.getAttribute('data-playing-label') || 'REC');
+            }
+        }
+
+        function safePlay() {
+            if (!video) return;
+            var p = video.play();
+            if (p && typeof p.then === 'function') {
+                p.then(function () { syncVideoUi(false); }).catch(function () { syncVideoUi(true); });
+            } else {
+                syncVideoUi(video.paused);
+            }
+        }
+
+        function updatePlayback() {
+            if (!video) return;
+            if (activeTab === 'video' && inViewport && !userPaused) {
+                safePlay();
+            } else {
+                video.pause();
+                syncVideoUi(true);
+            }
+        }
+
+        function activateTab(key, focusTab) {
+            activeTab = key;
+            tabs.forEach(function (btn) {
+                var isCurrent = btn.getAttribute('data-reel-tab') === key;
+                btn.setAttribute('aria-selected', isCurrent ? 'true' : 'false');
+                btn.setAttribute('tabindex', isCurrent ? '0' : '-1');
+                btn.classList.toggle('is-active', isCurrent);
+                if (isCurrent && focusTab) btn.focus();
+            });
+            views.forEach(function (panel) {
+                var match = panel.getAttribute('data-reel-view') === key;
+                panel.hidden = !match;
+            });
+            updatePlayback();
+        }
+
+        tabs.forEach(function (btn, idx) {
+            btn.addEventListener('click', function () {
+                activateTab(btn.getAttribute('data-reel-tab') || 'video', false);
+            });
+            btn.addEventListener('keydown', function (e) {
+                if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+                    e.preventDefault();
+                    var nextIdx = (idx + (e.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+                    activateTab(tabs[nextIdx].getAttribute('data-reel-tab') || 'video', true);
+                }
+            });
+        });
+
+        if (toggleBtn && video) {
+            toggleBtn.addEventListener('click', function () {
+                if (video.paused) {
+                    userPaused = false;
+                    safePlay();
+                } else {
+                    userPaused = true;
+                    video.pause();
+                    syncVideoUi(true);
+                }
+            });
+        }
+
+        if (video) {
+            video.addEventListener('play', function () { syncVideoUi(false); });
+            video.addEventListener('pause', function () { syncVideoUi(true); });
+            if (prefersReducedMotion) {
+                video.removeAttribute('autoplay');
+                video.pause();
+                syncVideoUi(true);
+            } else {
+                syncVideoUi(false);
+            }
+        }
+
+        if (video && 'IntersectionObserver' in window) {
+            var observer = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    inViewport = entry.isIntersecting;
+                    updatePlayback();
+                });
+            }, { threshold: 0.15 });
+            observer.observe(reel);
+        }
     });
 })();

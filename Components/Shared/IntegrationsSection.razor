@@ -1,0 +1,64 @@
+@if (Items is { Count: > 0 })
+{
+    <section id="@SectionId" class="editorial-section integrations-section" aria-labelledby="@HeadingId">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <SectionHeading HeadingId="@HeadingId"
+                            Eyebrow="@Eyebrow"
+                            Title="@Title"
+                            Description="@Description"
+                            Href="@ViewAllHref"
+                            LinkLabel="@ViewAllLabel" />
+
+            @foreach (var item in Items)
+            {
+                <article id="@item.Id" class="integration">
+                    <div>
+                        <p class="client">@item.Client</p>
+                        <h3>@item.Title</h3>
+                        <div class="systems">
+                            @item.SourceSystem
+                            <Icon Name="arrow-left-right" Class="h-4 w-4 shrink-0" />
+                            @item.TargetSystem
+                        </div>
+                    </div>
+                    <div>
+                        <p>@item.Description</p>
+                        @if (item.Highlights is { Count: > 0 })
+                        {
+                            <details>
+                                <summary>
+                                    @(Lang == "tr" ? "Entegrasyon kapsamı" : "Integration scope")
+                                    <Icon Name="plus" Class="expand" />
+                                </summary>
+                                <ul class="specs" role="list">
+                                    @foreach (var point in item.Highlights)
+                                    {
+                                        <li>@point</li>
+                                    }
+                                </ul>
+                                <a class="editorial-link" href="@ContactHref">
+                                    @(Lang == "tr" ? "Entegrasyon planlayın" : "Plan an integration")
+                                    <Icon Name="arrow-right" Class="h-4 w-4" />
+                                </a>
+                            </details>
+                        }
+                    </div>
+                </article>
+            }
+        </div>
+    </section>
+}
+
+@code {
+    [Parameter] public string Lang { get; set; } = "tr";
+    [Parameter] public string SectionId { get; set; } = "entegrasyonlar";
+    [Parameter] public string HeadingId { get; set; } = "integrations-heading";
+    [Parameter] public string Eyebrow { get; set; } = "";
+    [Parameter] public string Title { get; set; } = "";
+    [Parameter] public string? Description { get; set; }
+    [Parameter] public string? ViewAllHref { get; set; }
+    [Parameter] public string? ViewAllLabel { get; set; }
+    [Parameter] public IReadOnlyList<IntegrationItem> Items { get; set; } = [];
+
+    private string ContactHref => Lang == "tr" ? "#iletisim" : "#contact-us";
+}

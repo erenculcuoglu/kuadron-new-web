@@ -51,7 +51,8 @@ builder.Services.AddResponseCompression(options =>
         "application/xml",
         "text/xml",
         "text/javascript",
-        "application/javascript"
+        "application/javascript",
+        "text/markdown"
     ]).Distinct(StringComparer.OrdinalIgnoreCase);
 });
 
@@ -128,6 +129,7 @@ app.Use(async (context, next) =>
               "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; " +
               "font-src 'self' https://fonts.gstatic.com data:; " +
               "img-src 'self' data: https:; " +
+              "media-src 'self'; " +
               "connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; " +
               "manifest-src 'self'";
     if (context.Request.IsHttps)
@@ -142,6 +144,14 @@ app.Use(async (context, next) =>
         var isReadMethod = HttpMethods.IsGet(method) || HttpMethods.IsHead(method);
         var contentType = context.Response.ContentType ?? "";
         var isHtml = contentType.StartsWith("text/html", StringComparison.OrdinalIgnoreCase);
+
+        if (isHtml)
+        {
+            var siteData = context.RequestServices.GetRequiredService<SiteDataService>();
+            var effectivePath = SiteDataService.GetEffectivePath(context);
+            context.Response.Headers.ContentLanguage = siteData.DetectLocale(effectivePath);
+            context.Response.Headers["Link"] = "<https://www.kuadron.com/llms.txt>; rel=\"alternate\"; type=\"text/plain\"";
+        }
 
         if (context.Response.StatusCode == StatusCodes.Status404NotFound ||
             context.Request.Path.Equals("/404", StringComparison.OrdinalIgnoreCase))
@@ -204,10 +214,13 @@ app.Use(async (context, next) =>
 });
 
 var contentTypeProvider = new FileExtensionContentTypeProvider();
+contentTypeProvider.Mappings[".txt"] = "text/plain; charset=utf-8";
 contentTypeProvider.Mappings[".avif"] = "image/avif";
 contentTypeProvider.Mappings[".webp"] = "image/webp";
 contentTypeProvider.Mappings[".svgz"] = "image/svg+xml";
 contentTypeProvider.Mappings[".webmanifest"] = "application/manifest+json";
+contentTypeProvider.Mappings[".woff2"] = "font/woff2";
+contentTypeProvider.Mappings[".mp4"] = "video/mp4";
 
 app.UseStaticFiles(new StaticFileOptions
 {
@@ -218,11 +231,19 @@ app.UseStaticFiles(new StaticFileOptions
         var hasVersionQuery = ctx.Context.Request.Query.ContainsKey("v");
 
         if (path.Equals("/robots.txt", StringComparison.OrdinalIgnoreCase) ||
-            path.Equals("/sitemap.xml", StringComparison.OrdinalIgnoreCase))
+            path.Equals("/sitemap.xml", StringComparison.OrdinalIgnoreCase) ||
+            path.Equals("/llms.txt", StringComparison.OrdinalIgnoreCase) ||
+            path.Equals("/llms-full.txt", StringComparison.OrdinalIgnoreCase))
         {
             ctx.Context.Response.Headers.CacheControl = "public, max-age=3600";
         }
-        else if (hasVersionQuery || path.StartsWith("/assets/icons/", StringComparison.OrdinalIgnoreCase))
+        else if (path.EndsWith(".mp4", StringComparison.OrdinalIgnoreCase))
+        {
+            ctx.Context.Response.Headers.CacheControl = "public, max-age=2592000";
+        }
+        else if (hasVersionQuery ||
+                 path.StartsWith("/assets/icons/", StringComparison.OrdinalIgnoreCase) ||
+                 path.StartsWith("/assets/fonts/", StringComparison.OrdinalIgnoreCase))
         {
             ctx.Context.Response.Headers.CacheControl = "public, max-age=31536000, immutable";
         }
@@ -238,7 +259,7 @@ var legacyRedirects = new Dictionary<string, string>(StringComparer.OrdinalIgnor
 {
     ["/index.html"] = "/",
     ["/hakkimizda.html"] = "/hakkimizda",
-    ["/bayilik.html"] = "/bayilik",
+    ["/bayilik.html"] = "/",
     ["/haberler.html"] = "/haberler",
     ["/yazilim-gelistirme.html"] = "/yazilim-gelistirme",
     ["/urun-gelistirme-ve-pazarlama.html"] = "/urun-gelistirme",
@@ -248,7 +269,7 @@ var legacyRedirects = new Dictionary<string, string>(StringComparer.OrdinalIgnor
     ["/cerez-politikasi.html"] = "/cerez-politikasi",
     ["/en/index.html"] = "/en",
     ["/en/about-us.html"] = "/en/about-us",
-    ["/en/franchising.html"] = "/en/franchising",
+    ["/en/franchising.html"] = "/en",
     ["/en/news.html"] = "/en/news",
     ["/en/software-development.html"] = "/en/software-development",
     ["/en/product-development-and-marketing.html"] = "/en/product-development",

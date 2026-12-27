@@ -1,6 +1,6 @@
 <section class="page-hero py-14 sm:py-20" aria-labelledby="page-hero-title">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <nav aria-label="Breadcrumb" class="mb-5">
+        <nav aria-label="@(Lang == "tr" ? "Sayfa yolu" : "Breadcrumb")" class="mb-5">
             <ol class="flex items-center gap-2 text-xs font-medium text-[var(--text-muted)]">
                 <li>
                     <a href="@(Lang == "tr" ? "/" : "/en")" class="transition-colors hover:text-[var(--text-primary)]">
@@ -13,24 +13,24 @@
         </nav>
 
         <div class="page-hero-eyebrow">
-            <span class="h-1.5 w-1.5 rounded-full bg-[var(--brand-amber)]" aria-hidden="true"></span>
+            <span class="page-hero-eyebrow-dot" aria-hidden="true"></span>
             <span>@Eyebrow</span>
         </div>
 
-        <h1 id="page-hero-title" class="mt-4 max-w-3xl text-3xl font-extrabold tracking-tight text-[var(--text-primary)] sm:text-5xl">
+        <h1 id="page-hero-title" class="page-hero-title mt-4 max-w-3xl text-3xl font-semibold tracking-tight text-[var(--text-primary)] sm:text-5xl">
             @Title
         </h1>
 
         @if (!string.IsNullOrWhiteSpace(Lead))
         {
-            <p class="mt-5 max-w-3xl text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg">
+            <p class="page-hero-lead mt-5 max-w-3xl text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg">
                 @Lead
             </p>
         }
 
         @if (Steps is { Count: > 0 })
         {
-            <div class="page-hero-workflow mt-10 border-t border-[var(--border-subtle)] pt-8 sm:mt-12 sm:pt-10">
+            <div class="page-hero-workflow mt-10 border-t border-[var(--border-subtle)] pt-8">
                 <h2 class="page-hero-workflow-title">
                     @(!string.IsNullOrWhiteSpace(StepsHeading)
                         ? StepsHeading

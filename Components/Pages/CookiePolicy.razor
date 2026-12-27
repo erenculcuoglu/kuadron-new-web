@@ -3,13 +3,13 @@
 @inject SiteDataService SiteData
 @inject NavigationManager Navigation
 
-<PageMeta Title="@(Lang == "tr" ? "Çerez Politikası | Kuadron Bilişim Teknolojileri" : "Cookie Policy | Kuadron Information Technologies Inc.")"
-          Description="@(Lang == "tr" ? "Kuadron Bilişim Teknolojileri Çerez Kullanımı Politikası ve KVK Kanunu bilgilendirme metni." : "Kuadron Information Technologies Inc. Cookie Usage Policy and visitor data preferences.")" />
+<PageMeta Title="@(Lang == "tr" ? "Çerez Politikası | Kuadron Bilişim Teknolojileri Ltd. Şti." : "Cookie Policy | Kuadron Information Technologies Ltd.")"
+          Description="@(Lang == "tr" ? "Kuadron Bilişim Teknolojileri Ltd. Şti. Çerez Kullanımı Politikası ve KVK Kanunu bilgilendirme metni." : "Kuadron Information Technologies Ltd. Cookie Usage Policy and visitor data preferences.")" />
 
 <PageHero Lang="@Lang"
           Eyebrow="@(Lang == "tr" ? "Yasal Bilgilendirme" : "Legal Notice")"
           Title="@(Lang == "tr" ? "Çerez Politikası" : "Cookie Policy")"
-          Lead="@(Lang == "tr" ? "Son güncelleme: 25.11.2020" : "Last updated: November 25, 2020")" />
+          Lead="@(Lang == "tr" ? "Son güncelleme: 27.12.2026" : "Last updated: December 27, 2026")" />
 
 <section class="py-14 sm:py-20">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
@@ -97,9 +97,6 @@
                     <li>
                         <strong>Google Analytics:</strong> Google Analytics kullanıcıların internet sitesini nasıl kullandığını analiz eden bir web analiz aracıdır. Anonim olan bilgilerin yanı sıra internet sitesi kullanımınızla ilgili bilgiler tarayıcınız tarafından Google’a gönderilir ve Google tarafından kaydedilir.
                     </li>
-                    <li>
-                        <strong>Tawk.to:</strong> Kullanıcıların doğrudan bizimle iletişim kurmasını sağlayan görüşme arayüzü çerezidir.
-                    </li>
                 </ul>
 
                 <h2>Çerezlerin Kullanılmasını Nasıl Engelleyebilirsiniz?</h2>
@@ -159,7 +156,7 @@
                     <a href="@bg.Url"
                        target="_blank"
                        rel="noopener noreferrer nofollow"
-                       class="flex items-center justify-between rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-subtle)] px-4 py-3 text-sm font-semibold text-[var(--text-primary)] transition-colors hover:border-[var(--brand-amber)]">
+                       class="flex min-h-11 items-center justify-between rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-subtle)] px-4 py-3 text-sm font-semibold text-[var(--text-primary)] transition-colors hover:border-[var(--brand-amber)]">
                         <span>@bg.Name</span>
                         <Icon Name="external" Class="h-4 w-4 text-[var(--brand-sky)]" />
                     </a>
@@ -179,7 +176,7 @@
     [
         ("Google Chrome", "https://support.google.com/chrome/answer/95647?hl=tr"),
         ("Mozilla Firefox", "https://support.mozilla.org/tr/kb/%C3%87erezleri%20engellemek"),
-        ("Microsoft Edge / Internet Explorer", "https://support.microsoft.com/tr-tr/help/17442/windows-internet-explorer-delete-manage-cookies"),
+        ("Microsoft Edge", "https://support.microsoft.com/microsoft-edge/manage-cookies-in-microsoft-edge-view-allow-block-delete-and-use-168dab11-0753-043d-7c16-ede5947fc64d"),
         ("Opera", "https://help.opera.com/en/latest/web-preferences/#cookies"),
         ("Safari Desktop", "https://support.apple.com/kb/PH19214?locale=tr_TR&viewlocale=tr_TR"),
         ("Safari Mobil (iOS)", "https://support.apple.com/tr-tr/HT201265")
